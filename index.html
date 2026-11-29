@@ -3096,6 +3096,68 @@ span.obj-txt:has(> .badge-l){vertical-align:baseline}
 .niv-1{color:#6fbf73;border-color:color-mix(in srgb,#6fbf73 45%,transparent);background:color-mix(in srgb,#6fbf73 12%,transparent)}.niv-1 i.on{background:#6fbf73}
 .niv-2{color:#f2ae02;border-color:color-mix(in srgb,#f2ae02 45%,transparent);background:color-mix(in srgb,#f2ae02 12%,transparent)}.niv-2 i.on{background:#f2ae02}
 .niv-3{color:#e86f6f;border-color:color-mix(in srgb,#e86f6f 45%,transparent);background:color-mix(in srgb,#e86f6f 12%,transparent)}.niv-3 i.on{background:#e86f6f}
+
+/* ----- Développement construit ----- */
+.dc-section{margin-bottom:18px}
+.dc-section h3{display:flex;align-items:center;gap:8px}
+.dc-page{display:flex;flex-direction:column;gap:14px}
+.dc-sujet{border:1px solid var(--ligne);border-radius:14px;padding:14px 16px;background:var(--surface)}
+.dc-consigne{margin:6px 0 10px;font-size:1.02rem}
+.dc-pb{display:flex;flex-direction:column;gap:3px;border-left:4px solid #c0703a;background:color-mix(in srgb,#c0703a 9%,transparent);padding:9px 12px;border-radius:0 10px 10px 0}
+.dc-pb span{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;opacity:.75}
+.dc-pb b{font-size:1.05rem}
+.dc-barre{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.dc-compteur{font-size:.88rem;margin-left:auto}
+.dc-feuille{display:grid;gap:14px}
+.dc-brouillon{grid-template-columns:minmax(0,1fr) 270px}
+.dc-feuille[hidden]{display:none}
+.dc-feuille textarea{width:100%;min-height:560px;resize:vertical;box-sizing:border-box;border:1px solid #d9d2c2;border-radius:6px;padding:4px 18px 4px 64px;
+  font-family:"Playwrite FR Moderne","Segoe Print",cursive;font-size:17px;line-height:34px;color:#1c2a6b;outline:none;
+  background-color:#fffdf6;background-image:linear-gradient(90deg,transparent 52px,#e8a0a0 52px,#e8a0a0 54px,transparent 54px),repeating-linear-gradient(180deg,transparent 0 33px,#b8cbe6 33px 34px);background-attachment:local;background-position:0 4px}
+.dc-brouillon textarea{background-color:#f4f1e8;background-image:repeating-linear-gradient(180deg,transparent 0 33px,#d4ccbb 33px 34px),repeating-linear-gradient(90deg,transparent 0 33px,#e4ddcd 33px 34px);color:#3b3b3b;padding-left:18px}
+.dc-feuille textarea:focus{border-color:#c0703a;box-shadow:0 0 0 3px color-mix(in srgb,#c0703a 20%,transparent)}
+.dc-methode{border:1px dashed var(--ligne);border-radius:12px;padding:12px 14px;font-size:.86rem;align-self:start;position:sticky;top:12px}
+.dc-methode ol{margin:6px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.dc-corr{display:flex;flex-direction:column;gap:14px;margin-top:6px}
+.dc-note,.dc-note *{font-family:var(--f-texte)}
+.dc-note{background:var(--surface);display:flex;align-items:center;gap:16px;border:1px solid var(--ligne);border-radius:14px;padding:14px 18px}
+.dc-note p{margin:3px 0 0}
+.dc-note-n{font-size:2.4rem;font-weight:700;line-height:1}
+.dc-note-n small{font-size:1rem;opacity:.6}
+.dc-alerte{border-left:4px solid #d0453a;background:color-mix(in srgb,#d0453a 9%,transparent);padding:9px 12px;border-radius:0 10px 10px 0;font-size:.92rem}
+.dc-grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.dc-crit,.dc-ortho,.dc-annot,.dc-corrige,.dc-methode{background:var(--surface);}
+.dc-crit,.dc-ortho,.dc-annot{border:1px solid var(--ligne);border-radius:14px;padding:12px 14px}
+.dc-crit ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:5px;font-size:.9rem}
+.dc-crit li.ok{color:#2e8a4e}.dc-crit li.ko{color:#c2433a}
+.dc-crit-t{display:flex;align-items:center;gap:10px;font-weight:600}
+.dc-crit-t>span:first-child{margin-right:auto}
+.dc-jauge{width:70px;height:7px;border-radius:9px;background:color-mix(in srgb,currentColor 12%,transparent);overflow:hidden}
+.dc-jauge i{display:block;height:100%;background:#c0703a;border-radius:9px}
+.dc-pts small{opacity:.6;font-weight:400}
+.dc-conseil{font-size:.85rem;margin:8px 0 0;opacity:.85}
+.dc-det{margin-top:8px;font-size:.88rem}.dc-det summary{cursor:pointer;color:#c0703a}
+.dc-det ul{margin:6px 0 0;padding-left:18px}
+.dc-zero{font-size:.75rem;font-weight:500;padding:2px 9px;border-radius:20px;background:color-mix(in srgb,#2e8a4e 14%,transparent);color:#2e8a4e}
+.dc-ortho-t{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;opacity:.7;margin:12px 0 6px}
+.dc-fautes{display:flex;flex-wrap:wrap;gap:7px}
+.dc-faute{display:inline-flex;flex-wrap:wrap;align-items:center;gap:5px;border:1px solid var(--ligne);border-radius:9px;padding:4px 9px;font-size:.9rem;max-width:100%}
+.dc-faute s{color:#c2433a}
+.dc-faute small{flex-basis:100%;opacity:.7;font-size:.78rem}
+.dc-corriger{border:1px solid #2e8a4e;color:#2e8a4e;background:none;border-radius:6px;padding:1px 7px;cursor:pointer;font:inherit}
+.dc-corriger:hover{background:#2e8a4e;color:#fff}
+.dc-legende{display:flex;gap:6px;font-size:.75rem;font-weight:400;flex-wrap:wrap}
+.dc-para{margin-top:10px}
+.dc-para-lbl{display:inline-block;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;padding:2px 8px;border-radius:6px;background:color-mix(in srgb,#c0703a 14%,transparent);color:#a85a26}
+.dc-para p{margin:5px 0 0;line-height:1.75}
+.dc-m-conn{background:color-mix(in srgb,#3b6fd8 18%,transparent);border-radius:4px;padding:0 2px;font-weight:600}
+.dc-m-date{background:color-mix(in srgb,#d89b1a 25%,transparent);border-radius:4px;padding:0 2px}
+.dc-m-acteur{background:color-mix(in srgb,#8a4fd0 18%,transparent);border-radius:4px;padding:0 2px}
+.dc-m-notion{border-bottom:2px solid #2e8a4e}
+.dc-m-faute{text-decoration:underline wavy #d0453a;text-decoration-skip-ink:none;text-underline-offset:3px}
+.dc-corrige{border:1px solid var(--ligne);border-radius:14px;padding:12px 14px}
+.dc-corrige summary{cursor:pointer;font-weight:600}
+@media (max-width:900px){.dc-brouillon{grid-template-columns:1fr}.dc-methode{position:static}}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -7448,7 +7510,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.56";
+const VERSION_SITE = "2.57";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -7946,19 +8008,20 @@ VUES.exos = function vueExos(){
   const parGroupes = (ls, carte) => { const gs = [...new Set(ls.map(groupeSerie))].sort((a, b) => (a === "Autres séries") - (b === "Autres séries") || a.localeCompare(b, "fr"));
     return gs.map(g => { const lg = ls.filter(l => groupeSerie(l) === g); return `<div class="exos-groupe"><h4><span>${esc(g)}</span><small>${lg.length} série${lg.length > 1 ? "s" : ""}</small></h4><div class="liste">${lg.map(carte).join("")}</div></div>`; }).join(""); };
   const section = (titre, aide, ls, carte) => ls.length ? `<div class="exos-section"><h3>${titre}</h3><p class="doux">${aide}</p>${parGroupes(ls, carte)}</div>` : "";
-  const dictees = matiereActive === "francais" ? sectionDictees() : "";
-  zone().innerHTML = entete("Exercices", "S'entraîner") + filtres() + dictees + (toutesM.length ? `
+  const dictees = matiereActive === "francais" ? sectionDictees() : "", dcs = matiereActive === "histoire" ? sectionDeveloppements() : "";
+  zone().innerHTML = entete("Exercices", "S'entraîner") + filtres() + dictees + dcs + (toutesM.length ? `
     <div class="exos-filtres">${tel ? "" : segment("filtre-exos", [["tous", "Tous"], ["chaine", `Exercices en chaîne (${ch.length})`], ["type", `Exercices types (${ty.length})`]], filtreExos)}
     ${segment("filtre-niveau", [["0", "Tous niveaux"], ...NIVEAUX_SERIE.map(([k, t]) => [String(k), t])], String(filtreNiveau))}</div>
     ${nbTypesCaches ? `<p class="doux exos-tel-note">Les ${nbTypesCaches} exercices types (grand énoncé, copie et calculs) sont disponibles sur ordinateur ou tablette.</p>` : ""}
     ${!ch.length && !ty.length ? `<div class="vide">Aucune série de ce niveau en ${nomMatiere(matiereActive)}.</div>` : ""}
     ${filtreExos !== "type" || tel ? section(`${iconeExoChaine().replace('width="36" height="44"', 'width="16" height="20"')} Exercices en chaîne`, "Plusieurs questions différentes qui s'enchaînent, une à la fois.", ch, carteChaine) : ""}
     ${filtreExos !== "chaine" && !tel ? section(`${iconeExoType().replace('width="36" height="44"', 'width="16" height="20"')} Exercices types`, "Comme dans le manuel : un grand énoncé et des questions numérotées. Les valeurs changent un peu à chaque fois.", ty, carteType) : ""}`
-    : dictees ? "" : `<div class="vide">Aucun exercice en ${nomMatiere(matiereActive)} pour le moment.</div>`);
+    : dictees || dcs ? "" : `<div class="vide">Aucun exercice en ${nomMatiere(matiereActive)} pour le moment.</div>`);
   brancherFiltres(vueExos);
   zone().querySelectorAll("#filtre-exos button").forEach(b => b.onclick = () => { filtreExos = b.dataset.v; vueExos(); });
   zone().querySelectorAll("#filtre-niveau button").forEach(b => b.onclick = () => { filtreNiveau = +b.dataset.v; vueExos(); });
   if (dictees) brancherDictees(vueExos);
+  zone().querySelectorAll("button[data-dc]").forEach(b => b.onclick = () => lancerDeveloppement(b.dataset.dc));
   zone().querySelectorAll(".liste button[data-l]").forEach(b => b.onclick = () => { const l = toutes.find(x => x.id === b.dataset.l);
     if (estPrecis(l)) lancerExoType(l); else lancerQuiz(questionsDe(l), {titre: l.titre, sur: nomMatiere(l.matiere) + " · Exercices", lecon: l}); });
 };
@@ -17413,6 +17476,260 @@ function lancerExoType(s, vals){
     $("#et-encore").onclick = () => lancerExoType(s);
     zone().querySelector(".et-consignes").scrollIntoView({behavior: "smooth", block: "start"});
   };
+}
+
+const SUJETS_DC = [{"id": "dc-guerre-totale", "theme": "L'Europe, théâtre des guerres totales (1914-1945)", "sujet": "Dans un développement construit d'une vingtaine de lignes, montrez que la Première Guerre mondiale est une guerre totale.", "problematique": "En quoi la Première Guerre mondiale est-elle une guerre totale ?", "parties": [{"titre": "Une mobilisation humaine et une violence de masse", "idees": [{"nom": "La mobilisation des soldats", "mots": "mobilis|soldat|poilu|front|8 millions|millions d'hommes"}, {"nom": "Les tranchées", "mots": "tranchee|boue|rats|poux"}, {"nom": "Les grandes batailles", "mots": "verdun|somme|marne|bataille"}, {"nom": "La violence de masse", "mots": "violence|obus|artillerie|gaz|mitrailleuse|morts|tues|massacre|blesses"}]}, {"titre": "Une mobilisation de l'économie et de l'arrière", "idees": [{"nom": "L'économie de guerre", "mots": "economie de guerre|usine|industrie|production|armement|obus"}, {"nom": "Le rôle des femmes", "mots": "femme|munitionnette|remplac"}, {"nom": "Les colonies", "mots": "colonie|tirailleur|empire"}, {"nom": "Le financement", "mots": "emprunt|financ"}]}, {"titre": "Une mobilisation des esprits et des civils", "idees": [{"nom": "La propagande", "mots": "propagande|affiche|bourrage de crane"}, {"nom": "La censure", "mots": "censure|anastasie"}, {"nom": "Les civils victimes", "mots": "civil|population|genocide|armenien|deport"}]}], "dates": [{"an": 1914, "t": "début de la guerre"}, {"an": 1916, "t": "bataille de Verdun"}, {"an": 1915, "t": "génocide des Arméniens"}, {"an": 1918, "t": "armistice"}], "acteurs": ["Clemenceau", "Joffre", "Pétain", "Foch"], "corrige": "La Première Guerre mondiale oppose de 1914 à 1918 la Triple-Entente (France, Royaume-Uni, Russie) à la Triple-Alliance (Allemagne, Autriche-Hongrie). Elle mobilise toutes les forces des États et touche les civils. En quoi est-elle une guerre totale ? Nous verrons d'abord la mobilisation des hommes et la violence de masse, puis celle de l'économie, et enfin celle des esprits et des civils.\nTout d'abord, les États mobilisent des millions d'hommes : la France envoie environ 8 millions de soldats au front. À partir de 1915, les poilus vivent dans les tranchées, dans la boue, avec les rats et les poux. Les armes industrielles (obus, mitrailleuses, gaz) provoquent une violence de masse, comme à Verdun en 1916, où environ 300 000 soldats meurent.\nEnsuite, l'économie est mise au service de la guerre. Les usines produisent des armes et des munitions ; les femmes remplacent les hommes partis au front, dans les champs et dans les usines d'obus. Les colonies fournissent des soldats et des travailleurs, et l'État lance des emprunts pour financer le conflit.\nEnfin, les esprits sont mobilisés : la propagande pousse la population à soutenir l'effort de guerre et la censure cache la réalité des combats. Les civils sont aussi victimes, comme les Arméniens, victimes d'un génocide en 1915.\nEn conclusion, la Première Guerre mondiale est une guerre totale car elle mobilise les hommes, l'économie et les esprits, et frappe les civils. Elle fait environ 10 millions de morts et annonce la violence de la Seconde Guerre mondiale.", "niveau": 2},
+ {"id": "dc-urss", "theme": "L'Europe, théâtre des guerres totales (1914-1945)", "sujet": "Dans un développement construit d'une vingtaine de lignes, montrez que l'URSS de Staline est un régime totalitaire.", "problematique": "Comment Staline impose-t-il un régime totalitaire en URSS ?", "parties": [{"titre": "Un pouvoir concentré entre les mains d'un homme et d'un parti", "idees": [{"nom": "Staline au pouvoir", "mots": "staline"}, {"nom": "Le parti unique", "mots": "parti unique|parti communiste|un seul parti"}, {"nom": "Le culte de la personnalité", "mots": "culte|personnalite|petit pere des peuples|adul"}]}, {"titre": "Le contrôle de la société et de l'économie", "idees": [{"nom": "La propagande", "mots": "propagande|affiche|presse"}, {"nom": "L'embrigadement", "mots": "embrigad|jeunesse|komsomol|pionnier"}, {"nom": "La collectivisation", "mots": "collectivis|kolkhoze|sovkhoze|plan quinquennal|planification|industrialisation"}]}, {"titre": "La terreur", "idees": [{"nom": "La police politique", "mots": "police politique|nkvd|police secrete"}, {"nom": "Le Goulag", "mots": "goulag|camps de travail|camp"}, {"nom": "Les purges et victimes", "mots": "purge|grande terreur|koulak|famine|holodomor|deport|millions de morts|opposant|execut"}]}], "dates": [{"an": 1924, "t": "mort de Lénine"}, {"an": 1929, "t": "début de la collectivisation"}, {"an": 1937, "t": "Grande Terreur"}, {"an": 1953, "t": "mort de Staline"}], "acteurs": ["Staline", "Lénine", "Trotski"], "corrige": "Après la mort de Lénine en 1924, Staline s'impose à la tête de l'URSS et y reste jusqu'en 1953. Il met en place un régime totalitaire, qui cherche à contrôler toute la société. Comment Staline impose-t-il ce régime ? Nous étudierons d'abord la concentration du pouvoir, puis le contrôle de la société et de l'économie, et enfin la terreur.\nD'abord, le pouvoir appartient à un seul homme et à un parti unique, le Parti communiste. Staline fait l'objet d'un culte de la personnalité : il est présenté comme le « petit père des peuples » sur les affiches et dans la presse.\nEnsuite, l'État contrôle la société. La propagande est omniprésente et la jeunesse est embrigadée dans des organisations comme les Komsomols. À partir de 1929, Staline impose la collectivisation des terres dans des kolkhozes et une industrialisation rapide par des plans quinquennaux.\nEnfin, le régime repose sur la terreur. La police politique (NKVD) arrête les opposants réels ou supposés ; lors de la Grande Terreur, en 1937-1938, des centaines de milliers de personnes sont exécutées. Des millions d'autres sont déportées au Goulag, et la famine de 1932-1933 tue des millions de paysans, notamment en Ukraine.\nAinsi, Staline impose un régime totalitaire fondé sur le culte du chef, le contrôle de la société et la terreur de masse. Ce régime partage ces caractéristiques avec l'Allemagne nazie.", "niveau": 2},
+ {"id": "dc-nazisme", "theme": "L'Europe, théâtre des guerres totales (1914-1945)", "sujet": "Dans un développement construit d'une vingtaine de lignes, montrez que l'Allemagne nazie est un régime totalitaire.", "problematique": "En quoi l'Allemagne nazie est-elle un régime totalitaire ?", "parties": [{"titre": "La prise du pouvoir et la dictature", "idees": [{"nom": "Hitler au pouvoir", "mots": "hitler|chancelier|fuhrer|führer"}, {"nom": "La fin de la démocratie", "mots": "dictature|parti unique|parti nazi|nsdap|libertes|pleins pouvoirs|weimar"}]}, {"titre": "L'embrigadement et la propagande", "idees": [{"nom": "La propagande", "mots": "propagande|goebbels|radio|cinema|affiche|nuremberg"}, {"nom": "L'embrigadement de la jeunesse", "mots": "jeunesses hitleriennes|jeunesse|embrigad|ecole"}]}, {"titre": "La terreur, le racisme et l'antisémitisme", "idees": [{"nom": "La police et la terreur", "mots": "gestapo|ss|sa|terreur|police"}, {"nom": "Les camps", "mots": "camp|dachau|concentration"}, {"nom": "L'antisémitisme", "mots": "antisemit|juif|juive|lois de nuremberg|nuit de cristal|race|aryen|racis"}]}], "dates": [{"an": 1933, "t": "Hitler chancelier"}, {"an": 1935, "t": "lois de Nuremberg"}, {"an": 1938, "t": "Nuit de Cristal"}, {"an": 1934, "t": "Hitler Führer"}], "acteurs": ["Hitler", "Goebbels", "Himmler"], "corrige": "En janvier 1933, Adolf Hitler, chef du parti nazi, devient chancelier d'Allemagne. En quelques mois, il transforme le pays en dictature. En quoi l'Allemagne nazie est-elle un régime totalitaire ? Nous verrons d'abord comment Hitler établit sa dictature, puis comment il embrigade la population, et enfin comment il fait régner la terreur.\nTout d'abord, Hitler supprime la démocratie de la République de Weimar. Il obtient les pleins pouvoirs, interdit les autres partis : le parti nazi devient parti unique. En 1934, il se proclame Führer, guide du peuple allemand.\nEnsuite, le régime cherche à contrôler les esprits. Goebbels dirige la propagande, qui utilise la radio, le cinéma et de grands rassemblements comme ceux de Nuremberg. La jeunesse est embrigadée dans les Jeunesses hitlériennes.\nEnfin, la terreur s'abat sur les opposants : la Gestapo et les SS les arrêtent et les envoient dans des camps de concentration comme Dachau. Le régime est raciste et antisémite : les lois de Nuremberg de 1935 privent les Juifs de leur citoyenneté et, en 1938, la Nuit de Cristal est un violent pogrom.\nEn conclusion, l'Allemagne nazie est un régime totalitaire car un chef et un parti unique contrôlent toute la société par la propagande et la terreur. Son idéologie raciste conduira au génocide des Juifs pendant la Seconde Guerre mondiale.", "niveau": 2},
+ {"id": "dc-aneantissement", "theme": "L'Europe, théâtre des guerres totales (1914-1945)", "sujet": "Dans un développement construit d'une vingtaine de lignes, expliquez pourquoi la Seconde Guerre mondiale est une guerre d'anéantissement.", "problematique": "Pourquoi peut-on dire que la Seconde Guerre mondiale est une guerre d'anéantissement ?", "parties": [{"titre": "Une guerre mondiale et totale", "idees": [{"nom": "Un conflit mondial", "mots": "mondial|europe|pacifique|asie|afrique|axe|allies"}, {"nom": "De grandes batailles", "mots": "stalingrad|debarquement|normandie|pearl harbor|blitzkrieg"}, {"nom": "L'économie mobilisée", "mots": "economie|usine|production|mobilis"}]}, {"titre": "Des violences contre les civils", "idees": [{"nom": "Les bombardements", "mots": "bombard|hiroshima|nagasaki|bombe atomique|dresde|londres|blitz"}, {"nom": "Les massacres de civils", "mots": "civil|massacre|oradour|population"}]}, {"titre": "Le génocide des Juifs et des Tsiganes", "idees": [{"nom": "La Shoah", "mots": "shoah|genocide|juif|juive"}, {"nom": "Les tueries et les centres de mise à mort", "mots": "einsatzgruppen|fusill|auschwitz|treblinka|chambre a gaz|centre de mise a mort|extermin"}, {"nom": "Le bilan", "mots": "6 millions|six millions|tsigane"}]}], "dates": [{"an": 1939, "t": "début de la guerre"}, {"an": 1942, "t": "bataille de Stalingrad"}, {"an": 1944, "t": "débarquement en Normandie"}, {"an": 1945, "t": "fin de la guerre, Hiroshima"}], "acteurs": ["Hitler", "Churchill", "Roosevelt", "Staline"], "corrige": "De 1939 à 1945, la Seconde Guerre mondiale oppose les pays de l'Axe (Allemagne, Italie, Japon) aux Alliés (Royaume-Uni, URSS, États-Unis). Elle fait plus de 60 millions de morts, dont une majorité de civils. Pourquoi peut-on parler de guerre d'anéantissement ? Nous verrons d'abord que c'est une guerre mondiale et totale, puis que les civils sont visés, et enfin qu'elle est marquée par un génocide.\nD'abord, la guerre se déroule sur tous les continents, en Europe, dans le Pacifique et en Afrique. Les grandes batailles, comme Stalingrad en 1942-1943, mobilisent des millions de soldats, et les économies produisent massivement des armes.\nEnsuite, les civils sont directement visés. Les villes sont bombardées, comme Londres ou Dresde, et en 1945 les États-Unis lancent des bombes atomiques sur Hiroshima et Nagasaki. Des populations sont massacrées, comme à Oradour-sur-Glane en 1944.\nEnfin, les nazis veulent exterminer les Juifs et les Tsiganes. À l'Est, les Einsatzgruppen fusillent des centaines de milliers de Juifs ; puis des centres de mise à mort comme Auschwitz-Birkenau utilisent des chambres à gaz. Environ 6 millions de Juifs sont assassinés : c'est la Shoah.\nAinsi, la Seconde Guerre mondiale est une guerre d'anéantissement car elle cherche à détruire totalement l'ennemi, y compris les civils, et conduit à un génocide. Après 1945, la notion de crime contre l'humanité est jugée au procès de Nuremberg.", "niveau": 3},
+ {"id": "dc-vichy", "theme": "L'Europe, théâtre des guerres totales (1914-1945)", "sujet": "Dans un développement construit d'une vingtaine de lignes, décrivez la situation de la France de 1940 à 1944 : le régime de Vichy, la collaboration et la Résistance.", "problematique": "Comment la France vit-elle la défaite et l'occupation de 1940 à 1944 ?", "parties": [{"titre": "La défaite et le régime de Vichy", "idees": [{"nom": "La défaite de 1940", "mots": "defaite|armistice|1940|occup"}, {"nom": "Pétain et Vichy", "mots": "petain|vichy|etat francais|revolution nationale|travail famille patrie|plein pouvoirs"}]}, {"titre": "La collaboration", "idees": [{"nom": "La collaboration avec l'Allemagne", "mots": "collabor|montoire|milice"}, {"nom": "La persécution des Juifs", "mots": "juif|rafle|vel d'hiv|statut des juifs|deport|drancy"}, {"nom": "Le STO", "mots": "sto|service du travail obligatoire"}]}, {"titre": "La Résistance et la Libération", "idees": [{"nom": "La France libre", "mots": "de gaulle|18 juin|appel|londres|france libre"}, {"nom": "La Résistance intérieure", "mots": "resistan|maquis|sabotage|jean moulin|cnr|conseil national"}]}], "dates": [{"an": 1940, "t": "défaite et appel du 18 juin"}, {"an": 1942, "t": "rafle du Vél' d'Hiv"}, {"an": 1943, "t": "création du CNR"}, {"an": 1944, "t": "Libération"}], "acteurs": ["Pétain", "de Gaulle", "Jean Moulin", "Laval"], "corrige": "En juin 1940, la France est vaincue par l'Allemagne nazie. Le maréchal Pétain signe l'armistice et le pays est en partie occupé jusqu'en 1944. Comment la France vit-elle cette période ? Nous étudierons d'abord la défaite et le régime de Vichy, puis la collaboration, et enfin la Résistance.\nD'abord, après la défaite, Pétain obtient les pleins pouvoirs le 10 juillet 1940 et met fin à la République. Installé à Vichy, l'État français est une dictature qui mène la « Révolution nationale », avec la devise « Travail, Famille, Patrie ».\nEnsuite, Vichy choisit de collaborer avec l'Allemagne après l'entrevue de Montoire en octobre 1940. Le régime adopte un statut des Juifs et participe à leur déportation : en juillet 1942, la police française arrête plus de 13 000 Juifs lors de la rafle du Vél' d'Hiv. En 1943, le STO envoie des jeunes travailler en Allemagne.\nCependant, certains refusent la défaite. Dès le 18 juin 1940, le général de Gaulle appelle depuis Londres à continuer le combat. En France, des résistants publient des journaux clandestins et font des sabotages ; Jean Moulin unifie les mouvements dans le Conseil national de la Résistance en 1943. En 1944, avec les Alliés, la Résistance participe à la Libération.\nEn conclusion, de 1940 à 1944, la France est divisée entre un régime qui collabore avec l'occupant et des résistants qui luttent pour sa libération. À la Libération, la République est rétablie.", "niveau": 3},
+ {"id": "dc-guerre-froide", "theme": "Le monde depuis 1945", "sujet": "Dans un développement construit d'une vingtaine de lignes, racontez comment le monde est divisé en deux blocs pendant la Guerre froide.", "problematique": "Comment la Guerre froide divise-t-elle le monde entre 1947 et 1991 ?", "parties": [{"titre": "La formation de deux blocs", "idees": [{"nom": "Deux superpuissances", "mots": "etats-unis|americain|urss|sovietique|superpuissance"}, {"nom": "Deux modèles opposés", "mots": "capitalis|communis|liberal|democratie|modele"}, {"nom": "Des alliances", "mots": "otan|pacte de varsovie|plan marshall|alliance|bloc"}]}, {"titre": "Berlin, symbole de la Guerre froide", "idees": [{"nom": "Le blocus de Berlin", "mots": "blocus|pont aerien|1948"}, {"nom": "Le mur de Berlin", "mots": "mur|1961|rideau de fer"}]}, {"titre": "Des crises sans guerre directe, puis la fin", "idees": [{"nom": "Les crises", "mots": "cuba|missiles|coree|vietnam|crise"}, {"nom": "La dissuasion nucléaire", "mots": "nucleaire|bombe|course aux armements|dissuasion|equilibre de la terreur"}, {"nom": "La fin de la Guerre froide", "mots": "chute|1989|1991|gorbatchev|disparition|effondrement"}]}], "dates": [{"an": 1947, "t": "début de la Guerre froide"}, {"an": 1948, "t": "blocus de Berlin"}, {"an": 1961, "t": "construction du mur"}, {"an": 1962, "t": "crise de Cuba"}, {"an": 1989, "t": "chute du mur"}, {"an": 1991, "t": "fin de l'URSS"}], "acteurs": ["Truman", "Staline", "Kennedy", "Khrouchtchev", "Gorbatchev"], "corrige": "Après 1945, les États-Unis et l'URSS, alliés contre l'Allemagne nazie, deviennent rivaux. De 1947 à 1991, ils s'affrontent sans jamais se faire directement la guerre : c'est la Guerre froide. Comment divise-t-elle le monde ? Nous verrons d'abord la formation de deux blocs, puis le symbole de Berlin, et enfin les crises jusqu'à la fin de cet affrontement.\nTout d'abord, deux modèles s'opposent : le modèle libéral et démocratique des États-Unis et le modèle communiste de l'URSS. En 1947, les Américains lancent le plan Marshall pour aider l'Europe. Chaque camp organise ses alliés : l'OTAN à l'Ouest en 1949, le pacte de Varsovie à l'Est en 1955.\nEnsuite, Berlin devient le symbole de cette division. En 1948, Staline organise le blocus de Berlin-Ouest, mais les Américains ravitaillent la ville par un pont aérien. En 1961, la RDA construit un mur pour empêcher les habitants de fuir à l'Ouest.\nDe plus, les deux superpuissances s'affrontent indirectement : en Corée, au Vietnam, ou lors de la crise de Cuba en 1962, où le monde frôle la guerre nucléaire. La peur de l'arme atomique empêche une guerre directe : c'est la dissuasion.\nEnfin, la chute du mur de Berlin en 1989 puis la disparition de l'URSS en 1991 mettent fin à la Guerre froide.\nEn conclusion, la Guerre froide divise le monde en deux blocs rivaux pendant plus de quarante ans. Les États-Unis restent ensuite la seule superpuissance.", "niveau": 2},
+ {"id": "dc-decolonisation", "theme": "Le monde depuis 1945", "sujet": "Dans un développement construit d'une vingtaine de lignes, expliquez comment les peuples colonisés obtiennent leur indépendance après 1945.", "problematique": "Comment les colonies accèdent-elles à l'indépendance après 1945 ?", "parties": [{"titre": "Les causes de la décolonisation", "idees": [{"nom": "L'affaiblissement des métropoles", "mots": "affaibli|seconde guerre|guerre mondiale"}, {"nom": "Les mouvements nationalistes", "mots": "nationalis|independance|indépendantiste|gandhi|ho chi minh"}, {"nom": "Le soutien international", "mots": "onu|etats-unis|urss|anticolonial"}]}, {"titre": "Des indépendances par la négociation", "idees": [{"nom": "L'Inde", "mots": "inde|gandhi|non-violence|1947"}]}, {"titre": "Des indépendances par la guerre", "idees": [{"nom": "L'Indochine", "mots": "indochine|dien bien phu|vietnam|1954"}, {"nom": "L'Algérie", "mots": "algerie|fln|evian|1962|pieds-noirs|harkis"}]}, {"titre": "Les nouveaux États", "idees": [{"nom": "Bandung et le tiers-monde", "mots": "bandung|tiers-monde|non-align"}, {"nom": "Les difficultés", "mots": "pauvrete|developpement|difficult|dependance"}]}], "dates": [{"an": 1947, "t": "indépendance de l'Inde"}, {"an": 1954, "t": "Diên Biên Phu, début de la guerre d'Algérie"}, {"an": 1955, "t": "conférence de Bandung"}, {"an": 1962, "t": "indépendance de l'Algérie"}], "acteurs": ["Gandhi", "Nehru", "Hô Chi Minh", "de Gaulle"], "corrige": "Après 1945, les empires coloniaux européens disparaissent : en une trentaine d'années, la plupart des colonies deviennent des États indépendants. C'est la décolonisation. Comment se fait-elle ? Nous verrons d'abord ses causes, puis les deux chemins vers l'indépendance, la négociation et la guerre, et enfin la naissance de nouveaux États.\nD'abord, la Seconde Guerre mondiale a affaibli les métropoles comme la France et le Royaume-Uni. Dans les colonies, des mouvements nationalistes réclament l'indépendance, soutenus par l'ONU, les États-Unis et l'URSS, hostiles au colonialisme.\nEnsuite, certaines indépendances sont négociées. En Inde, Gandhi mène une lutte non violente : le pays devient indépendant en 1947.\nCependant, d'autres indépendances passent par la guerre. En Indochine, la France est battue à Diên Biên Phu en 1954. La même année commence la guerre d'Algérie, qui oppose l'armée française au FLN ; elle se termine par les accords d'Évian et l'indépendance de l'Algérie en 1962.\nEnfin, les nouveaux États s'affirment : en 1955, la conférence de Bandung condamne le colonialisme et donne naissance au tiers-monde, qui refuse de s'aligner sur les deux blocs. Mais beaucoup de ces pays restent pauvres et dépendants.\nEn conclusion, les colonies obtiennent leur indépendance par la négociation ou par la guerre. La décolonisation transforme la carte du monde et fait naître de nombreux nouveaux États.", "niveau": 3},
+ {"id": "dc-europe", "theme": "Le monde depuis 1945", "sujet": "Dans un développement construit d'une vingtaine de lignes, décrivez les grandes étapes de la construction européenne depuis 1950.", "problematique": "Comment l'Europe se construit-elle depuis 1950 ?", "parties": [{"titre": "Une Europe pour la paix", "idees": [{"nom": "Le projet de paix", "mots": "paix|reconciliation|guerre"}, {"nom": "Les débuts", "mots": "schuman|monnet|ceca|charbon|acier|1951"}, {"nom": "Le traité de Rome", "mots": "rome|1957|cee|marche commun|six"}]}, {"titre": "Une Europe qui s'approfondit", "idees": [{"nom": "Maastricht et l'Union européenne", "mots": "maastricht|1992|union europeenne|citoyennete europeenne"}, {"nom": "L'euro et Schengen", "mots": "euro|monnaie|schengen|libre circulation"}]}, {"titre": "Une Europe qui s'élargit et ses défis", "idees": [{"nom": "Les élargissements", "mots": "elargi|1973|1986|2004|27|pays de l'est"}, {"nom": "Les défis", "mots": "brexit|2020|crise|defi|euroscepti"}]}], "dates": [{"an": 1950, "t": "déclaration Schuman"}, {"an": 1957, "t": "traité de Rome"}, {"an": 1992, "t": "traité de Maastricht"}, {"an": 2002, "t": "l'euro"}, {"an": 2004, "t": "élargissement à l'Est"}, {"an": 2020, "t": "Brexit"}], "acteurs": ["Robert Schuman", "Jean Monnet", "Konrad Adenauer"], "corrige": "Après deux guerres mondiales, des dirigeants européens veulent rapprocher leurs pays pour garantir la paix. À partir de 1950, ils construisent progressivement une Europe unie. Comment cette Europe se construit-elle ? Nous verrons d'abord ses débuts, puis son approfondissement, et enfin ses élargissements et ses défis.\nTout d'abord, le 9 mai 1950, Robert Schuman propose de mettre en commun le charbon et l'acier de la France et de l'Allemagne : la CECA naît en 1951. En 1957, le traité de Rome crée la Communauté économique européenne, un marché commun entre six pays.\nEnsuite, la coopération s'approfondit. En 1992, le traité de Maastricht crée l'Union européenne et une citoyenneté européenne. L'espace Schengen permet de circuler librement, et l'euro devient la monnaie commune en 2002.\nPar ailleurs, l'Europe s'élargit : le Royaume-Uni la rejoint en 1973, l'Espagne et le Portugal en 1986, puis dix pays, surtout d'Europe de l'Est, en 2004. Cependant, elle doit faire face à des défis : crises économiques, montée de l'euroscepticisme et départ du Royaume-Uni en 2020 avec le Brexit.\nEn conclusion, l'Europe s'est construite par étapes, en passant de six pays à vingt-sept États. Projet de paix et de prospérité, elle reste aujourd'hui confrontée à de nombreux défis.", "niveau": 2},
+ {"id": "dc-ve-republique", "theme": "Françaises et Français dans une République repensée", "sujet": "Dans un développement construit d'une vingtaine de lignes, montrez comment la Ve République s'installe et évolue de 1958 au début des années 1980.", "problematique": "Comment la Ve République s'installe-t-elle et évolue-t-elle de 1958 aux années 1980 ?", "parties": [{"titre": "La naissance de la Ve République", "idees": [{"nom": "La crise de 1958", "mots": "crise|ive republique|guerre d'algerie|1958"}, {"nom": "De Gaulle et la Constitution", "mots": "de gaulle|constitution|referendum"}, {"nom": "Un exécutif renforcé", "mots": "president|executif|pouvoirs|suffrage universel|1962"}]}, {"titre": "Une République qui se stabilise", "idees": [{"nom": "La fin de la guerre d'Algérie", "mots": "evian|algerie|1962"}, {"nom": "Mai 68", "mots": "mai 68|1968|etudiant|greve"}, {"nom": "Les successeurs", "mots": "pompidou|giscard"}]}, {"titre": "L'alternance de 1981", "idees": [{"nom": "Mitterrand", "mots": "mitterrand|1981|gauche|alternance"}, {"nom": "Les réformes", "mots": "peine de mort|badinter|abolition|decentralis|cohabitation"}]}], "dates": [{"an": 1958, "t": "naissance de la Ve République"}, {"an": 1962, "t": "élection du président au suffrage universel direct"}, {"an": 1968, "t": "Mai 68"}, {"an": 1981, "t": "élection de Mitterrand"}], "acteurs": ["de Gaulle", "Pompidou", "Giscard d'Estaing", "Mitterrand"], "corrige": "En 1958, la IVe République, paralysée par la guerre d'Algérie, s'effondre. Le général de Gaulle revient au pouvoir et fonde une nouvelle République. Comment la Ve République s'installe-t-elle et évolue-t-elle ? Nous verrons d'abord sa naissance, puis sa stabilisation, et enfin l'alternance de 1981.\nD'abord, de Gaulle fait adopter par référendum, en septembre 1958, une nouvelle Constitution qui renforce le pouvoir exécutif, en particulier celui du président de la République. En 1962, une réforme décide que le président sera élu au suffrage universel direct.\nEnsuite, la République se stabilise. En 1962, les accords d'Évian mettent fin à la guerre d'Algérie. En Mai 68, une grande crise étudiante et sociale secoue le pays, mais le régime résiste. Après le départ de De Gaulle en 1969, Georges Pompidou puis Valéry Giscard d'Estaing lui succèdent.\nEnfin, en 1981, la gauche arrive au pouvoir avec l'élection de François Mitterrand : c'est la première alternance de la Ve République. Son gouvernement abolit la peine de mort, sur proposition de Robert Badinter, et lance la décentralisation. En 1986, la première cohabitation montre que les institutions s'adaptent.\nEn conclusion, la Ve République, née d'une crise en 1958, s'est imposée comme un régime stable, capable de supporter l'alternance et la cohabitation.", "niveau": 3},
+ {"id": "dc-femmes", "theme": "Françaises et Français dans une République repensée", "sujet": "Dans un développement construit d'une vingtaine de lignes, montrez que la place des femmes dans la société française évolue des années 1950 aux années 1980.", "problematique": "Comment la place des femmes évolue-t-elle en France des années 1950 aux années 1980 ?", "parties": [{"titre": "Des femmes encore dominées dans les années 1950", "idees": [{"nom": "La femme au foyer", "mots": "foyer|mere|menag|enfant"}, {"nom": "La dépendance au mari", "mots": "mari|autorisation|chef de famille|compte"}, {"nom": "Le droit de vote récent", "mots": "droit de vote|1944|vote"}]}, {"titre": "Des luttes et des lois", "idees": [{"nom": "Les mouvements féministes", "mots": "feminis|mlf|beauvoir|manifest|lutte"}, {"nom": "Les lois", "mots": "1965|neuwirth|contracepti|1967|veil|ivg|avortement|1975"}]}, {"titre": "Une société transformée, des inégalités qui persistent", "idees": [{"nom": "Le travail et les études", "mots": "travail|emploi|etude|universit|metier|salari"}, {"nom": "Les inégalités persistantes", "mots": "inegal|salaire|parite|2000|discrimination"}]}], "dates": [{"an": 1944, "t": "droit de vote"}, {"an": 1965, "t": "liberté de travailler sans l'accord du mari"}, {"an": 1967, "t": "loi Neuwirth"}, {"an": 1975, "t": "loi Veil"}], "acteurs": ["Simone Veil", "Simone de Beauvoir", "Lucien Neuwirth"], "corrige": "Dans les années 1950, les Françaises ont obtenu le droit de vote depuis peu, mais elles restent en grande partie soumises à leur mari. En trente ans, leur place change profondément. Comment évolue-t-elle ? Nous verrons d'abord leur situation dans les années 1950, puis les luttes et les lois qui la transforment, et enfin les changements et les limites de cette évolution.\nTout d'abord, dans les années 1950, les femmes votent depuis 1944, mais beaucoup sont mères au foyer. Une femme mariée doit avoir l'autorisation de son mari pour travailler ou ouvrir un compte bancaire.\nEnsuite, des femmes se mobilisent : Simone de Beauvoir dénonce leur condition dans Le Deuxième Sexe dès 1949, et le Mouvement de libération des femmes manifeste après 1968. Des lois changent leur vie : en 1965, elles peuvent travailler sans l'accord de leur mari ; en 1967, la loi Neuwirth autorise la contraception ; en 1975, la loi Veil légalise l'IVG.\nEnfin, la société se transforme : les femmes font des études plus longues et sont de plus en plus nombreuses à travailler. Cependant, des inégalités demeurent, notamment de salaire, et il faut attendre 2000 pour une loi sur la parité en politique.\nEn conclusion, des années 1950 aux années 1980, les femmes conquièrent de nouveaux droits et une plus grande autonomie. Pourtant, l'égalité entre les femmes et les hommes reste encore aujourd'hui un combat.", "niveau": 2}];
+/* ===================== DÉVELOPPEMENT CONSTRUIT (histoire, ordinateur seulement) =====================
+   L'élève écrit librement sur un brouillon puis sur sa copie (on passe de l'un à l'autre), et rend sa copie.
+   La correction analyse tout le texte : structure (introduction, parties, conclusion), problématique et annonce du plan,
+   connecteurs logiques et transitions, connaissances (idées attendues de chaque partie, dates, acteurs, exemples),
+   expression. L'orthographe est entièrement corrigée (mot par mot, avec suggestions) mais n'enlève aucun point. */
+const dcNorm = t => Array.from(String(t || "")).map(c => { if (c === "’" || c === "‘") return "'"; if (c === "œ" || c === "Œ") return "o"; if (c === "æ" || c === "Æ") return "a"; const d = c.normalize("NFD")[0]; return d.length === 1 ? d.toLowerCase() : c.toLowerCase(); }).join("");
+// recherche d'une alternative (radical ou expression) : début de mot obligatoire ; renvoie [début, fin] dans le texte
+const dcChercher = (n, alt) => { const out = []; const a = dcNorm(alt).trim(); if (!a) return out; let i = n.indexOf(a);
+  while (i >= 0){ if (i === 0 || !/[a-z0-9]/.test(n[i - 1])){ let j = i + a.length; while (j < n.length && /[a-z0-9-]/.test(n[j])) j++; out.push([i, j]); } i = n.indexOf(a, i + 1); } return out; };
+const dcTrouve = (n, mots) => String(mots).split("|").flatMap(a => dcChercher(n, a));
+const DC_CONN = {
+  chronologie: ["tout d'abord", "d'abord", "dans un premier temps", "premierement", "en premier lieu", "ensuite", "puis", "dans un second temps", "dans un deuxieme temps", "dans un troisieme temps", "par la suite", "enfin", "des lors", "a partir de", "apres", "plus tard"],
+  ajout: ["de plus", "en outre", "par ailleurs", "egalement", "de meme", "d'autre part", "d'une part", "non seulement"],
+  opposition: ["cependant", "pourtant", "toutefois", "neanmoins", "en revanche", "mais", "alors que", "tandis que", "malgre", "au contraire"],
+  cause: ["parce que", "puisque", "en effet", "a cause de", "grace a", "en raison de", "car"],
+  consequence: ["par consequent", "c'est pourquoi", "si bien que", "de ce fait", "en consequence", "donc", "ainsi", "alors"],
+  exemple: ["par exemple", "notamment", "comme le montre", "en particulier", "c'est le cas"],
+  conclusion: ["en conclusion", "pour conclure", "en definitive", "en somme", "pour finir", "finalement", "en resume", "en bref"]
+};
+const NOMS_CONN = {chronologie: "chronologie (d'abord, ensuite, enfin…)", ajout: "ajout (de plus, par ailleurs…)", opposition: "opposition (cependant, pourtant…)", cause: "cause (car, en effet…)", consequence: "conséquence (donc, ainsi…)", exemple: "exemple (par exemple, notamment…)", conclusion: "conclusion (en conclusion, pour conclure…)"};
+// vocabulaire d'histoire que le dictionnaire ne connaît pas toujours
+const DC_LEXIQUE = new Set("munitionnette munitionnettes poilu poilus tirailleur tirailleurs koulak koulaks goulag goulags kolkhoze kolkhozes sovkhoze sovkhozes stalinien stalinienne staliniens staliniennes nazi nazie nazis nazies sa ss gestapo führer reich wehrmacht einsatzgruppen shoah génocide génocides vichyste vichystes collaborationniste collaborationnistes maquisard maquisards fln otan ue cee ceca onu urss rda rfa pcf sfio mrp rpr gaullien gaullienne gaulliste gaullistes décolonisation décolonisations néocolonialisme tiers-monde tiers-mondiste non-alignés non-alignement euroscepticisme eurosceptique eurosceptiques bipolarisation totalitaire totalitaires totalitarisme totalitarismes antisémitisme antisémite antisémites endoctrinement embrigadement septennat quinquennat cohabitation cohabitations".split(" "));
+const DC_FAMILIER = ["trop bien", "genre", "truc", "en gros", "du coup", "grave", "ouf", "trop de", "plein de", "bah", "ben", "mec", "nul", "un max", "ok ", "super ", "carrement", "hyper"];
+const DC_FAUTES = [[/\bils (a|est)\b/gi, m => m.replace(/a$/i, "ont").replace(/est$/i, "sont"), "Accord sujet-verbe : « ils » demande un verbe au pluriel."],
+  [/\b(il|elle|on) (ont|sont)\b/gi, m => m.replace(/ont$/i, "a").replace(/sont$/i, "est"), "Accord sujet-verbe : sujet au singulier."],
+  [/\ba partir d/gi, m => m.replace(/^a/i, x => x === "A" ? "À" : "à"), "« à partir de » : préposition, avec un accent."],
+  [/\bgrace a\b/gi, () => "grâce à", "« grâce à » : accent circonflexe et accent grave."],
+  [/\ba cause d/gi, m => m.replace(/^a/i, x => x === "A" ? "À" : "à"), "« à cause de » : préposition, avec un accent."],
+  [/\bjusqu'a\b/gi, () => "jusqu'à", "« jusqu'à » : préposition, avec un accent."],
+  [/\bc'est a dire\b/gi, () => "c'est-à-dire", "« c'est-à-dire » s'écrit avec des traits d'union."],
+  [/\bpendant que\b(?=[^.]*\bpendant que\b)/gi, null, null],
+  [/\b(\d{4})s\b/g, m => "années " + m.slice(0, -1), "On écrit « les années 1950 », pas « 1950s »."],
+  [/\bils (ont|sont) (\w+)ait\b/gi, null, null]].filter(x => x[1]);
+let dcEtat = {id: null, onglet: "copie", rendu: null};
+const dcCle = (id, k) => `helper.dc.${id}.${k}`;
+const dcLire = (id, k) => lsGet(dcCle(id, k)) || "";
+const dcEcrire = (id, k, v) => { try { localStorage.setItem(dcCle(id, k), v); } catch {} };
+const nbMotsDc = t => (String(t).match(/[\p{L}\d][\p{L}\d'’-]*/gu) || []).length;
+
+function sectionDeveloppements(){
+  if (estTelephone()) return `<div class="exos-section dc-section"><h3>${iconeDc(18)} Développements construits</h3><p class="doux">Les développements construits (rédaction libre, brouillon et copie, correction détaillée) sont disponibles sur ordinateur.</p></div>`;
+  const notes = (prog && prog.dc) || {};
+  const themes = [...new Set(SUJETS_DC.map(s => s.theme))];
+  return `<div class="exos-section dc-section"><h3>${iconeDc(18)} Développements construits</h3>
+    <p class="doux">Comme au brevet : tu réponds à une problématique en rédigeant une vingtaine de lignes, avec une introduction, des parties reliées par des connecteurs et une conclusion. Brouillon et copie, puis une correction complète de ta copie.</p>
+    ${themes.map(th => { const ls = SUJETS_DC.filter(s => s.theme === th); return `<div class="exos-groupe"><h4><span>${esc(th)}</span><small>${ls.length} sujet${ls.length > 1 ? "s" : ""}</small></h4><div class="liste">${ls.map(s => {
+      const n = notes[s.id], encours = !!dcLire(s.id, "copie").trim() || !!dcLire(s.id, "brouillon").trim();
+      return `<button type="button" data-dc="${esc(s.id)}"><span class="exo-tete">${iconeDc(36)}<span class="titre"><strong>${esc(s.problematique)}</strong><span class="doux" style="font-size:.85rem">Développement construit · ${s.parties.length} parties attendues · une vingtaine de lignes</span><span class="exo-types">${badgeNiveau({niveau: s.niveau, exos: []})}${encours && n === undefined ? `<span class="exo-type">✎ Copie commencée</span>` : ""}</span></span></span>
+        <span class="etat ${n >= 14 ? "fait" : ""}">${n === undefined ? "Non commencé" : "Meilleure note " + String(n).replace(".", ",") + "/20"}</span></button>`; }).join("")}</div></div>`; }).join("")}
+  </div>`;
+}
+function iconeDc(h = 36){ const w = Math.round(h * .82); return `<svg width="${w}" height="${h}" viewBox="0 0 36 44" aria-hidden="true" class="ico-dc"><path d="M4 2h20l8 8v32H4z" fill="#d9a86c"/><path d="M24 2v8h8" fill="#b9864a"/><g stroke="#4a2f14" stroke-width="2" stroke-linecap="round"><path d="M9 16h18M9 21h18M9 26h14M9 31h18M9 36h10"/></g><path d="M9 11h9" stroke="#4a2f14" stroke-width="3" stroke-linecap="round"/></svg>`; }
+
+function lancerDeveloppement(id){
+  const s = SUJETS_DC.find(x => x.id === id); if (!s) return;
+  if (estTelephone()){ toast("Le développement construit se fait sur ordinateur."); return; }
+  rafraichir = null; dcEtat = {id, onglet: dcEtat.id === id ? dcEtat.onglet : "brouillon", rendu: null};
+  const z = zone();
+  z.innerHTML = entete("Histoire · Développement construit", esc(s.theme)) + `
+    <div class="dc-page">
+      <div class="dc-sujet"><span class="mono">Sujet</span><p class="dc-consigne">${esc(s.sujet)}</p>
+        <div class="dc-pb"><span>Problématique</span><b>${esc(s.problematique)}</b></div></div>
+      <div class="dc-barre">
+        ${segment("dc-onglet", [["brouillon", "✎ Brouillon"], ["copie", "📄 Copie à rendre"]], dcEtat.onglet)}
+        <span class="dc-compteur" id="dc-compteur"></span>
+        <button type="button" class="mini-btn" id="dc-recopier" title="Copier le contenu du brouillon à la fin de la copie">Recopier le brouillon dans la copie</button>
+      </div>
+      <div class="dc-zone">
+        <div class="dc-feuille dc-brouillon" id="dc-f-brouillon"${dcEtat.onglet === "brouillon" ? "" : " hidden"}>
+          <textarea id="dc-t-brouillon" spellcheck="false" placeholder="Ton brouillon : mots-clés du sujet, dates, acteurs, idées, plan… Écris librement, il n'est pas corrigé."></textarea>
+          <aside class="dc-methode"><b>Méthode</b><ol>
+            <li><b>Analyse le sujet</b> : de quoi parle-t-on ? Quelles dates (bornes) ? Quels mots-clés ?</li>
+            <li><b>Rassemble tes connaissances</b> : dates, acteurs, lieux, chiffres, notions.</li>
+            <li><b>Fais un plan</b> en ${s.parties.length} parties (un paragraphe par partie).</li>
+            <li><b>Introduction</b> : présente le sujet, pose la problématique, annonce le plan.</li>
+            <li><b>Développement</b> : commence chaque partie par un connecteur (D'abord, Ensuite, Enfin…), donne des exemples précis.</li>
+            <li><b>Conclusion</b> : réponds à la problématique (En conclusion…), puis ouvre éventuellement.</li>
+            <li>Va à la ligne pour chaque nouveau paragraphe.</li></ol></aside>
+        </div>
+        <div class="dc-feuille dc-copie" id="dc-f-copie"${dcEtat.onglet === "copie" ? "" : " hidden"}>
+          <textarea id="dc-t-copie" spellcheck="false" placeholder="Ta copie : introduction, parties, conclusion. Va à la ligne à chaque nouveau paragraphe."></textarea>
+        </div>
+      </div>
+      <p class="statut" id="dc-msg" role="status"></p>
+      <div class="rangee"><button class="btn" type="button" id="dc-rendre">Rendre ma copie</button><button class="btn sec" type="button" id="dc-effacer">Tout effacer</button><button class="btn sec" type="button" id="dc-retour">Autres sujets</button></div>
+      <div id="dc-correction"></div>
+    </div>`;
+  const tb = $("#dc-t-brouillon"), tc = $("#dc-t-copie");
+  tb.value = dcLire(id, "brouillon"); tc.value = dcLire(id, "copie");
+  const compter = () => { const n = nbMotsDc(tc.value), l = Math.round(n / 11); $("#dc-compteur").innerHTML = `Copie : <b>${n}</b> mots · environ <b>${l}</b> ligne${l > 1 ? "s" : ""} manuscrite${l > 1 ? "s" : ""} <span class="doux">(objectif : une vingtaine)</span>`; };
+  tb.oninput = () => dcEcrire(id, "brouillon", tb.value);
+  tc.oninput = () => { dcEcrire(id, "copie", tc.value); compter(); };
+  compter();
+  z.querySelectorAll("#dc-onglet button").forEach(b => b.onclick = () => { dcEtat.onglet = b.dataset.v; z.querySelectorAll("#dc-onglet button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    $("#dc-f-brouillon").hidden = b.dataset.v !== "brouillon"; $("#dc-f-copie").hidden = b.dataset.v !== "copie"; (b.dataset.v === "copie" ? tc : tb).focus(); });
+  $("#dc-recopier").onclick = () => { if (!tb.value.trim()) return toast("Le brouillon est vide."); tc.value = (tc.value.trim() ? tc.value.replace(/\s+$/, "") + "\n" : "") + tb.value.trim(); dcEcrire(id, "copie", tc.value); compter();
+    z.querySelector('#dc-onglet button[data-v="copie"]').click(); toast("Brouillon recopié dans la copie : mets-le maintenant au propre."); };
+  deuxClics($("#dc-effacer"), () => { tb.value = tc.value = ""; dcEcrire(id, "brouillon", ""); dcEcrire(id, "copie", ""); compter(); $("#dc-correction").innerHTML = ""; });
+  $("#dc-retour").onclick = () => changerVue("exos");
+  $("#dc-rendre").onclick = async () => {
+    const texte = tc.value.trim(), msg = $("#dc-msg");
+    if (nbMotsDc(texte) < 30){ msg.className = "statut erreur"; msg.textContent = "Ta copie est presque vide : rédige ton développement (une vingtaine de lignes) dans « Copie à rendre »."; if (dcEtat.onglet !== "copie") z.querySelector('#dc-onglet button[data-v="copie"]').click(); return; }
+    msg.className = "statut ok"; msg.textContent = "Correction de ta copie…";
+    await chargerDico();
+    const r = analyserDeveloppement(s, tc.value);
+    msg.textContent = "";
+    afficherCorrectionDc(s, r, tc);
+    prog.dc = prog.dc || {}; const avant = prog.dc[s.id]; let gain = 0;
+    if (avant === undefined || r.note > avant){ gain = Math.round((r.note - (avant || 0)) * 2); prog.dc[s.id] = r.note; prog.points += gain; sauver(); }
+    if (gain) toast(`+${gain} points`);
+  };
+}
+
+/* ----- Analyse de la copie ----- */
+function analyserDeveloppement(s, brut){
+  const texte = String(brut).replace(/\r/g, "").replace(/[ \t]+\n/g, "\n");
+  const paras = []; let pos = 0;
+  texte.split("\n").forEach(l => { const d = texte.indexOf(l, pos); pos = d + l.length; if (l.trim()) paras.push({t: l, debut: d, fin: d + l.length}); });
+  const n = dcNorm(texte), mots = nbMotsDc(texte), np = paras.length;
+  const marques = [];   // [début, fin, classe, info]
+  const pn = paras.map(p => dcNorm(p.t));
+  // --- connecteurs
+  const conns = [];
+  Object.entries(DC_CONN).forEach(([cat, ls]) => ls.forEach(c => { dcChercher(n, c).forEach(([a]) => { const b = a + dcNorm(c).length;
+    if (/[a-z]/.test(n[b] || "")) return; if (!conns.some(x => x.a <= a && x.b >= b)) conns.push({a, b, cat, txt: texte.slice(a, b)}); }); }));
+  conns.forEach(c => marques.push([c.a, c.b, "dc-m-conn", "Connecteur : " + NOMS_CONN[c.cat].split(" (")[0]]));
+  const cats = new Set(conns.map(c => c.cat));
+  // --- dates et chiffres
+  const dates = []; const reDate = /\b(1[5-9]\d\d|20[0-2]\d)\b/g; let m;
+  while ((m = reDate.exec(texte))){ dates.push(+m[1]); marques.push([m.index, m.index + 4, "dc-m-date", "Date"]); }
+  const datesAtt = s.dates.filter(d => dates.includes(d.an));
+  const acteurs = s.acteurs.filter(a => dcTrouve(n, a.split(" ").slice(-1)[0]).length);
+  acteurs.forEach(a => dcTrouve(n, a.split(" ").slice(-1)[0]).forEach(([x, y]) => marques.push([x, y, "dc-m-acteur", "Acteur"])));
+  // --- idées attendues, partie par partie
+  const idees = s.parties.map((p, ip) => p.idees.map(id => { const occ = dcTrouve(n, id.mots); occ.forEach(([x, y]) => marques.push([x, y, "dc-m-notion", "Notion : " + id.nom])); return {...id, ip, ok: occ.length > 0, occ}; }));
+  const toutes = idees.flat(), couverture = toutes.filter(i => i.ok).length / toutes.length;
+  // --- structure : introduction, développement, conclusion
+  const intro = np >= 2 ? pn[0] : "", concl = np >= 3 ? pn[np - 1] : "", dev = np >= 3 ? pn.slice(1, -1) : np === 2 ? pn.slice(1) : pn;
+  const motsPb = dcNorm(s.problematique).split(/[^a-z0-9-]+/).filter(w => w.length > 4 && !["comment", "quelle", "quoi", "pourquoi", "peut-on", "entre", "apres", "depuis", "est-elle", "evolue-t-elle", "s'installe-t-elle", "accedent-elles"].includes(w));
+  const reprendPb = t => motsPb.filter(w => t.includes(w.slice(0, Math.max(5, w.length - 3)))).length;
+  const debutPara = t => t.slice(0, 60);
+  const connDebut = t => Object.entries(DC_CONN).some(([cat, ls]) => ["chronologie", "ajout", "opposition", "conclusion", "consequence"].includes(cat) && ls.some(c => debutPara(t).startsWith(dcNorm(c)) || new RegExp("^[^.]{0,25}\\b" + dcNorm(c).replace(/'/g, "'")).test(debutPara(t))));
+  const critIntro = [
+    {ok: !!intro && (/\b1[89]\d\d|20[0-2]\d\b/.test(intro) || idees.flat().some(i => dcTrouve(intro, i.mots).length)), t: "Présenter le sujet (contexte, dates, de quoi on parle)"},
+    {ok: !!intro && (intro.includes("?") || reprendPb(intro) >= 2 || /nous (allons|verrons|nous demanderons)|on (peut|va) se demander|il s'agit de/.test(intro)), t: "Poser la problématique"},
+    {ok: !!intro && ((intro.match(/\b(d'abord|tout d'abord|dans un premier temps|premiere partie|puis|ensuite|enfin|dans un second temps|dans un deuxieme temps)\b/g) || []).length >= 2 || /nous verrons|nous etudierons|nous analyserons|nous montrerons/.test(intro)), t: "Annoncer le plan"}];
+  // chaque partie attendue doit avoir son paragraphe
+  const partieDe = dev.map(t => { const sc = s.parties.map(p => p.idees.filter(i => dcTrouve(t, i.mots).length).length); const best = Math.max(...sc); return best ? sc.indexOf(best) : -1; });
+  const partiesTraitees = new Set(partieDe.filter(x => x >= 0));
+  const devConn = dev.map(connDebut);
+  const critConcl = [
+    {ok: !!concl && /^(en conclusion|pour conclure|en definitive|en somme|pour finir|finalement|ainsi|en resume|en bref|donc)/.test(concl.trim()), t: "Commencer par un connecteur de conclusion"},
+    {ok: !!concl && (reprendPb(concl) >= 2 || /\b(car|parce que|donc|ainsi)\b/.test(concl)), t: "Répondre clairement à la problématique"},
+    {ok: !!concl && (/\?/.test(concl) || /aujourd'hui|plus tard|apres|ensuite|encore|annonce|ouvre/.test(concl)), t: "Ouvrir (suite des événements, lien avec aujourd'hui)"}];
+  // --- expression
+  const phrases = texte.split(/(?<=[.!?…])\s+/).filter(x => nbMotsDc(x) > 0), longues = phrases.filter(x => nbMotsDc(x) > 45);
+  const familier = DC_FAMILIER.filter(f => (" " + n + " ").includes(" " + f));
+  const je = (n.match(/\b(je|j'|moi je|mon avis)\b/g) || []).length;
+  // --- orthographe (sans pénalité)
+  const fautes = [];
+  const lexique = new Set((s.acteurs.join(" ") + " " + s.sujet + " " + s.problematique + " " + s.corrige + " " + s.parties.map(p => p.titre + " " + p.idees.map(i => i.nom).join(" ")).join(" ")).replace(/’/g, "'").split(/[^\p{L}'-]+/u).map(x => motAVerifier(x).toLowerCase()).filter(Boolean));
+  const reMot = /[\p{L}][\p{L}'’-]*/gu; let w;
+  while ((w = reMot.exec(texte))){ const mot = w[0].replace(/[-'’]+$/, ""); const mv = motAVerifier(mot).toLowerCase(); if (motConnu(mot) || lexique.has(mv) || lexique.has(mv.replace(/s$/, "")) || DC_LEXIQUE.has(mv)) continue;
+    fautes.push({a: w.index, b: w.index + mot.length, mot, sugg: suggestionsOrtho(mot, 3), type: "Orthographe"}); }
+  DC_FAUTES.forEach(([re, f, exp]) => { let x; re.lastIndex = 0; while ((x = re.exec(texte))){ const ok = f(x[0]); if (ok !== x[0]) fautes.push({a: x.index, b: x.index + x[0].length, mot: x[0], sugg: [ok], type: "Grammaire", exp}); } });
+  let posPh = 0; phrases.forEach(ph => { let i = texte.indexOf(ph, posPh); if (i < 0) return; posPh = i + ph.length; i += ph.length - ph.trimStart().length; const c = texte[i]; if (c && /\p{Ll}/u.test(c)){ const mt = texte.slice(i).match(/^[\p{L}'’-]+/u)[0]; fautes.push({a: i, b: i + mt.length, mot: mt, sugg: [mt[0].toUpperCase() + mt.slice(1)], type: "Majuscule", exp: "Une phrase commence par une majuscule."}); } });
+  paras.forEach(p => { const t = p.t.trimEnd(); if (t && !/[.!?…»)]$/.test(t)){ const mt = t.match(/[^\s]+$/)[0]; fautes.push({a: p.debut + t.length - mt.length, b: p.debut + t.length, mot: mt, sugg: [mt + "."], type: "Ponctuation", exp: "Termine chaque paragraphe par un point."}); } });
+  fautes.forEach(f => marques.push([f.a, f.b, "dc-m-faute", f.type + (f.sugg.length ? " → " + f.sugg.join(", ") : "")]));
+  // --- barème (sur 20) : l'orthographe ne compte pas
+  const pIntro = critIntro.filter(c => c.ok).length;                                            // /3
+  const ratioDates = Math.min(1, datesAtt.length / Math.min(3, s.dates.length)), precis = Math.min(1, (new Set(dates).size + acteurs.length) / 4);
+  let pConn = 5 * Math.min(1, couverture / .7) + 1.5 * ratioDates + 1.5 * precis;                // /8
+  const pStruct = (np >= 4 ? 1 : np === 3 ? .6 : np === 2 ? .3 : 0) + 1.5 * (partiesTraitees.size / s.parties.length);   // /2,5
+  const pLiens = (dev.length ? 1 * devConn.filter(Boolean).length / dev.length : 0) + 1.5 * Math.min(1, cats.size / 4);   // /2,5
+  const pConcl = (critConcl[0].ok ? 1 : 0) + (critConcl[1].ok ? 1.5 : 0) + (critConcl[2].ok ? .5 : 0);   // /3
+  const pExpr = Math.max(0, 1 - .5 * (familier.length > 0) - .25 * (longues.length > 0) - .25 * (je > 2));   // /1
+  let note = pIntro + pConn + pStruct + pLiens + pConcl + pExpr;
+  const limites = [];
+  if (mots < 120){ note = Math.min(note, 8); limites.push(`Ta copie est trop courte (${mots} mots) : la note est plafonnée à 8/20. Vise une vingtaine de lignes (220 à 350 mots).`); }
+  else if (mots < 200){ note -= 1; limites.push(`Ta copie est un peu courte (${mots} mots) : −1 point. Vise une vingtaine de lignes (220 à 350 mots).`); }
+  if (couverture < .15){ note = Math.min(note, 6); limites.push("Ta copie semble hors sujet : très peu d'idées attendues ont été trouvées. Relis bien le sujet et la problématique."); }
+  note = Math.max(0, Math.min(20, Math.round(note * 2) / 2));
+  return {note, mots, np, paras, intro: {pts: pIntro, crit: critIntro}, conn: {pts: pConn, couverture, idees, datesAtt, dates: [...new Set(dates)], acteurs},
+    struct: {pts: pStruct, partieDe, partiesTraitees, nbDev: dev.length}, liens: {pts: pLiens, cats, devConn, conns}, concl: {pts: pConcl, crit: critConcl},
+    expr: {pts: pExpr, familier, longues, je}, fautes, marques, limites};
+}
+
+/* ----- Affichage de la correction ----- */
+function afficherCorrectionDc(s, r, tc){
+  const barre = (pts, max) => `<span class="dc-jauge"><i style="width:${Math.round(pts / max * 100)}%"></i></span><b class="dc-pts">${String(Math.round(pts * 2) / 2).replace(".", ",")}<small>/${String(max).replace(".", ",")}</small></b>`;
+  const ok = (b, t) => `<li class="${b ? "ok" : "ko"}">${b ? "✓" : "✗"} ${t}</li>`;
+  const lbl = i => i === 0 && r.np >= 2 ? "Introduction" : i === r.np - 1 && r.np >= 3 ? "Conclusion" : (() => { const k = r.np >= 3 ? i - 1 : r.np === 2 ? i - 1 : i, p = r.struct.partieDe[k]; return `Partie ${k + 1}` + (p >= 0 ? ` · ${s.parties[p].titre}` : " · thème non identifié"); })();
+  // copie annotée
+  const priorite = {"dc-m-faute": 5, "dc-m-conn": 4, "dc-m-date": 3, "dc-m-acteur": 2, "dc-m-notion": 1};
+  const annoter = (deb, fin) => { const t = tc.value.slice(deb, fin), ms = r.marques.filter(([a, b]) => a >= deb && b <= fin).sort((x, y) => x[0] - y[0] || priorite[y[2]] - priorite[x[2]]);
+    let out = "", i = 0; ms.forEach(([a, b, cl, info]) => { a -= deb; b -= deb; if (a < i) return; out += esc(t.slice(i, a)) + `<span class="${cl}" title="${esc(info)}">${esc(t.slice(a, b))}</span>`; i = b; }); return out + esc(t.slice(i)); };
+  const copieHtml = r.paras.map((p, i) => `<div class="dc-para"><span class="dc-para-lbl">${esc(lbl(i))}</span><p>${annoter(p.debut, p.fin)}</p></div>`).join("");
+  const manquantes = s.parties.map((p, ip) => { const ko = r.conn.idees[ip].filter(i => !i.ok); return ko.length ? `<li><b>${esc(p.titre)}</b> : ${ko.map(i => esc(i.nom)).join(" · ")}</li>` : ""; }).join("");
+  const catsManq = Object.keys(DC_CONN).filter(c => !r.liens.cats.has(c) && c !== "conclusion");
+  const parType = {}; r.fautes.forEach(f => { (parType[f.type] = parType[f.type] || []).push(f); });
+  const mention = r.note >= 16 ? "Très bon développement" : r.note >= 13 ? "Bon développement" : r.note >= 10 ? "Développement correct, à approfondir" : r.note >= 6 ? "Développement fragile" : "Développement à reprendre";
+  $("#dc-correction").innerHTML = `
+    <div class="dc-corr">
+      <div class="dc-note"><div class="dc-note-n">${String(r.note).replace(".", ",")}<small>/20</small></div><div><b>${mention}</b><p class="doux">${r.mots} mots · ${r.np} paragraphe${r.np > 1 ? "s" : ""} · ${r.fautes.length} faute${r.fautes.length > 1 ? "s" : ""} relevée${r.fautes.length > 1 ? "s" : ""} (sans retrait de points)</p></div></div>
+      ${r.limites.length ? `<div class="dc-alerte">${r.limites.map(esc).join("<br>")}</div>` : ""}
+      <div class="dc-grille">
+        <div class="dc-crit"><div class="dc-crit-t"><span>Introduction</span>${barre(r.intro.pts, 3)}</div><ul>${r.intro.crit.map(c => ok(c.ok, c.t)).join("")}</ul></div>
+        <div class="dc-crit"><div class="dc-crit-t"><span>Connaissances</span>${barre(r.conn.pts, 8)}</div><ul>
+          ${ok(r.conn.couverture >= .7, `Idées attendues : ${Math.round(r.conn.couverture * 100)} % trouvées`)}
+          ${ok(r.conn.datesAtt.length >= Math.min(3, s.dates.length), `Dates repères : ${r.conn.datesAtt.length ? r.conn.datesAtt.map(d => `${d.an} (${esc(d.t)})`).join(", ") : "aucune des dates clés"}`)}
+          ${ok(r.conn.dates.length + r.conn.acteurs.length >= 4, `Exemples précis : ${r.conn.dates.length} date${r.conn.dates.length > 1 ? "s" : ""}, ${r.conn.acteurs.length} acteur${r.conn.acteurs.length > 1 ? "s" : ""}${r.conn.acteurs.length ? " (" + r.conn.acteurs.map(esc).join(", ") + ")" : ""}`)}</ul>
+          ${manquantes ? `<details class="dc-det"><summary>Ce qu'il manque dans ta copie</summary><ul>${manquantes}</ul></details>` : ""}</div>
+        <div class="dc-crit"><div class="dc-crit-t"><span>Structure</span>${barre(r.struct.pts, 2.5)}</div><ul>
+          ${ok(r.np >= 4, r.np >= 4 ? "Des paragraphes bien séparés (introduction, parties, conclusion)" : `Seulement ${r.np} paragraphe${r.np > 1 ? "s" : ""} : va à la ligne pour l'introduction, chaque partie et la conclusion`)}
+          ${ok(r.struct.partiesTraitees.size === s.parties.length, `${r.struct.partiesTraitees.size} partie${r.struct.partiesTraitees.size > 1 ? "s" : ""} sur ${s.parties.length} traitée${r.struct.partiesTraitees.size > 1 ? "s" : ""} dans un paragraphe à part`)}
+          ${r.struct.partieDe.length > 1 && new Set(r.struct.partieDe.filter(x => x >= 0)).size < r.struct.partieDe.filter(x => x >= 0).length ? ok(false, "Deux paragraphes parlent de la même chose : regroupe-les ou change d'idée") : ""}</ul></div>
+        <div class="dc-crit"><div class="dc-crit-t"><span>Connecteurs et transitions</span>${barre(r.liens.pts, 2.5)}</div><ul>
+          ${ok(r.liens.devConn.length && r.liens.devConn.every(Boolean), r.liens.devConn.length ? `Connecteur au début des parties : ${r.liens.devConn.filter(Boolean).length}/${r.liens.devConn.length}` : "Pas de partie identifiée")}
+          ${ok(r.liens.cats.size >= 4, `Variété : ${r.liens.cats.size} type${r.liens.cats.size > 1 ? "s" : ""} de connecteurs${r.liens.cats.size ? " (" + [...r.liens.cats].map(c => NOMS_CONN[c].split(" (")[0]).join(", ") + ")" : ""}`)}</ul>
+          ${catsManq.length ? `<p class="dc-conseil">Pense aussi à : ${catsManq.slice(0, 3).map(c => esc(NOMS_CONN[c])).join(" ; ")}.</p>` : ""}</div>
+        <div class="dc-crit"><div class="dc-crit-t"><span>Conclusion</span>${barre(r.concl.pts, 3)}</div><ul>${r.concl.crit.map(c => ok(c.ok, c.t)).join("")}</ul></div>
+        <div class="dc-crit"><div class="dc-crit-t"><span>Expression</span>${barre(r.expr.pts, 1)}</div><ul>
+          ${ok(!r.expr.familier.length, r.expr.familier.length ? `Langage familier : « ${r.expr.familier.map(esc).join(" », « ")} »` : "Langage soutenu, adapté à l'histoire")}
+          ${ok(!r.expr.longues.length, r.expr.longues.length ? `${r.expr.longues.length} phrase${r.expr.longues.length > 1 ? "s" : ""} trop longue${r.expr.longues.length > 1 ? "s" : ""} (plus de 45 mots) : coupe-les` : "Phrases de longueur raisonnable")}
+          ${ok(r.expr.je <= 2, r.expr.je > 2 ? "Évite « je » : en histoire, on écrit de façon neutre (« nous verrons… »)" : "Écriture neutre et objective")}</ul></div>
+      </div>
+      <div class="dc-ortho"><div class="dc-crit-t"><span>Orthographe, grammaire et ponctuation</span><span class="dc-zero">ne compte pas dans la note</span></div>
+        ${r.fautes.length ? Object.entries(parType).map(([t, ls]) => `<p class="dc-ortho-t">${esc(t)} (${ls.length})</p><div class="dc-fautes">${ls.slice(0, 40).map((f, k) => `<span class="dc-faute"><s>${esc(f.mot)}</s>${f.sugg.length ? ` → ${f.sugg.map(x => `<button type="button" class="dc-corriger" data-a="${f.a}" data-b="${f.b}" data-v="${esc(x)}" data-m="${esc(f.mot)}">${esc(x)}</button>`).join(" ")}` : ` <span class="doux">(mot inconnu)</span>`}${f.exp ? `<small>${esc(f.exp)}</small>` : ""}</span>`).join("")}</div>`).join("")
+          : `<p>Aucune faute repérée. Bravo !</p>`}
+        ${r.fautes.length ? `<p class="doux" style="font-size:.85rem">Clique sur une correction pour l'appliquer à ta copie. Le correcteur peut se tromper sur un nom propre ou un mot rare.</p>` : ""}</div>
+      <div class="dc-annot"><div class="dc-crit-t"><span>Ta copie annotée</span><span class="dc-legende"><span class="dc-m-conn">connecteur</span><span class="dc-m-date">date</span><span class="dc-m-acteur">acteur</span><span class="dc-m-notion">notion</span><span class="dc-m-faute">faute</span></span></div>${copieHtml}</div>
+      <details class="dc-corrige"><summary>Voir un corrigé possible</summary>${s.corrige.split("\n").map((p, i, a) => `<div class="dc-para"><span class="dc-para-lbl">${i === 0 ? "Introduction" : i === a.length - 1 ? "Conclusion" : "Partie " + i}</span><p>${esc(p)}</p></div>`).join("")}</details>
+      <div class="rangee"><button class="btn" type="button" id="dc-reprendre">Améliorer ma copie</button></div>
+    </div>`;
+  const c = $("#dc-correction");
+  c.querySelectorAll(".dc-corriger").forEach(b => b.onclick = () => {
+    const a = +b.dataset.a, e = +b.dataset.b;
+    if (tc.value.slice(a, e) !== b.dataset.m){ toast("Ta copie a changé depuis la correction : rends-la à nouveau."); return; }
+    tc.value = tc.value.slice(0, a) + b.dataset.v + tc.value.slice(e); dcEcrire(s.id, "copie", tc.value); tc.dispatchEvent(new Event("input"));
+    const r2 = analyserDeveloppement(s, tc.value); afficherCorrectionDc(s, r2, tc); toast("Correction appliquée."); });
+  $("#dc-reprendre").onclick = () => { zone().querySelector('#dc-onglet button[data-v="copie"]').click(); tc.scrollIntoView({behavior: "smooth", block: "center"}); };
+  c.scrollIntoView({behavior: "smooth", block: "start"});
 }
 
 /* ----- Gérant : éditeur d'exercice type ----- */
