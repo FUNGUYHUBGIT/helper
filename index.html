@@ -3246,8 +3246,10 @@ span.obj-txt:has(> .badge-l){vertical-align:baseline}
 .dcx-anneau .fond{stroke:color-mix(in srgb,var(--texte) 10%,transparent)}
 .dcx-anneau .val{stroke:var(--t);stroke-linecap:round;animation:dcxAnneau 1s ease-out}
 @keyframes dcxAnneau{from{stroke-dasharray:0 400}}
-.dcx-anneau>div{position:absolute;inset:0;display:flex;align-items:baseline;justify-content:center;padding-top:38px;font-family:var(--f-texte)}
-.dcx-anneau b{font-size:2.1rem;line-height:1}.dcx-anneau small{font-size:.9rem;opacity:.6;margin-left:2px}
+.dcx-anneau>.dcx-note{position:absolute;inset:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-family:var(--f-texte);text-align:center}
+.dcx-note b{font-size:2.15rem;font-weight:700;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dcx-note.long b{font-size:1.75rem}
+.dcx-note small{font:600 .66rem var(--f-mono);text-transform:uppercase;letter-spacing:.08em;opacity:.6}
 .dcx-hero-txt h3{margin:4px 0 10px;font-size:1.35rem;color:var(--t)}
 .dcx-chips{display:flex;flex-wrap:wrap;gap:6px}
 .dcx-chips span{font-size:.8rem;padding:3px 10px;border-radius:20px;background:color-mix(in srgb,var(--texte) 7%,transparent);border:1px solid var(--ligne)}
@@ -7688,7 +7690,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.61";
+const VERSION_SITE = "2.62";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -17950,7 +17952,7 @@ function afficherCorrectionDc(s, r, tc, dejaRendu = false){
   $("#dc-correction").innerHTML = `
     <div class="dcx">
       <div class="dcx-hero ${teinte(q)}">
-        <div class="dcx-anneau"><svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="${R}" class="fond"/><circle cx="55" cy="55" r="${R}" class="val" stroke-dasharray="${(P * q).toFixed(1)} ${P.toFixed(1)}"/></svg><div><b>${fr(r.note)}</b><small>/20</small></div></div>
+        <div class="dcx-anneau"><svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="${R}" class="fond"/><circle cx="55" cy="55" r="${R}" class="val" stroke-dasharray="${(P * q).toFixed(1)} ${P.toFixed(1)}"/></svg><div class="dcx-note${fr(r.note).length > 2 ? " long" : ""}"><b>${fr(r.note)}</b><small>sur 20</small></div></div>
         <div class="dcx-hero-txt"><span class="mono">Correction de ta copie</span><h3>${mention}</h3>
           <div class="dcx-chips"><span>${r.mots} mots</span><span>${r.np} paragraphe${r.np > 1 ? "s" : ""}</span><span>${Math.round(r.conn.couverture * 100)} % des idées</span><span>${r.fautes.length} faute${r.fautes.length > 1 ? "s" : ""} · 0 point retiré</span></div></div>
         <div class="dcx-bilan2">
