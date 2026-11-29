@@ -7693,7 +7693,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.63";
+const VERSION_SITE = "2.64";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -16305,12 +16305,13 @@ function verrouillerExo(page, garder, {titre, texte, actions = []}){
   voile.querySelectorAll("[data-fini]").forEach(b => { const a = actions[+b.dataset.fini]; if (a[3]){ if (typeof a[3] === "string") b.setAttribute("aria-label", a[3]); deuxClics(b, a[1]); } else b.onclick = a[1]; });
   if (document.activeElement && bloc.contains(document.activeElement)) document.activeElement.blur();
 }
-// Icônes des exercices : une même famille (feuille arrondie colorée + pictogramme blanc lisible même en petit)
-const tuileExo = (coul, dessin, w = 36, h = 44, cls = "exo-doc") => `<svg class="${cls}" width="${w}" height="${h}" viewBox="0 0 36 44" aria-hidden="true"><rect width="36" height="44" rx="7" fill="${coul}"/><path d="M7 0h22a7 7 0 0 1 7 7v2H0V7a7 7 0 0 1 7-7z" fill="#fff" fill-opacity=".14"/>${dessin}</svg>`;
-// dictée : un haut-parleur (on écoute) et une ligne d'écriture (on écrit)
-const PICTO_DICTEE = (dy = 0) => `<g transform="translate(0 ${dy})"><path d="M8 13h4l5.5-4.5v15L12 19H8z" fill="#fff"/><g fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M21 12.5a5 5 0 0 1 0 8"/><path d="M24.5 9.5a9.5 9.5 0 0 1 0 14"/></g></g>
-  <path d="M7 35.5c2-2.6 3.4 2.6 5.4 0s3.4 2.6 5.4 0 3.4 2.6 5.4 0 3.2 2.4 5.3 0" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`;
-function iconeDictee(){ return tuileExo("#9b5de5", PICTO_DICTEE()); }
+// Icônes des exercices : une même base de document (feuille au coin plié, dégradé léger) + un pictogramme
+const docBase = (coul, dessin, w = 36, h = 44, cls = "exo-doc", extra = "") => `<svg class="${cls}" width="${w}" height="${h}" viewBox="0 0 36 44" aria-hidden="true"><defs><linearGradient id="gdoc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient></defs>
+<path d="M6 1.5h16.5L34 13v25.5a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4v-33a4 4 0 0 1 4-4z" fill="${coul}"/><path d="M6 1.5h16.5L34 13v25.5a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4v-33a4 4 0 0 1 4-4z" fill="url(#gdoc)"/>
+<path d="M22.5 1.5V9a4 4 0 0 0 4 4H34z" fill="#fff" fill-opacity=".5"/>${extra}
+${extra ? "" : `<g stroke="#fff" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"><path d="M7.5 9h10M7.5 13.5h10"/></g>`}${dessin}</svg>`;
+const PICTO_HP = `<path d="M9.5 24.5h3.6l4.9-4v14l-4.9-4H9.5z" fill="#fff"/><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M21.3 23.6a4.6 4.6 0 0 1 0 7.8"/><path d="M24.6 20.6a8.8 8.8 0 0 1 0 13.8"/></g>`;
+function iconeDictee(){ return docBase("#8b5cf6", PICTO_HP); }
 /* ===================== DICTÉES : textes =====================
    1) Dictées inventées : de petites histoires suivies (un personnage, des actions qui s'enchaînent), écrites à la main
       phrase par phrase avec des emplacements variables : le personnage (masculin / féminin, singulier / pluriel),
@@ -16779,7 +16780,7 @@ const DICTEES_DNB = [
 
 // icône des dictées du brevet : la feuille d'examen (bleu, bandeau tricolore, « DNB »)
 // dictée du brevet : la même, en bleu, avec le bandeau tricolore
-function iconeDicteeDnb(w = 36, h = 44){ return tuileExo("#1f4fa8", `<path d="M0 7a7 7 0 0 1 7-7h5v7H0z" fill="#2f6fe0"/><path d="M12 0h12v7H12z" fill="#f4f4f4"/><path d="M24 0h5a7 7 0 0 1 7 7H24z" fill="#e5484d"/>${PICTO_DICTEE(2)}`, w, h); }
+function iconeDicteeDnb(w = 36, h = 44){ return docBase("#2b5bc4", PICTO_HP, w, h, "exo-doc", `<path d="M8 1.5h2.4v9l-1.2-1-1.2 1z" fill="#3b82f6"/><path d="M10.4 1.5h2.4v9l-1.2-1-1.2 1z" fill="#fff"/><path d="M12.8 1.5h2.4v9l-1.2-1-1.2 1z" fill="#ef4444"/>`); }
 const referenceDnb = d => `${d.dapres ? "D’après" : "Extrait de"} « ${d.oeuvre} », de ${d.auteur}, ${d.date}.`;
 
 /* ----- Exercices Brevet (DNB) : choisir une dictée dans le menu déroulant ----- */
@@ -17561,13 +17562,9 @@ function problemesExoType(x){
 
 /* ----- Icônes : exercices en chaîne / exercices types ----- */
 // exercice en chaîne : des questions qui s'enchaînent une par une (deux faites, la suivante à faire)
-function iconeExoChaine(){ const c = "#2a2205"; return tuileExo("var(--accent)", `<g fill="none" stroke="${c}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="8" y="5.5" width="20" height="8" rx="3" fill="${c}" fill-opacity=".14"/><path d="M14 9.5l2 2 4-4"/>
-  <path d="M18 13.5v3.5"/><rect x="8" y="17" width="20" height="8" rx="3" fill="${c}" fill-opacity=".14"/><path d="M14 21l2 2 4-4"/>
-  <path d="M18 25v3.5"/><rect x="8" y="28.5" width="20" height="9" rx="3" stroke-dasharray="3 2.4"/></g><text x="18" y="35.6" text-anchor="middle" font-family="IBM Plex Sans,Arial,sans-serif" font-weight="700" font-size="7.5" fill="${c}">?</text>`); }
+function iconeExoChaine(){ return docBase("#f2ae02", `<g transform="rotate(-40 18 29.5)" fill="none" stroke="#4a3500" stroke-width="2.6"><rect x="6.5" y="25.5" width="14" height="8" rx="4"/><rect x="15.5" y="25.5" width="14" height="8" rx="4"/></g>`); }
 // exercice type : un énoncé (bloc de texte) puis des questions numérotées, comme dans le manuel
-function iconeExoType(){ return tuileExo("#3f8fc4", `<rect x="7" y="7" width="22" height="12" rx="2.5" fill="#fff" fill-opacity=".22"/><g stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M10.5 11h15M10.5 15h10"/></g>
-  <circle cx="10.5" cy="26" r="3" fill="#fff"/><circle cx="10.5" cy="34" r="3" fill="#fff"/><g stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M16 26h13M16 34h10"/></g>`); }
+function iconeExoType(){ return docBase("#2f86c8", `<g fill="#fff"><circle cx="10.5" cy="23" r="2.4"/><circle cx="10.5" cy="30" r="2.4"/><circle cx="10.5" cy="37" r="2.4"/></g><g stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M15.5 23h13M15.5 30h13M15.5 37h9"/></g>`); }
 
 /* ----- Élève : faire un exercice type ----- */
 /* ----- Correction d'une réponse écrite sur la feuille ----- */
@@ -17754,9 +17751,7 @@ function sectionDeveloppements(){
   </div>`;
 }
 // développement construit : un texte organisé (introduction, parties, conclusion) et le stylo qui rédige
-function iconeDc(h = 36){ return tuileExo("#c0703a", `<g stroke="#fff" stroke-linecap="round"><path d="M7 9h13" stroke-width="2.6"/>
-  <g stroke-width="2"><path d="M10 16h17M7 20h15"/><path d="M10 26h17M7 30h12"/></g><path d="M7 36.5h9" stroke-width="2"/></g>
-  <path d="M30.5 26.5l-8.5 8.5-2.2 4.6 4.6-2.2 8.5-8.5z" fill="#fff"/><path d="M28.4 28.6l2.2 2.2" stroke="#c0703a" stroke-width="1.2"/>`, Math.round(h * .82), h, "ico-dc"); }
+function iconeDc(h = 36){ return docBase("#c96a2b", `<path d="M24.5 19.5l4 4-11 11-5.3 1.3 1.3-5.3z" fill="#fff"/><path d="M22.2 21.8l4 4" stroke="#c96a2b" stroke-width="1.4"/><path d="M8 38.5h18" stroke="#fff" stroke-width="2" stroke-linecap="round"/>`, Math.round(h * .82), h, "ico-dc"); }
 
 function lancerDeveloppement(id){
   const s = SUJETS_DC.find(x => x.id === id); if (!s) return;
