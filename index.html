@@ -3144,8 +3144,7 @@ span.obj-txt:has(> .badge-l){vertical-align:baseline}
 .dc-faute{display:inline-flex;flex-wrap:wrap;align-items:center;gap:5px;border:1px solid var(--ligne);border-radius:9px;padding:4px 9px;font-size:.9rem;max-width:100%}
 .dc-faute s{color:#c2433a}
 .dc-faute small{flex-basis:100%;opacity:.7;font-size:.78rem}
-.dc-corriger{border:1px solid #2e8a4e;color:#2e8a4e;background:none;border-radius:6px;padding:1px 7px;cursor:pointer;font:inherit}
-.dc-corriger:hover{background:#2e8a4e;color:#fff}
+.dc-corriger{border:1px solid #2e8a4e;color:#2e8a4e;border-radius:6px;padding:1px 7px}
 .dc-legende{display:flex;gap:6px;font-size:.75rem;font-weight:400;flex-wrap:wrap}
 .dc-para{margin-top:10px}
 .dc-para-lbl{display:inline-block;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;padding:2px 8px;border-radius:6px;background:color-mix(in srgb,#c0703a 14%,transparent);color:#a85a26}
@@ -3158,6 +3157,18 @@ span.obj-txt:has(> .badge-l){vertical-align:baseline}
 .dc-corrige{border:1px solid var(--ligne);border-radius:14px;padding:12px 14px}
 .dc-corrige summary{cursor:pointer;font-weight:600}
 @media (max-width:900px){.dc-brouillon{grid-template-columns:1fr}.dc-methode{position:static}}
+
+/* ----- Exercice terminé : écran grisé ----- */
+.exo-fini-zone{position:relative;display:flex;flex-direction:column;gap:inherit}
+.exo-fini-voile{position:absolute;inset:-8px;z-index:20;border-radius:16px;background:rgba(20,20,22,.55);-webkit-backdrop-filter:grayscale(1);backdrop-filter:grayscale(1);cursor:not-allowed;animation:finiVoile .35s ease}
+.exo-fini-carte{position:sticky;top:30vh;margin:60px auto;width:min(440px,calc(100% - 32px));box-sizing:border-box;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:24px 22px 20px;
+  background:var(--surface);border:1px solid var(--ligne);border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);cursor:default;animation:finiCarte .4s cubic-bezier(.2,.9,.3,1.2)}
+.exo-fini-carte b{font-size:1.15rem}
+.exo-fini-carte p{margin:0 0 6px;opacity:.8;font-size:.92rem}
+.exo-fini-carte .rangee{justify-content:center;flex-wrap:wrap}
+.exo-fini-gris{opacity:.45;filter:grayscale(1);pointer-events:none}
+@keyframes finiVoile{from{opacity:0}to{opacity:1}}
+@keyframes finiCarte{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -7510,7 +7521,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.57";
+const VERSION_SITE = "2.58";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -16075,7 +16086,32 @@ function lancerDictee(opts = choixDictee, deja = null){
       <details ${ref ? "open" : ""}><summary>Le texte de la dictée</summary><p class="cp-ecrit dt-texte">${esc(d.texte).replace(/\n/g, "<br>")}</p></details>
       <div class="rangee">${opts.essai ? "" : `<button class="btn" type="button" id="dt-encore">↻ Choisir une autre dictée</button>`}</div></div>`;
     if ($("#dt-encore")) $("#dt-encore").onclick = suivante;
+    const pageDt = zone().querySelector(".dictee-page");
+    verrouillerExo(pageDt, $("#dt-bilan"), {titre: "Dictée terminée", texte: `Ta dictée a été corrigée : ${c.fautes.length} faute${c.fautes.length > 1 ? "s" : ""}, ${String(note).replace(".", ",")}/10. Ta copie ne peut plus être modifiée.`,
+      actions: [["Voir la correction", () => $("#dt-bilan").scrollIntoView({behavior: "smooth", block: "start"}), true], ...(opts.essai ? [["Revenir à l'éditeur", () => { ambianceDictee(false); changerVue("g-dictees"); }]] : [["↻ Une autre dictée", suivante]])]});
   };
+}
+/* ----- Exercice terminé : tout ce qui servait pendant l'exercice est grisé, et un écran grisé bloque la copie ----- */
+const ICO_EXO_FINI = `<svg width="58" height="58" viewBox="0 0 58 58" aria-hidden="true"><circle cx="29" cy="29" r="27" fill="#2e8a4e"/><circle cx="29" cy="29" r="27" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+  <rect x="18" y="27" width="22" height="16" rx="3" fill="#fff"/><path d="M22.5 27v-4.5a6.5 6.5 0 0 1 13 0V27" fill="none" stroke="#fff" stroke-width="3.2"/><path d="M24.2 35l3.3 3.2 6.3-6.6" fill="none" stroke="#2e8a4e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+function verrouillerExo(page, garder, {titre, texte, actions = []}){
+  if (!page || page.querySelector(".exo-fini-voile")) return;
+  // 1) tous les boutons et champs utilisés pendant l'exercice sont désactivés et grisés
+  page.querySelectorAll("button, input, select, textarea, [contenteditable]").forEach(el => { if (garder.contains(el)) return;
+    if (el.matches("[contenteditable]")) el.contentEditable = "false"; else el.disabled = true;
+    if (el.matches("textarea, input")) el.readOnly = true; el.classList.add("exo-fini-gris"); el.tabIndex = -1; });
+  // 2) la partie « exercice » de la page passe sous un écran grisé, avec le message ; la correction reste lisible en dessous
+  const bloc = document.createElement("div"); bloc.className = "exo-fini-zone";
+  [...page.children].filter(e => e !== garder).forEach(e => bloc.appendChild(e));
+  page.insertBefore(bloc, garder);
+  const voile = document.createElement("div"); voile.className = "exo-fini-voile"; voile.setAttribute("role", "dialog"); voile.setAttribute("aria-label", titre);
+  voile.innerHTML = `<div class="exo-fini-carte">${ICO_EXO_FINI}<b>${esc(titre)}</b><p>${esc(texte)}</p>
+    <div class="rangee">${actions.map(([t, , prim], k) => `<button type="button" class="btn${prim ? "" : " sec"}" data-fini="${k}">${t}</button>`).join("")}</div></div>`;
+  ["wheel", "touchmove"].forEach(ev => voile.addEventListener(ev, () => {}, {passive: true}));
+  voile.addEventListener("mousedown", ev => { if (!ev.target.closest("button")) ev.preventDefault(); });
+  bloc.appendChild(voile);
+  voile.querySelectorAll("[data-fini]").forEach(b => { const a = actions[+b.dataset.fini]; if (a[3]){ if (typeof a[3] === "string") b.setAttribute("aria-label", a[3]); deuxClics(b, a[1]); } else b.onclick = a[1]; });
+  if (document.activeElement && bloc.contains(document.activeElement)) document.activeElement.blur();
 }
 function iconeDictee(){
   return `<svg class="exo-doc" width="36" height="44" viewBox="0 0 32 40" aria-hidden="true">
@@ -17594,11 +17630,14 @@ function lancerDeveloppement(id){
     await chargerDico();
     const r = analyserDeveloppement(s, tc.value);
     msg.textContent = "";
+    dcEcrire(id, "rendu", "1");
     afficherCorrectionDc(s, r, tc);
     prog.dc = prog.dc || {}; const avant = prog.dc[s.id]; let gain = 0;
     if (avant === undefined || r.note > avant){ gain = Math.round((r.note - (avant || 0)) * 2); prog.dc[s.id] = r.note; prog.points += gain; sauver(); }
     if (gain) toast(`+${gain} points`);
   };
+  // copie déjà rendue : elle reste corrigée et verrouillée
+  if (dcLire(id, "rendu") && tc.value.trim()) chargerDico().then(() => { if (tc.isConnected) afficherCorrectionDc(s, analyserDeveloppement(s, tc.value), tc, true); });
 }
 
 /* ----- Analyse de la copie ----- */
@@ -17676,7 +17715,7 @@ function analyserDeveloppement(s, brut){
 }
 
 /* ----- Affichage de la correction ----- */
-function afficherCorrectionDc(s, r, tc){
+function afficherCorrectionDc(s, r, tc, dejaRendu = false){
   const barre = (pts, max) => `<span class="dc-jauge"><i style="width:${Math.round(pts / max * 100)}%"></i></span><b class="dc-pts">${String(Math.round(pts * 2) / 2).replace(".", ",")}<small>/${String(max).replace(".", ",")}</small></b>`;
   const ok = (b, t) => `<li class="${b ? "ok" : "ko"}">${b ? "✓" : "✗"} ${t}</li>`;
   const lbl = i => i === 0 && r.np >= 2 ? "Introduction" : i === r.np - 1 && r.np >= 3 ? "Conclusion" : (() => { const k = r.np >= 3 ? i - 1 : r.np === 2 ? i - 1 : i, p = r.struct.partieDe[k]; return `Partie ${k + 1}` + (p >= 0 ? ` · ${s.parties[p].titre}` : " · thème non identifié"); })();
@@ -17715,21 +17754,17 @@ function afficherCorrectionDc(s, r, tc){
           ${ok(r.expr.je <= 2, r.expr.je > 2 ? "Évite « je » : en histoire, on écrit de façon neutre (« nous verrons… »)" : "Écriture neutre et objective")}</ul></div>
       </div>
       <div class="dc-ortho"><div class="dc-crit-t"><span>Orthographe, grammaire et ponctuation</span><span class="dc-zero">ne compte pas dans la note</span></div>
-        ${r.fautes.length ? Object.entries(parType).map(([t, ls]) => `<p class="dc-ortho-t">${esc(t)} (${ls.length})</p><div class="dc-fautes">${ls.slice(0, 40).map((f, k) => `<span class="dc-faute"><s>${esc(f.mot)}</s>${f.sugg.length ? ` → ${f.sugg.map(x => `<button type="button" class="dc-corriger" data-a="${f.a}" data-b="${f.b}" data-v="${esc(x)}" data-m="${esc(f.mot)}">${esc(x)}</button>`).join(" ")}` : ` <span class="doux">(mot inconnu)</span>`}${f.exp ? `<small>${esc(f.exp)}</small>` : ""}</span>`).join("")}</div>`).join("")
+        ${r.fautes.length ? Object.entries(parType).map(([t, ls]) => `<p class="dc-ortho-t">${esc(t)} (${ls.length})</p><div class="dc-fautes">${ls.slice(0, 40).map((f, k) => `<span class="dc-faute"><s>${esc(f.mot)}</s>${f.sugg.length ? ` → ${f.sugg.map(x => `<span class="dc-corriger">${esc(x)}</span>`).join(" ")}` : ` <span class="doux">(mot inconnu)</span>`}${f.exp ? `<small>${esc(f.exp)}</small>` : ""}</span>`).join("")}</div>`).join("")
           : `<p>Aucune faute repérée. Bravo !</p>`}
-        ${r.fautes.length ? `<p class="doux" style="font-size:.85rem">Clique sur une correction pour l'appliquer à ta copie. Le correcteur peut se tromper sur un nom propre ou un mot rare.</p>` : ""}</div>
+        ${r.fautes.length ? `<p class="doux" style="font-size:.85rem">Le correcteur peut se tromper sur un nom propre ou un mot rare.</p>` : ""}</div>
       <div class="dc-annot"><div class="dc-crit-t"><span>Ta copie annotée</span><span class="dc-legende"><span class="dc-m-conn">connecteur</span><span class="dc-m-date">date</span><span class="dc-m-acteur">acteur</span><span class="dc-m-notion">notion</span><span class="dc-m-faute">faute</span></span></div>${copieHtml}</div>
       <details class="dc-corrige"><summary>Voir un corrigé possible</summary>${s.corrige.split("\n").map((p, i, a) => `<div class="dc-para"><span class="dc-para-lbl">${i === 0 ? "Introduction" : i === a.length - 1 ? "Conclusion" : "Partie " + i}</span><p>${esc(p)}</p></div>`).join("")}</details>
-      <div class="rangee"><button class="btn" type="button" id="dc-reprendre">Améliorer ma copie</button></div>
     </div>`;
   const c = $("#dc-correction");
-  c.querySelectorAll(".dc-corriger").forEach(b => b.onclick = () => {
-    const a = +b.dataset.a, e = +b.dataset.b;
-    if (tc.value.slice(a, e) !== b.dataset.m){ toast("Ta copie a changé depuis la correction : rends-la à nouveau."); return; }
-    tc.value = tc.value.slice(0, a) + b.dataset.v + tc.value.slice(e); dcEcrire(s.id, "copie", tc.value); tc.dispatchEvent(new Event("input"));
-    const r2 = analyserDeveloppement(s, tc.value); afficherCorrectionDc(s, r2, tc); toast("Correction appliquée."); });
-  $("#dc-reprendre").onclick = () => { zone().querySelector('#dc-onglet button[data-v="copie"]').click(); tc.scrollIntoView({behavior: "smooth", block: "center"}); };
-  c.scrollIntoView({behavior: "smooth", block: "start"});
+  const recommencer = () => { ["copie", "rendu"].forEach(k => dcEcrire(s.id, k, "")); dcEtat.id = null; lancerDeveloppement(s.id); enHaut(); };
+  verrouillerExo(zone().querySelector(".dc-page"), c, {titre: "Développement construit terminé", texte: `Ta copie a été rendue et corrigée : ${String(r.note).replace(".", ",")}/20. Elle ne peut plus être modifiée.`,
+    actions: [["Voir la correction", () => c.scrollIntoView({behavior: "smooth", block: "start"}), true], ["Effacer et recommencer", recommencer, false, "Effacer ta copie et recommencer ce sujet"], ["Autres sujets", () => changerVue("exos")]]});
+  if (!dejaRendu) c.scrollIntoView({behavior: "smooth", block: "start"});
 }
 
 /* ----- Gérant : éditeur d'exercice type ----- */
