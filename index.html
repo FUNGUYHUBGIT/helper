@@ -3106,8 +3106,8 @@ span.obj-txt:has(> .badge-l){vertical-align:baseline}
 .dc-pb{display:flex;flex-direction:column;gap:3px;border-left:4px solid #c0703a;background:color-mix(in srgb,#c0703a 9%,transparent);padding:9px 12px;border-radius:0 10px 10px 0}
 .dc-pb span{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;opacity:.75}
 .dc-pb b{font-size:1.05rem}
-.dc-barre{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.dc-compteur{font-size:.88rem;margin-left:auto}
+.dc-barre{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px;border-radius:12px;background:var(--surface);border:1px solid var(--ligne)}
+.dc-compteur{display:flex;align-items:center;gap:10px;font-size:.86rem;margin-left:auto}
 .dc-feuille{display:grid;gap:14px}
 .dc-brouillon{grid-template-columns:minmax(0,1fr) 270px}
 .dc-feuille[hidden]{display:none}
@@ -3234,6 +3234,97 @@ span.obj-txt:has(> .badge-l){vertical-align:baseline}
 .conge-sem-nom{flex:1 1 auto;min-width:0;font-weight:600;overflow-wrap:anywhere}
 .conge-sem-date{flex:none;margin-left:auto;font-family:var(--f-mono);font-size:.7rem;color:var(--doux)}
 .bloc-sem{min-width:0}
+
+/* ----- Développement construit : correction ----- */
+.dcx{display:flex;flex-direction:column;gap:16px;margin-top:8px;--ok:#3fb36b;--moy:#e0a030;--ko:#e0584e}
+.dcx-hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 22px;align-items:center;padding:20px 22px;border-radius:18px;border:1px solid var(--ligne);background:var(--surface);--t:var(--ok)}
+.dcx-hero.moyen{--t:var(--moy)}.dcx-hero.faible{--t:var(--ko)}
+.dcx-hero{background:radial-gradient(120% 140% at 0% 0%,color-mix(in srgb,var(--t) 14%,transparent),transparent 55%),var(--surface)}
+.dcx-anneau{position:relative;width:118px;height:118px}
+.dcx-anneau svg{width:100%;height:100%;transform:rotate(-90deg)}
+.dcx-anneau circle{fill:none;stroke-width:9}
+.dcx-anneau .fond{stroke:color-mix(in srgb,var(--texte) 10%,transparent)}
+.dcx-anneau .val{stroke:var(--t);stroke-linecap:round;animation:dcxAnneau 1s ease-out}
+@keyframes dcxAnneau{from{stroke-dasharray:0 400}}
+.dcx-anneau>div{position:absolute;inset:0;display:flex;align-items:baseline;justify-content:center;padding-top:38px;font-family:var(--f-texte)}
+.dcx-anneau b{font-size:2.1rem;line-height:1}.dcx-anneau small{font-size:.9rem;opacity:.6;margin-left:2px}
+.dcx-hero-txt h3{margin:4px 0 10px;font-size:1.35rem;color:var(--t)}
+.dcx-chips{display:flex;flex-wrap:wrap;gap:6px}
+.dcx-chips span{font-size:.8rem;padding:3px 10px;border-radius:20px;background:color-mix(in srgb,var(--texte) 7%,transparent);border:1px solid var(--ligne)}
+.dcx-bilan2{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dcx-col{padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--texte) 4%,transparent);border:1px solid var(--ligne)}
+.dcx-col-t{display:block;font:600 .72rem var(--f-mono);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px}
+.dcx-col.ok .dcx-col-t{color:var(--ok)}.dcx-col.ko .dcx-col-t{color:var(--moy)}
+.dcx-col p{display:flex;gap:8px;align-items:flex-start;margin:6px 0 0;font-size:.9rem;line-height:1.45}
+.dcx-i{flex:none;display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;margin-top:1px}
+.dcx-i svg{width:12px;height:12px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.dcx-i.ok{background:var(--ok)}.dcx-i.ko{background:var(--moy)}
+.dcx-onglets{position:sticky;top:8px;z-index:5;display:flex;gap:4px;padding:4px;border-radius:12px;background:var(--surface-2);border:1px solid var(--ligne);overflow-x:auto}
+.dcx-onglets button{flex:1 0 auto;padding:9px 14px;border:0;border-radius:9px;background:none;color:var(--doux);font:600 .9rem var(--f-texte);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.dcx-onglets button:hover{color:var(--texte)}
+.dcx-onglets button[aria-selected="true"]{background:var(--surface);color:var(--texte);box-shadow:0 1px 0 var(--ligne),0 2px 8px rgba(0,0,0,.25)}
+.dcx-nb{font-size:.72rem;padding:0 7px;border-radius:10px;background:var(--moy);color:#141416}
+.dcx-pan{display:flex;flex-direction:column;gap:14px}
+.dcx-pan[hidden]{display:none}
+.dcx-bareme{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+@media (min-width:1600px){.dcx-bareme{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-width:520px){.dcx-bareme{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dcx-b{--t:var(--ok);display:grid;grid-template-columns:1fr auto;gap:6px 8px;align-items:center;padding:10px 12px;border-radius:10px;border:1px solid var(--ligne);background:var(--surface);font-size:.86rem}
+.dcx-b.moyen{--t:var(--moy)}.dcx-b.faible{--t:var(--ko)}
+.dcx-b i{grid-column:1/-1;grid-row:2;height:6px;border-radius:6px;background:color-mix(in srgb,var(--texte) 9%,transparent);overflow:hidden}
+.dcx-b em{display:block;height:100%;background:var(--t);border-radius:6px}
+.dcx-b b small{opacity:.55;font-weight:400}
+.dcx-grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px}
+.dcx-crit{--t:var(--ok);border:1px solid var(--ligne);border-top:3px solid var(--t);border-radius:12px;padding:12px 14px;background:var(--surface)}
+.dcx-crit.moyen{--t:var(--moy)}.dcx-crit.faible{--t:var(--ko)}
+.dcx-crit header{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.dcx-crit-ic{color:var(--t);font-size:1.1rem}
+.dcx-pill{margin-left:auto;font:600 .8rem var(--f-mono);padding:2px 9px;border-radius:20px;color:var(--t);background:color-mix(in srgb,var(--t) 15%,transparent)}
+.dcx-crit ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:.9rem;line-height:1.45}
+.dcx-crit li{display:flex;gap:8px;align-items:flex-start}
+.dcx-crit li small{display:block;color:var(--doux);font-size:.82rem;margin-top:2px}
+.dcx-det{margin-top:10px;border-top:1px dashed var(--ligne);padding-top:8px}
+.dcx-det summary{cursor:pointer;font-size:.86rem;color:#c0703a;font-weight:600}
+.dcx-partie{margin-top:10px}
+.dcx-partie-t{display:flex;justify-content:space-between;font-size:.86rem;margin-bottom:5px}.dcx-partie-t span{font-family:var(--f-mono);color:var(--doux)}
+.dcx-idees{display:flex;flex-wrap:wrap;gap:5px}
+.dcx-idee{font-size:.78rem;padding:2px 8px;border-radius:7px;border:1px solid var(--ligne)}
+.dcx-idee.ok{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 45%,transparent);background:color-mix(in srgb,var(--ok) 10%,transparent)}
+.dcx-idee.ko{color:var(--doux);border-style:dashed}
+.dcx-legende{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.8rem}
+.dcx-legende>span{padding:2px 4px}.dcx-legende b{font-family:var(--f-mono);opacity:.7;margin-left:3px}
+.dcx-feuille{display:flex;flex-direction:column;gap:10px}
+.dcx-para{--t:#c0703a;border-left:4px solid var(--t);border-radius:0 12px 12px 0;background:var(--surface);border-top:1px solid var(--ligne);border-right:1px solid var(--ligne);border-bottom:1px solid var(--ligne);padding:10px 16px 12px}
+.dcx-para.intro{--t:#5fa8d3}.dcx-para.concl{--t:#3fb36b}
+.dcx-para-t{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.dcx-para-t b{font:700 .72rem var(--f-mono);text-transform:uppercase;letter-spacing:.07em;color:var(--t)}
+.dcx-para-t span{font-size:.82rem;color:var(--doux)}
+.dcx-para p{margin:0;line-height:1.85;font-size:1rem}
+.dcx-info{margin:0;padding:10px 14px;border-radius:10px;background:color-mix(in srgb,var(--ok) 9%,transparent);border:1px solid color-mix(in srgb,var(--ok) 30%,transparent);font-size:.9rem}
+.dcx-fautes{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.dcx-faute{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;padding:8px 12px;border-radius:10px;border:1px solid var(--ligne);background:var(--surface)}
+.dcx-faute s{color:var(--ko);text-decoration-thickness:2px}
+.dcx-fl{color:var(--doux)}
+.dcx-sugg{color:var(--ok);font-weight:600}
+.dcx-faute small{flex-basis:100%;color:var(--doux);font-size:.78rem}
+.dcx-vide{display:flex;gap:10px;align-items:center;padding:16px;border-radius:12px;border:1px solid var(--ligne);background:var(--surface)}
+@media (max-width:720px){.dcx-hero{grid-template-columns:1fr;justify-items:center;text-align:center}.dcx-chips{justify-content:center}.dcx-bilan2{grid-template-columns:1fr;text-align:left}}
+
+.dc-sujet{display:flex;gap:16px;align-items:flex-start}
+.dc-sujet>svg{flex:none;margin-top:4px}
+.dc-sujet-txt{flex:1;min-width:0}
+.dc-attendus{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.dc-attendus span{font-size:.78rem;padding:2px 9px;border-radius:20px;border:1px solid var(--ligne);color:var(--doux)}
+.dc-feuilles{display:block}
+.dc-cpt-j{position:relative;width:120px;height:7px;border-radius:7px;background:color-mix(in srgb,var(--texte) 10%,transparent)}
+.dc-cpt-j i{position:absolute;inset:0 auto 0 0;border-radius:7px;background:#e0584e;transition:width .2s}
+.dc-cpt-j.presque i{background:#e0a030}.dc-cpt-j.bien i,.dc-cpt-j.long i{background:#3fb36b}
+.dc-cpt-j em{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--texte);opacity:.5}
+.dc-cpt-m{font-size:.78rem;font-weight:600}
+.dc-cpt-m.court{color:#e0584e}.dc-cpt-m.presque{color:#e0a030}.dc-cpt-m.bien,.dc-cpt-m.long{color:#3fb36b}
+.dc-methode ol{counter-reset:m;list-style:none;padding-left:0!important}
+.dc-methode li{counter-increment:m;position:relative;padding-left:28px}
+.dc-methode li::before{content:counter(m);position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font:700 .72rem var(--f-mono);background:color-mix(in srgb,#c0703a 25%,transparent);color:#e0965a}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -7597,7 +7688,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.60";
+const VERSION_SITE = "2.61";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -17646,9 +17737,9 @@ const DC_LEXIQUE = new Set("munitionnette munitionnettes poilu poilus tirailleur
 const DC_FAMILIER = ["trop bien", "genre", "truc", "en gros", "du coup", "grave", "ouf", "trop de", "plein de", "bah", "ben", "mec", "nul", "un max", "ok ", "super ", "carrement", "hyper"];
 const DC_FAUTES = [[/\bils (a|est)\b/gi, m => m.replace(/a$/i, "ont").replace(/est$/i, "sont"), "Accord sujet-verbe : « ils » demande un verbe au pluriel."],
   [/\b(il|elle|on) (ont|sont)\b/gi, m => m.replace(/ont$/i, "a").replace(/sont$/i, "est"), "Accord sujet-verbe : sujet au singulier."],
-  [/\ba partir d/gi, m => m.replace(/^a/i, x => x === "A" ? "À" : "à"), "« à partir de » : préposition, avec un accent."],
+  [/\ba partir de?\b/gi, m => m.replace(/^a/i, x => x === "A" ? "À" : "à"), "« à partir de » : préposition, avec un accent."],
   [/\bgrace a\b/gi, () => "grâce à", "« grâce à » : accent circonflexe et accent grave."],
-  [/\ba cause d/gi, m => m.replace(/^a/i, x => x === "A" ? "À" : "à"), "« à cause de » : préposition, avec un accent."],
+  [/\ba cause de?\b/gi, m => m.replace(/^a/i, x => x === "A" ? "À" : "à"), "« à cause de » : préposition, avec un accent."],
   [/\bjusqu'a\b/gi, () => "jusqu'à", "« jusqu'à » : préposition, avec un accent."],
   [/\bc'est a dire\b/gi, () => "c'est-à-dire", "« c'est-à-dire » s'écrit avec des traits d'union."],
   [/\bpendant que\b(?=[^.]*\bpendant que\b)/gi, null, null],
@@ -17681,17 +17772,18 @@ function lancerDeveloppement(id){
   const z = zone();
   z.innerHTML = entete("Histoire · Développement construit", esc(s.theme)) + `
     <div class="dc-page">
-      <div class="dc-sujet"><span class="mono">Sujet</span><p class="dc-consigne">${esc(s.sujet)}</p>
-        <div class="dc-pb"><span>Problématique</span><b>${esc(s.problematique)}</b></div></div>
+      <div class="dc-sujet">${iconeDc(46)}<div class="dc-sujet-txt"><span class="mono">Sujet</span><p class="dc-consigne">${esc(s.sujet)}</p>
+        <div class="dc-pb"><span>Problématique</span><b>${esc(s.problematique)}</b></div>
+        <div class="dc-attendus"><span>${s.parties.length} parties attendues</span><span>une vingtaine de lignes</span><span>introduction · développement · conclusion</span></div></div></div>
       <div class="dc-barre">
         ${segment("dc-onglet", [["brouillon", "✎ Brouillon"], ["copie", "📄 Copie à rendre"]], dcEtat.onglet)}
-        <span class="dc-compteur" id="dc-compteur"></span>
-        <button type="button" class="mini-btn" id="dc-recopier" title="Copier le contenu du brouillon à la fin de la copie">Recopier le brouillon dans la copie</button>
+        <button type="button" class="mini-btn" id="dc-recopier" title="Copier le contenu du brouillon à la fin de la copie">⇣ Recopier le brouillon</button>
+        <div class="dc-compteur" id="dc-compteur"></div>
       </div>
-      <div class="dc-zone">
+      <div class="dc-feuilles">
         <div class="dc-feuille dc-brouillon" id="dc-f-brouillon"${dcEtat.onglet === "brouillon" ? "" : " hidden"}>
           <textarea id="dc-t-brouillon" spellcheck="false" placeholder="Ton brouillon : mots-clés du sujet, dates, acteurs, idées, plan… Écris librement, il n'est pas corrigé."></textarea>
-          <aside class="dc-methode"><b>Méthode</b><ol>
+          <aside class="dc-methode"><b>Méthode du brevet</b><ol>
             <li><b>Analyse le sujet</b> : de quoi parle-t-on ? Quelles dates (bornes) ? Quels mots-clés ?</li>
             <li><b>Rassemble tes connaissances</b> : dates, acteurs, lieux, chiffres, notions.</li>
             <li><b>Fais un plan</b> en ${s.parties.length} parties (un paragraphe par partie).</li>
@@ -17710,7 +17802,8 @@ function lancerDeveloppement(id){
     </div>`;
   const tb = $("#dc-t-brouillon"), tc = $("#dc-t-copie");
   tb.value = dcLire(id, "brouillon"); tc.value = dcLire(id, "copie");
-  const compter = () => { const n = nbMotsDc(tc.value), l = Math.round(n / 11); $("#dc-compteur").innerHTML = `Copie : <b>${n}</b> mots · environ <b>${l}</b> ligne${l > 1 ? "s" : ""} manuscrite${l > 1 ? "s" : ""} <span class="doux">(objectif : une vingtaine)</span>`; };
+  const compter = () => { const n = nbMotsDc(tc.value), l = Math.round(n / 11), q = Math.min(1, n / 280), et_ = n < 120 ? "court" : n < 220 ? "presque" : n <= 380 ? "bien" : "long";
+    $("#dc-compteur").innerHTML = `<span class="dc-cpt-t">Copie : <b>${n}</b> mots · ≈ ${l} ligne${l > 1 ? "s" : ""}</span><span class="dc-cpt-j ${et_}"><i style="width:${Math.round(q * 100)}%"></i><em style="left:${Math.round(220 / 280 * 100)}%"></em></span><span class="dc-cpt-m ${et_}">${{court: "trop court", presque: "encore un peu", bien: "bonne longueur", long: "un peu long"}[et_]}</span>`; };
   tb.oninput = () => dcEcrire(id, "brouillon", tb.value);
   tc.oninput = () => { dcEcrire(id, "copie", tc.value); compter(); };
   compter();
@@ -17813,53 +17906,84 @@ function analyserDeveloppement(s, brut){
 
 /* ----- Affichage de la correction ----- */
 function afficherCorrectionDc(s, r, tc, dejaRendu = false){
-  const barre = (pts, max) => `<span class="dc-jauge"><i style="width:${Math.round(pts / max * 100)}%"></i></span><b class="dc-pts">${String(Math.round(pts * 2) / 2).replace(".", ",")}<small>/${String(max).replace(".", ",")}</small></b>`;
-  const ok = (b, t) => `<li class="${b ? "ok" : "ko"}">${b ? "✓" : "✗"} ${t}</li>`;
-  const lbl = i => i === 0 && r.np >= 2 ? "Introduction" : i === r.np - 1 && r.np >= 3 ? "Conclusion" : (() => { const k = r.np >= 3 ? i - 1 : r.np === 2 ? i - 1 : i, p = r.struct.partieDe[k]; return `Partie ${k + 1}` + (p >= 0 ? ` · ${s.parties[p].titre}` : " · thème non identifié"); })();
+  const fr = n => String(Math.round(n * 2) / 2).replace(".", ",");
+  const teinte = q => q >= .8 ? "bon" : q >= .5 ? "moyen" : "faible";
+  const lbl = i => i === 0 && r.np >= 2 ? ["intro", "Introduction", ""] : i === r.np - 1 && r.np >= 3 ? ["concl", "Conclusion", ""] : (() => { const k = r.np >= 2 ? i - 1 : i, p = r.struct.partieDe[k]; return ["partie", `Partie ${k + 1}`, p >= 0 ? s.parties[p].titre : "thème non identifié"]; })();
+  // ---- critères : chaque point vérifié, avec un conseil quand il manque
+  const CR = [
+    {id: "intro", t: "Introduction", max: 3, pts: r.intro.pts, ic: "①", items: r.intro.crit.map((c, k) => ({ok: c.ok, t: c.t, conseil: ["Commence par situer le sujet : de quand à quand, où, de quoi on parle.", "Pose la question à laquelle tu vas répondre, avec un point d'interrogation.", "Annonce tes parties : « Nous verrons d'abord…, puis…, enfin… »."][k]}))},
+    {id: "conn", t: "Connaissances", max: 8, pts: r.conn.pts, ic: "②", items: [
+      {ok: r.conn.couverture >= .7, t: `Idées attendues : ${Math.round(r.conn.couverture * 100)} % trouvées`, conseil: "Regarde la liste de ce qui manque ci-dessous et ajoute ces idées dans les bonnes parties."},
+      {ok: r.conn.datesAtt.length >= Math.min(3, s.dates.length), t: r.conn.datesAtt.length ? `Dates repères : ${r.conn.datesAtt.map(d => `${d.an} (${esc(d.t)})`).join(", ")}` : "Aucune des dates clés du sujet", conseil: "Dates à connaître : " + s.dates.slice(0, 4).map(d => `${d.an} (${esc(d.t)})`).join(", ") + "."},
+      {ok: r.conn.dates.length + r.conn.acteurs.length >= 4, t: `Exemples précis : ${r.conn.dates.length} date${r.conn.dates.length > 1 ? "s" : ""}, ${r.conn.acteurs.length} acteur${r.conn.acteurs.length > 1 ? "s" : ""}${r.conn.acteurs.length ? " (" + r.conn.acteurs.map(esc).join(", ") + ")" : ""}`, conseil: "Cite des acteurs : " + s.acteurs.slice(0, 4).map(esc).join(", ") + "."}]},
+    {id: "struct", t: "Structure", max: 2.5, pts: r.struct.pts, ic: "③", items: [
+      {ok: r.np >= 4, t: r.np >= 4 ? "Des paragraphes bien séparés" : `Seulement ${r.np} paragraphe${r.np > 1 ? "s" : ""}`, conseil: "Va à la ligne pour l'introduction, pour chaque partie et pour la conclusion."},
+      {ok: r.struct.partiesTraitees.size === s.parties.length, t: `${r.struct.partiesTraitees.size} partie${r.struct.partiesTraitees.size > 1 ? "s" : ""} sur ${s.parties.length} traitée${r.struct.partiesTraitees.size > 1 ? "s" : ""} dans un paragraphe à part`, conseil: "Parties attendues : " + s.parties.map(p => esc(p.titre)).join(" · ") + "."},
+      ...(r.struct.partieDe.length > 1 && new Set(r.struct.partieDe.filter(x => x >= 0)).size < r.struct.partieDe.filter(x => x >= 0).length ? [{ok: false, t: "Deux paragraphes parlent de la même chose", conseil: "Regroupe-les, ou consacre le second à une autre partie du plan."}] : [])]},
+    {id: "liens", t: "Connecteurs", max: 2.5, pts: r.liens.pts, ic: "④", items: [
+      {ok: !!(r.liens.devConn.length && r.liens.devConn.every(Boolean)), t: r.liens.devConn.length ? `Connecteur au début des parties : ${r.liens.devConn.filter(Boolean).length}/${r.liens.devConn.length}` : "Pas de partie identifiée", conseil: "Commence chaque partie par « Tout d'abord », « Ensuite », « Enfin »…"},
+      {ok: r.liens.cats.size >= 4, t: `${r.liens.cats.size} sorte${r.liens.cats.size > 1 ? "s" : ""} de connecteurs${r.liens.cats.size ? " : " + [...r.liens.cats].map(c => NOMS_CONN[c].split(" (")[0]).join(", ") : ""}`, conseil: "Pense aussi à : " + Object.keys(DC_CONN).filter(c => !r.liens.cats.has(c) && c !== "conclusion").slice(0, 3).map(c => esc(NOMS_CONN[c])).join(" ; ") + "."}]},
+    {id: "concl", t: "Conclusion", max: 3, pts: r.concl.pts, ic: "⑤", items: r.concl.crit.map((c, k) => ({ok: c.ok, t: c.t, conseil: ["Commence par « En conclusion » ou « Pour conclure ».", "Reprends la problématique et réponds-y en une ou deux phrases.", "Termine par une ouverture : ce qui se passe ensuite, ou un lien avec aujourd'hui."][k]}))},
+    {id: "expr", t: "Expression", max: 1, pts: r.expr.pts, ic: "⑥", items: [
+      {ok: !r.expr.familier.length, t: r.expr.familier.length ? `Langage familier : « ${r.expr.familier.map(esc).join(" », « ")} »` : "Langage soutenu", conseil: "Remplace ces mots par un vocabulaire plus soutenu."},
+      {ok: !r.expr.longues.length, t: r.expr.longues.length ? `${r.expr.longues.length} phrase${r.expr.longues.length > 1 ? "s" : ""} trop longue${r.expr.longues.length > 1 ? "s" : ""}` : "Phrases de longueur raisonnable", conseil: "Coupe les phrases de plus de 45 mots en deux."},
+      {ok: r.expr.je <= 2, t: r.expr.je > 2 ? "Trop de « je »" : "Écriture neutre et objective", conseil: "En histoire, on écrit de façon neutre : « nous verrons », « on peut dire »."}]}
+  ];
+  const icone = ok => ok ? `<span class="dcx-i ok"><svg viewBox="0 0 16 16"><path d="M4 8.5l2.6 2.5L12 5.5"/></svg></span>` : `<span class="dcx-i ko"><svg viewBox="0 0 16 16"><path d="M5 5l6 6M11 5l-6 6"/></svg></span>`;
+  // points forts et priorités
+  // points forts : un par critère, les mieux réussis d'abord ; priorités : les critères qui ont coûté le plus de points
+  const forts = CR.map(c => ({c, q: c.pts / c.max, i: c.items.find(i => i.ok)})).filter(x => x.i).sort((a, b) => b.q - a.q).map(x => x.i);
+  const aTravailler = [...r.limites.filter(l => /courte|hors sujet/.test(l)).map(l => ({conseil: /hors sujet/.test(l) ? "Relis le sujet : ta copie doit répondre à la problématique." : "Développe davantage : une vingtaine de lignes, soit 220 à 350 mots."})),
+    ...CR.map(c => ({c, perdu: c.max - c.pts})).sort((a, b) => b.perdu - a.perdu).flatMap(({c}) => c.items.filter(i => !i.ok))];
+  const q = r.note / 20, mention = r.note >= 16 ? "Très bon développement" : r.note >= 13 ? "Bon développement" : r.note >= 10 ? "Correct, à approfondir" : r.note >= 6 ? "Développement fragile" : "À reprendre";
+  const R = 46, P = 2 * Math.PI * R;
   // copie annotée
   const priorite = {"dc-m-faute": 5, "dc-m-conn": 4, "dc-m-date": 3, "dc-m-acteur": 2, "dc-m-notion": 1};
   const annoter = (deb, fin) => { const t = tc.value.slice(deb, fin), ms = r.marques.filter(([a, b]) => a >= deb && b <= fin).sort((x, y) => x[0] - y[0] || priorite[y[2]] - priorite[x[2]]);
     let out = "", i = 0; ms.forEach(([a, b, cl, info]) => { a -= deb; b -= deb; if (a < i) return; out += esc(t.slice(i, a)) + `<span class="${cl}" title="${esc(info)}">${esc(t.slice(a, b))}</span>`; i = b; }); return out + esc(t.slice(i)); };
-  const copieHtml = r.paras.map((p, i) => `<div class="dc-para"><span class="dc-para-lbl">${esc(lbl(i))}</span><p>${annoter(p.debut, p.fin)}</p></div>`).join("");
-  const manquantes = s.parties.map((p, ip) => { const ko = r.conn.idees[ip].filter(i => !i.ok); return ko.length ? `<li><b>${esc(p.titre)}</b> : ${ko.map(i => esc(i.nom)).join(" · ")}</li>` : ""; }).join("");
-  const catsManq = Object.keys(DC_CONN).filter(c => !r.liens.cats.has(c) && c !== "conclusion");
+  const nbM = cl => r.marques.filter(m => m[2] === cl).length;
+  const para = ([k, t, sous], html) => `<div class="dcx-para ${k}"><div class="dcx-para-t"><b>${t}</b>${sous ? `<span>${esc(sous)}</span>` : ""}</div><p>${html}</p></div>`;
+  const manquantes = s.parties.map((p, ip) => { const ko = r.conn.idees[ip].filter(i => !i.ok), okk = r.conn.idees[ip].filter(i => i.ok);
+    return `<div class="dcx-partie"><div class="dcx-partie-t"><b>${esc(p.titre)}</b><span>${okk.length}/${r.conn.idees[ip].length}</span></div><div class="dcx-idees">${r.conn.idees[ip].map(i => `<span class="dcx-idee ${i.ok ? "ok" : "ko"}">${i.ok ? "✓" : "+"} ${esc(i.nom)}</span>`).join("")}</div></div>`; }).join("");
   const parType = {}; r.fautes.forEach(f => { (parType[f.type] = parType[f.type] || []).push(f); });
-  const mention = r.note >= 16 ? "Très bon développement" : r.note >= 13 ? "Bon développement" : r.note >= 10 ? "Développement correct, à approfondir" : r.note >= 6 ? "Développement fragile" : "Développement à reprendre";
+  const onglet = dcEtat.ongletCorr || "bilan";
   $("#dc-correction").innerHTML = `
-    <div class="dc-corr">
-      <div class="dc-note"><div class="dc-note-n">${String(r.note).replace(".", ",")}<small>/20</small></div><div><b>${mention}</b><p class="doux">${r.mots} mots · ${r.np} paragraphe${r.np > 1 ? "s" : ""} · ${r.fautes.length} faute${r.fautes.length > 1 ? "s" : ""} relevée${r.fautes.length > 1 ? "s" : ""} (sans retrait de points)</p></div></div>
-      ${r.limites.length ? `<div class="dc-alerte">${r.limites.map(esc).join("<br>")}</div>` : ""}
-      <div class="dc-grille">
-        <div class="dc-crit"><div class="dc-crit-t"><span>Introduction</span>${barre(r.intro.pts, 3)}</div><ul>${r.intro.crit.map(c => ok(c.ok, c.t)).join("")}</ul></div>
-        <div class="dc-crit"><div class="dc-crit-t"><span>Connaissances</span>${barre(r.conn.pts, 8)}</div><ul>
-          ${ok(r.conn.couverture >= .7, `Idées attendues : ${Math.round(r.conn.couverture * 100)} % trouvées`)}
-          ${ok(r.conn.datesAtt.length >= Math.min(3, s.dates.length), `Dates repères : ${r.conn.datesAtt.length ? r.conn.datesAtt.map(d => `${d.an} (${esc(d.t)})`).join(", ") : "aucune des dates clés"}`)}
-          ${ok(r.conn.dates.length + r.conn.acteurs.length >= 4, `Exemples précis : ${r.conn.dates.length} date${r.conn.dates.length > 1 ? "s" : ""}, ${r.conn.acteurs.length} acteur${r.conn.acteurs.length > 1 ? "s" : ""}${r.conn.acteurs.length ? " (" + r.conn.acteurs.map(esc).join(", ") + ")" : ""}`)}</ul>
-          ${manquantes ? `<details class="dc-det"><summary>Ce qu'il manque dans ta copie</summary><ul>${manquantes}</ul></details>` : ""}</div>
-        <div class="dc-crit"><div class="dc-crit-t"><span>Structure</span>${barre(r.struct.pts, 2.5)}</div><ul>
-          ${ok(r.np >= 4, r.np >= 4 ? "Des paragraphes bien séparés (introduction, parties, conclusion)" : `Seulement ${r.np} paragraphe${r.np > 1 ? "s" : ""} : va à la ligne pour l'introduction, chaque partie et la conclusion`)}
-          ${ok(r.struct.partiesTraitees.size === s.parties.length, `${r.struct.partiesTraitees.size} partie${r.struct.partiesTraitees.size > 1 ? "s" : ""} sur ${s.parties.length} traitée${r.struct.partiesTraitees.size > 1 ? "s" : ""} dans un paragraphe à part`)}
-          ${r.struct.partieDe.length > 1 && new Set(r.struct.partieDe.filter(x => x >= 0)).size < r.struct.partieDe.filter(x => x >= 0).length ? ok(false, "Deux paragraphes parlent de la même chose : regroupe-les ou change d'idée") : ""}</ul></div>
-        <div class="dc-crit"><div class="dc-crit-t"><span>Connecteurs et transitions</span>${barre(r.liens.pts, 2.5)}</div><ul>
-          ${ok(r.liens.devConn.length && r.liens.devConn.every(Boolean), r.liens.devConn.length ? `Connecteur au début des parties : ${r.liens.devConn.filter(Boolean).length}/${r.liens.devConn.length}` : "Pas de partie identifiée")}
-          ${ok(r.liens.cats.size >= 4, `Variété : ${r.liens.cats.size} type${r.liens.cats.size > 1 ? "s" : ""} de connecteurs${r.liens.cats.size ? " (" + [...r.liens.cats].map(c => NOMS_CONN[c].split(" (")[0]).join(", ") + ")" : ""}`)}</ul>
-          ${catsManq.length ? `<p class="dc-conseil">Pense aussi à : ${catsManq.slice(0, 3).map(c => esc(NOMS_CONN[c])).join(" ; ")}.</p>` : ""}</div>
-        <div class="dc-crit"><div class="dc-crit-t"><span>Conclusion</span>${barre(r.concl.pts, 3)}</div><ul>${r.concl.crit.map(c => ok(c.ok, c.t)).join("")}</ul></div>
-        <div class="dc-crit"><div class="dc-crit-t"><span>Expression</span>${barre(r.expr.pts, 1)}</div><ul>
-          ${ok(!r.expr.familier.length, r.expr.familier.length ? `Langage familier : « ${r.expr.familier.map(esc).join(" », « ")} »` : "Langage soutenu, adapté à l'histoire")}
-          ${ok(!r.expr.longues.length, r.expr.longues.length ? `${r.expr.longues.length} phrase${r.expr.longues.length > 1 ? "s" : ""} trop longue${r.expr.longues.length > 1 ? "s" : ""} (plus de 45 mots) : coupe-les` : "Phrases de longueur raisonnable")}
-          ${ok(r.expr.je <= 2, r.expr.je > 2 ? "Évite « je » : en histoire, on écrit de façon neutre (« nous verrons… »)" : "Écriture neutre et objective")}</ul></div>
+    <div class="dcx">
+      <div class="dcx-hero ${teinte(q)}">
+        <div class="dcx-anneau"><svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="${R}" class="fond"/><circle cx="55" cy="55" r="${R}" class="val" stroke-dasharray="${(P * q).toFixed(1)} ${P.toFixed(1)}"/></svg><div><b>${fr(r.note)}</b><small>/20</small></div></div>
+        <div class="dcx-hero-txt"><span class="mono">Correction de ta copie</span><h3>${mention}</h3>
+          <div class="dcx-chips"><span>${r.mots} mots</span><span>${r.np} paragraphe${r.np > 1 ? "s" : ""}</span><span>${Math.round(r.conn.couverture * 100)} % des idées</span><span>${r.fautes.length} faute${r.fautes.length > 1 ? "s" : ""} · 0 point retiré</span></div></div>
+        <div class="dcx-bilan2">
+          <div class="dcx-col ok"><span class="dcx-col-t">Points forts</span>${forts.slice(0, 3).map(i => `<p>${icone(true)}<span>${i.t}</span></p>`).join("") || `<p class="doux">—</p>`}</div>
+          <div class="dcx-col ko"><span class="dcx-col-t">À travailler en priorité</span>${aTravailler.slice(0, 3).map(i => `<p>${icone(false)}<span>${i.conseil}</span></p>`).join("") || `<p>${icone(true)}<span>Rien de prioritaire : bravo !</span></p>`}</div>
+        </div>
       </div>
-      <div class="dc-ortho"><div class="dc-crit-t"><span>Orthographe, grammaire et ponctuation</span><span class="dc-zero">ne compte pas dans la note</span></div>
-        ${r.fautes.length ? Object.entries(parType).map(([t, ls]) => `<p class="dc-ortho-t">${esc(t)} (${ls.length})</p><div class="dc-fautes">${ls.slice(0, 40).map((f, k) => `<span class="dc-faute"><s>${esc(f.mot)}</s>${f.sugg.length ? ` → ${f.sugg.map(x => `<span class="dc-corriger">${esc(x)}</span>`).join(" ")}` : ` <span class="doux">(mot inconnu)</span>`}${f.exp ? `<small>${esc(f.exp)}</small>` : ""}</span>`).join("")}</div>`).join("")
-          : `<p>Aucune faute repérée. Bravo !</p>`}
-        ${r.fautes.length ? `<p class="doux" style="font-size:.85rem">Le correcteur peut se tromper sur un nom propre ou un mot rare.</p>` : ""}</div>
-      <div class="dc-annot"><div class="dc-crit-t"><span>Ta copie annotée</span><span class="dc-legende"><span class="dc-m-conn">connecteur</span><span class="dc-m-date">date</span><span class="dc-m-acteur">acteur</span><span class="dc-m-notion">notion</span><span class="dc-m-faute">faute</span></span></div>${copieHtml}</div>
-      <details class="dc-corrige"><summary>Voir un corrigé possible</summary>${s.corrige.split("\n").map((p, i, a) => `<div class="dc-para"><span class="dc-para-lbl">${i === 0 ? "Introduction" : i === a.length - 1 ? "Conclusion" : "Partie " + i}</span><p>${esc(p)}</p></div>`).join("")}</details>
+      ${r.limites.length ? `<div class="dc-alerte">${r.limites.map(esc).join("<br>")}</div>` : ""}
+      <div class="dcx-onglets" role="tablist">${[["bilan", "Bilan détaillé"], ["copie", "Ma copie annotée"], ["ortho", `Orthographe${r.fautes.length ? ` <span class="dcx-nb">${r.fautes.length}</span>` : ""}`], ["corrige", "Corrigé"]].map(([k, t]) => `<button type="button" role="tab" data-dcx="${k}" aria-selected="${k === onglet}">${t}</button>`).join("")}</div>
+      <div class="dcx-pan" data-pan="bilan" ${onglet === "bilan" ? "" : "hidden"}>
+        <div class="dcx-bareme">${CR.map(c => `<div class="dcx-b ${teinte(c.pts / c.max)}"><span>${c.t}</span><i><em style="width:${Math.round(c.pts / c.max * 100)}%"></em></i><b>${fr(c.pts)}<small>/${String(c.max).replace(".", ",")}</small></b></div>`).join("")}</div>
+        <div class="dcx-grille">${CR.map(c => `<section class="dcx-crit ${teinte(c.pts / c.max)}"><header><span class="dcx-crit-ic">${c.ic}</span><b>${c.t}</b><span class="dcx-pill">${fr(c.pts)} / ${String(c.max).replace(".", ",")}</span></header>
+          <ul>${c.items.map(i => `<li>${icone(i.ok)}<span>${i.t}${i.ok ? "" : `<small>${i.conseil}</small>`}</span></li>`).join("")}</ul>
+          ${c.id === "conn" ? `<details class="dcx-det"><summary>Idées attendues, partie par partie</summary>${manquantes}</details>` : ""}</section>`).join("")}</div>
+      </div>
+      <div class="dcx-pan" data-pan="copie" ${onglet === "copie" ? "" : "hidden"}>
+        <div class="dcx-legende"><span class="dc-m-conn">connecteur <b>${nbM("dc-m-conn")}</b></span><span class="dc-m-date">date <b>${nbM("dc-m-date")}</b></span><span class="dc-m-acteur">acteur <b>${nbM("dc-m-acteur")}</b></span><span class="dc-m-notion">notion <b>${nbM("dc-m-notion")}</b></span><span class="dc-m-faute">faute <b>${nbM("dc-m-faute")}</b></span><small class="doux">Survole un mot pour voir l'annotation.</small></div>
+        <div class="dcx-feuille">${r.paras.map((p, i) => para(lbl(i), annoter(p.debut, p.fin))).join("")}</div>
+      </div>
+      <div class="dcx-pan" data-pan="ortho" ${onglet === "ortho" ? "" : "hidden"}>
+        <p class="dcx-info">L'orthographe est entièrement corrigée, mais <b>ne retire aucun point</b> : la note ne porte que sur le contenu et la construction.</p>
+        ${r.fautes.length ? Object.entries(parType).map(([t, ls]) => `<p class="dc-ortho-t">${esc(t)} · ${ls.length}</p><div class="dcx-fautes">${ls.slice(0, 60).map(f => `<div class="dcx-faute"><s>${esc(f.mot)}</s><span class="dcx-fl">→</span><span class="dcx-sugg">${f.sugg.length ? f.sugg.map(esc).join(" ou ") : `<span class="doux">mot inconnu</span>`}</span>${f.exp ? `<small>${esc(f.exp)}</small>` : ""}</div>`).join("")}</div>`).join("") + `<p class="doux" style="font-size:.82rem">Le correcteur peut se tromper sur un nom propre ou un mot rare.</p>`
+          : `<div class="dcx-vide">${icone(true)} Aucune faute repérée. Bravo !</div>`}
+      </div>
+      <div class="dcx-pan" data-pan="corrige" ${onglet === "corrige" ? "" : "hidden"}>
+        <p class="dcx-info">Un exemple de développement construit sur ce sujet. Compare-le à ta copie : l'introduction, les connecteurs au début des parties, les dates et les exemples.</p>
+        <div class="dcx-feuille">${s.corrige.split("\n").map((p, i, a) => para(i === 0 ? ["intro", "Introduction", ""] : i === a.length - 1 ? ["concl", "Conclusion", ""] : ["partie", "Partie " + i, (s.parties[i - 1] || {}).titre || ""], esc(p))).join("")}</div>
+      </div>
     </div>`;
   const c = $("#dc-correction");
-  const recommencer = () => { ["copie", "rendu"].forEach(k => dcEcrire(s.id, k, "")); dcEtat.id = null; lancerDeveloppement(s.id); enHaut(); };
-  verrouillerExo(zone().querySelector(".dc-page"), c, {titre: "Développement construit terminé", texte: `Ta copie a été rendue et corrigée : ${String(r.note).replace(".", ",")}/20. Elle ne peut plus être modifiée.`,
+  c.querySelectorAll("[data-dcx]").forEach(b => b.onclick = () => { dcEtat.ongletCorr = b.dataset.dcx; c.querySelectorAll("[data-dcx]").forEach(x => x.setAttribute("aria-selected", x === b)); c.querySelectorAll("[data-pan]").forEach(p => p.hidden = p.dataset.pan !== b.dataset.dcx); });
+  const recommencer = () => { ["copie", "rendu"].forEach(k => dcEcrire(s.id, k, "")); dcEtat.id = null; dcEtat.ongletCorr = "bilan"; lancerDeveloppement(s.id); enHaut(); };
+  verrouillerExo(zone().querySelector(".dc-page"), c, {titre: "Développement construit terminé", texte: `Ta copie a été rendue et corrigée : ${fr(r.note)}/20. Elle ne peut plus être modifiée.`,
     actions: [["Voir la correction", () => c.scrollIntoView({behavior: "smooth", block: "start"}), true], ["Effacer et recommencer", recommencer, false, "Effacer ta copie et recommencer ce sujet"], ["Autres sujets", () => changerVue("exos")]]});
   if (!dejaRendu) c.scrollIntoView({behavior: "smooth", block: "start"});
 }
