@@ -3668,6 +3668,53 @@ html[data-theme="clair"] body.ambiance-dc .lateral{--amb1:rgba(224,135,58,.16);-
 @media (prefers-reduced-motion:reduce){.mt-etiq,.mt-b i,.mt-pc,.mt-mc{transition:none}}
 
 main.contenu:has(.mt-page){max-width:1480px}
+
+/* ===== 2.72 : dictées à l'image du développement construit ===== */
+.dtx{display:flex;flex-direction:column;gap:14px}
+.dtx-sujet{align-items:flex-start;border-color:color-mix(in srgb,var(--accent) 35%,var(--ligne));background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 10%,var(--surface)),var(--surface))}
+.dtx-titre{margin:4px 0 2px;font-size:1.2rem;font-weight:700;line-height:1.3}
+.dtx-sujet .dc-attendus{align-items:center}
+.dtx-sujet .dt-badge{font-size:.68rem}
+.dtx-cible{border-color:color-mix(in srgb,var(--accent) 55%,var(--ligne))!important;color:var(--texte)!important}
+.dtx-haut{display:flex;flex-direction:column;gap:6px;flex:none}
+.dtx-tableau{margin-top:12px}
+.dtx-lecteur{display:flex;flex-direction:column;gap:10px;padding:14px 16px;border-radius:16px;border:1px solid color-mix(in srgb,var(--accent) 45%,var(--ligne));background:var(--surface);border-left:4px solid var(--accent)}
+.dtx-joueur{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.dtx-play{padding:12px 22px;font-size:1rem;border-radius:12px;background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--accent) 35%,transparent)}
+.dtx-play:hover{filter:brightness(1.08)}
+.dtx-joueur .mini-btn{padding:9px 12px}
+.dtx-reglages{position:relative;margin-left:auto}
+.dtx-reglages>summary{list-style:none;display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:10px;border:1px solid var(--ligne);color:var(--doux);font-size:.85rem;cursor:pointer;user-select:none}
+.dtx-reglages>summary::-webkit-details-marker{display:none}
+.dtx-reglages>summary svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .4s}
+.dtx-reglages[open]>summary{color:var(--texte);border-color:var(--accent)}.dtx-reglages[open]>summary svg{transform:rotate(90deg)}
+.dtx-pop{position:absolute;right:0;top:calc(100% + 8px);z-index:20;width:290px;display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:14px;border-radius:14px;border:1px solid var(--ligne);background:var(--surface-2);box-shadow:0 14px 34px rgba(0,0,0,.45);animation:mt-pop2 .2s ease}
+.dtx-pop .dt-vitesse{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.88rem;color:var(--texte)}
+.dtx-pop input[type=range]{flex:1;max-width:150px}.dtx-pop select{max-width:170px}
+.dtx-etat{display:flex;flex-direction:column;gap:3px}
+.dtx-etat b{font-size:.98rem}.dtx-etat small{color:var(--doux);font-size:.8rem}
+.dtx-etat .dt-avance{height:6px;margin-top:6px}
+.dtx-feuilles{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:14px;align-items:start}
+.dtx-cote{position:sticky;top:76px;display:flex;flex-direction:column;gap:12px}
+.dtx .dt-pave{position:static!important;width:auto!important;left:auto!important;top:auto!important}
+.dtx-methode{position:static;font-size:.84rem;background:var(--surface)}
+.dtx-methode li::before{background:color-mix(in srgb,var(--accent) 25%,transparent)!important;color:var(--accent)!important}
+.dtx-methode small{display:block;margin-top:8px;font-size:.76rem;line-height:1.35}
+.dtx-bas .btn{padding:11px 20px}
+@media (max-width:1000px){.dtx-feuilles{grid-template-columns:1fr}.dtx-cote{position:static;display:grid;grid-template-columns:1fr 1fr}}
+@media (max-width:700px){.dtx-cote{grid-template-columns:1fr}.dtx-sujet{flex-wrap:wrap}.dtx-haut{flex-direction:row}}
+/* listes des dictées */
+.dx-reglage{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.dx-reglage>.mono{width:78px;flex:none;font-size:.68rem;color:var(--doux);text-transform:uppercase;letter-spacing:.07em}
+.dx-reglage>small{color:var(--doux);font-size:.8rem}
+.dx-reglage .dx-themes{flex:1}
+.dx .ex-cat-in>.dx-liste{margin:2px 12px 12px}
+.dx .ex-cat[hidden]{display:none}
+.dx-vers-dnb2{margin-top:10px;border-color:color-mix(in srgb,#3d7bff 45%,var(--ligne));background:linear-gradient(135deg,color-mix(in srgb,#3d7bff 13%,var(--surface)),var(--surface))}
+.dx-vers-dnb2:hover{border-color:#3d7bff}
+.dx-vers-dnb2 .dc-vm-ic{background:color-mix(in srgb,#3d7bff 18%,transparent)}.dx-vers-dnb2 .dc-vm-fl{stroke:#6aa4ff}
+#bloc-dictees-dnb>h3{display:flex;align-items:center;gap:10px;margin:0 0 2px;font-size:1.12rem}
+#bloc-dictees-dnb>p.doux{margin:0 0 10px;font-size:.86rem}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -8115,7 +8162,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.71";
+const VERSION_SITE = "2.72";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -16651,39 +16698,54 @@ function lancerDictee(opts = choixDictee, deja = null){
   if (estTelephone()){ toast("Les dictées se font sur ordinateur ou tablette, pas sur téléphone."); return; }
   rafraichir = null; arreterLecture(); ambianceDictee(true, !!(deja && deja.dnb));
   const d = deja || (opts.source === "auteur" ? dicteeAuteur() : genererDictee(opts)), ref = d.manuel ? referenceManuelle(d) : referenceDictee(d), groupes = d.manuel ? groupesManuels(d) : groupesDictee(d.texte), audio = "speechSynthesis" in window, niveau = opts.niveau || "facile";
-  zone().innerHTML = entete(opts.essai ? "Essai de la dictée" : "Français · Dictée", d.dnb ? "Dictée du brevet " + d.an + " · " + esc(d.session) : d.manuel ? "Dictée : " + esc(d.titre || "") : d.auteur ? "Dictée : texte d'auteur" : "Dictée : " + esc(d.theme)) + `
-    <div class="exo-type-page dictee-page${d.dnb ? " dnb" : ""}">
-      <div class="et-enonce dt-lecteur">
-        <div class="rangee" style="justify-content:space-between"><span class="et-etiquette">${d.dnb ? iconeDicteeDnb() : iconeDictee()}<span><b>Dictée</b><span class="doux"> · ${d.texte.split(/\s+/).filter(w => /\w/.test(w)).length} mots · ${groupes.length} groupes${d.manuel ? (d.auteur ? " · " + esc(d.auteur) : "") : " · " + ({passe: "récit au passé", present: "au présent", futur: "au futur", auteur: "texte d'un écrivain, la référence est donnée à la fin"}[d.temps] || "")}</span></span></span>
-          <span class="rangee">${opts.essai ? "" : `<button type="button" class="mini-btn" id="dt-nouvelle" title="Revenir à la liste pour choisir une autre dictée">↻ Choisir une autre dictée</button>`}<button type="button" class="mini-btn dt-quitter" id="dt-quitter" title="${opts.essai ? "Revenir à l'éditeur" : "Revenir à la page des exercices"}">✕ ${opts.essai ? "Revenir à l'éditeur" : "Quitter la dictée"}</button></span></div>
-        ${audio ? `<div class="dt-niveau-info"><span class="dt-badge dt-${niveau}">${{facile: "Facile", moyen: "Moyen", difficile: "Difficile"}[niveau]}</span>
-          <span class="doux">${{facile: "Tu peux réécouter chaque groupe autant de fois que tu veux.", moyen: `Tu peux réécouter chaque groupe ${MAX_REPET} fois au maximum, et le texte entier 2 fois.`, difficile: "Comme en classe : la voix lit tout le texte, puis dicte chaque groupe 3 fois et continue toute seule. Écris pendant les répétitions."}[niveau]}</span></div>
-          <div class="rangee dt-commandes">${niveau === "difficile"
-            ? `<button type="button" class="btn" id="dt-auto">▶ Commencer la dictée</button><button type="button" class="btn sec" id="dt-pause" disabled>⏸ Pause</button>`
-            : `<button type="button" class="btn sec" id="dt-tout">🔊 Lire tout le texte${niveau === "moyen" ? ` <span class="dt-compte" id="dt-compte-tout">(2)</span>` : ""}</button>
-              <button type="button" class="btn" id="dt-groupe">▶ Groupe suivant</button>
-              <button type="button" class="mini-btn" id="dt-redire">↺ Répéter${niveau === "moyen" ? ` <span class="dt-compte" id="dt-compte">(${MAX_REPET})</span>` : ""}</button>
-              ${niveau === "facile" ? `<button type="button" class="mini-btn" id="dt-prec">⏮ Groupe précédent</button>` : ""}`}</div>
-          <div class="rangee dt-reglages"><label class="doux dt-vitesse"><input type="checkbox" id="dt-ponct" checked> Dire la ponctuation</label>
-            <label class="doux dt-vitesse">Vitesse <input type="range" id="dt-vitesse" min="0.6" max="1.15" step="0.05" value="${vitesseDictee()}"></label>
-            <label class="doux dt-vitesse">Voix <select id="dt-voix" class="dt-voix"></select></label><button type="button" class="mini-btn" id="dt-test-voix">Tester</button></div>
-          <p class="doux dt-etat" id="dt-etat">${niveau === "difficile" ? "Clique sur « Commencer la dictée » quand tu es prêt." : "Écoute d'abord tout le texte, puis écris-le groupe par groupe."} La ponctuation est dite à voix haute : virgule, point, point-virgule, deux-points, point d'exclamation…</p>
-          <div class="dt-avance"><i id="dt-barre" style="width:0"></i></div>`
-        : `<p class="statut erreur">La lecture à voix haute n'est pas disponible sur ce navigateur. Demande à quelqu'un de te lire le texte, ou essaie Chrome, Edge ou Safari.</p>`}
+  const nbM = d.texte.split(/\s+/).filter(w => /\w/.test(w)).length, NIV = {facile: "Facile", moyen: "Moyen", difficile: "Difficile"};
+  const aideNiv = {facile: "Tu peux réécouter chaque groupe autant de fois que tu veux.", moyen: `Chaque groupe peut être répété ${MAX_REPET} fois, le texte entier 2 fois.`, difficile: "Comme en classe : la voix lit tout, puis dicte chaque groupe 3 fois et continue toute seule."}[niveau];
+  const thD = themeDictee(opts.cible && opts.cible !== "tout" ? opts.cible : d.cible);
+  zone().innerHTML = entete(opts.essai ? "Essai de la dictée" : d.dnb ? "Français · Dictée du brevet" : "Français · Dictée", d.dnb ? "Brevet " + d.an + " · " + esc(d.session) : esc(d.manuel ? d.titre || "Dictée" : d.auteur ? "Texte d'auteur" : d.theme || "Dictée")) + `
+    <div class="exo-type-page dictee-page dtx${d.dnb ? " dnb" : ""}">
+      <div class="dc-sujet dtx-sujet">${d.dnb ? iconeDicteeDnb(38, 46) : iconeDictee().replace('width="36" height="44"', 'width="38" height="46"')}
+        <div class="dc-sujet-txt"><span class="mono">${d.dnb ? "Dictée du brevet" : "Dictée"}</span>
+          <p class="dtx-titre">${d.dnb ? `${esc(d.auteur)}, <i>${esc(d.oeuvre)}</i>` : esc(d.manuel ? d.titre || "Dictée" : d.auteur ? "Texte d'un écrivain" : d.theme || "Dictée")}</p>
+          <div class="dc-attendus"><span class="dt-badge dt-${niveau}">${NIV[niveau]}</span><span>${nbM} mots</span><span>${groupes.length} groupes</span>${!d.dnb && d.auteur ? `<span>${esc(d.auteur)}</span>` : ""}${!d.manuel && d.temps ? `<span>${({passe: "récit au passé", present: "au présent", futur: "au futur", auteur: "référence donnée à la fin"}[d.temps] || "")}</span>` : ""}${!d.dnb && thD.idx ? `<span class="dtx-cible">${thD.ic} ${esc(thD.nom)}</span>` : ""}</div>
+          ${d.dnb ? `<div class="dt-tableau dtx-tableau"><span class="mono">Au tableau, comme le jour du brevet</span>
+            <p class="dt-craie">${esc(d.auteur)}, <i>${esc(d.oeuvre)}</i>, ${esc(d.date)}${d.tableau.length ? `<br>${d.tableau.map(esc).join(" · ")}` : ""}</p>
+            ${d.consignes ? `<p class="doux">${esc(d.consignes)}</p>` : ""}<p class="doux dt-bareme">Au brevet, la dictée est notée sur 10 points et dure 20 minutes. Le niveau « Difficile » la lit comme le surveillant.</p></div>` : ""}
+        </div>
+        <div class="dtx-haut">${opts.essai ? "" : `<button type="button" class="mini-btn" id="dt-nouvelle" title="Revenir à la liste pour choisir une autre dictée">↻ Autre dictée</button>`}<button type="button" class="mini-btn dt-quitter" id="dt-quitter" title="${opts.essai ? "Revenir à l'éditeur" : "Revenir à la page des exercices"}">✕ ${opts.essai ? "Revenir à l'éditeur" : "Quitter"}</button></div>
       </div>
-      ${d.dnb ? `<div class="dt-tableau"><span class="mono">Au tableau, comme le jour du brevet</span>
-        <p class="dt-craie">${esc(d.auteur)}, <i>${esc(d.oeuvre)}</i>, ${esc(d.date)}${d.tableau.length ? `<br>${d.tableau.map(esc).join(" · ")}` : ""}</p>
-        ${d.consignes ? `<p class="doux">${esc(d.consignes)}</p>` : ""}<p class="doux dt-bareme">Au brevet, la dictée est notée sur 10 points et dure 20 minutes. Le niveau « Difficile » la lit comme le surveillant.</p></div>` : ""}
-      ${(() => { const t = themeDictee(opts.cible && opts.cible !== "tout" ? opts.cible : d.cible); return !d.dnb && t.idx ? `<div class="dx-pp-rappel"><b>Dictée ciblée : ${esc(t.nom.toLowerCase())}.</b> ${esc(t.d)} ${t.regles()}</div>` : ""; })()}
-      <p class="et-mode-emploi">Écris sur les lignes ${d.dnb ? "bleues" : "violettes"} : le texte saute une ligne à chaque fois, pour laisser la place à la correction. La correction automatique du navigateur est désactivée : c'est ton orthographe qui compte.</p>
-      <aside class="dt-pave" aria-label="Caractères spéciaux"><div class="dt-pave-in"><span class="mono">Caractères spéciaux</span>
-        <div class="dt-pave-gr">${[["Minuscules", ["é", "è", "ê", "ë", "à", "â", "ù", "û", "ü", "ç", "î", "ï", "ô", "œ", "æ"]], ["Majuscules", ["É", "È", "Ê", "À", "Ç", "Œ"]], ["Ponctuation", ["«", "»", "—", "’", "…"]]].map(([t, l]) => `<small>${t}</small><div class="dt-pave-l">${l.map(x => `<button type="button" data-pave="${x}" title="Insérer ${x}">${x}</button>`).join("")}</div>`).join("")}</div>
-        <small class="doux dt-pave-aide">Clique sur un caractère : il s'écrit là où se trouve ton curseur.</small></div></aside>
-      <div class="et-feuille">${htmlCopie({titre: "Ma dictée", lignes: Math.max(10, Math.ceil(d.texte.length / 55) + 4), sauter: true, aide: "Clique sur une ligne pour écrire."})}</div>
-      <div class="rangee"><button class="btn" type="button" id="dt-corriger">Corriger ma dictée</button><button class="btn sec" type="button" id="dt-retour">Autres exercices</button></div>
+      ${!d.dnb && thD.idx ? `<div class="dx-pp-rappel"><b>Dictée ciblée : ${esc(thD.nom.toLowerCase())}.</b> ${esc(thD.d)} ${thD.regles()}</div>` : ""}
+      ${audio ? `<div class="dt-lecteur dtx-lecteur">
+        <div class="dtx-joueur dt-commandes">${niveau === "difficile"
+          ? `<button type="button" class="btn dtx-play" id="dt-auto">▶ Commencer la dictée</button><button type="button" class="mini-btn" id="dt-pause" disabled>⏸ Pause</button>`
+          : `<button type="button" class="btn dtx-play" id="dt-groupe">▶ Groupe suivant</button>
+            <button type="button" class="mini-btn" id="dt-redire">↺ Répéter${niveau === "moyen" ? ` <span class="dt-compte" id="dt-compte">(${MAX_REPET})</span>` : ""}</button>
+            ${niveau === "facile" ? `<button type="button" class="mini-btn" id="dt-prec">⏮ Précédent</button>` : ""}
+            <button type="button" class="mini-btn" id="dt-tout">🔊 Tout le texte${niveau === "moyen" ? ` <span class="dt-compte" id="dt-compte-tout">(2)</span>` : ""}</button>`}
+          <details class="dtx-reglages"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Réglages</summary>
+            <div class="dt-reglages dtx-pop"><label class="dt-vitesse"><input type="checkbox" id="dt-ponct" checked> Dire la ponctuation</label>
+              <label class="dt-vitesse">Vitesse <input type="range" id="dt-vitesse" min="0.6" max="1.15" step="0.05" value="${vitesseDictee()}"></label>
+              <label class="dt-vitesse">Voix <select id="dt-voix" class="dt-voix"></select></label><button type="button" class="mini-btn" id="dt-test-voix">Tester la voix</button></div></details></div>
+        <div class="dtx-etat"><b id="dt-etat">${niveau === "difficile" ? "Clique sur « Commencer la dictée » quand tu es prêt." : "Écoute d'abord tout le texte, puis clique sur « Groupe suivant »."}</b><small>${aideNiv} La ponctuation est dite à voix haute.</small><div class="dt-avance"><i id="dt-barre" style="width:0"></i></div></div>
+      </div>` : `<p class="statut erreur">La lecture à voix haute n'est pas disponible sur ce navigateur. Demande à quelqu'un de te lire le texte, ou essaie Chrome, Edge ou Safari.</p>`}
+      <div class="dtx-feuilles">
+        <div class="et-feuille">${htmlCopie({titre: "Ma dictée", lignes: Math.max(10, Math.ceil(d.texte.length / 55) + 4), sauter: true, aide: "Clique sur une ligne pour écrire."})}</div>
+        <div class="dtx-cote">
+          <aside class="dc-methode dtx-methode"><b>Méthode</b><ol>
+            <li><b>Écoute</b> tout le texte une première fois, sans écrire.</li>
+            <li><b>Écris</b> groupe par groupe sur les lignes ${d.dnb ? "bleues" : "violettes"} : celle d'en dessous reste libre pour la correction.</li>
+            <li><b>Surveille</b> les accords, les homophones et les participes passés.</li>
+            <li><b>Relis-toi</b> trois fois : le sens, les accords, puis les accents et la ponctuation.</li></ol>
+            <small class="doux">Le correcteur du navigateur est désactivé : c'est ton orthographe qui compte.</small></aside>
+          <aside class="dt-pave" aria-label="Caractères spéciaux"><div class="dt-pave-in"><span class="mono">Caractères spéciaux</span>
+            <div class="dt-pave-gr">${[["Minuscules", ["é", "è", "ê", "ë", "à", "â", "ù", "û", "ü", "ç", "î", "ï", "ô", "œ", "æ"]], ["Majuscules", ["É", "È", "Ê", "À", "Ç", "Œ"]], ["Ponctuation", ["«", "»", "—", "’", "…"]]].map(([t, l]) => `<small>${t}</small><div class="dt-pave-l">${l.map(x => `<button type="button" data-pave="${x}" title="Insérer ${x}">${x}</button>`).join("")}</div>`).join("")}</div>
+            <small class="doux dt-pave-aide">Clique sur un caractère : il s'écrit là où se trouve ton curseur.</small></div></aside>
+        </div>
+      </div>
+      <div class="rangee dtx-bas"><button class="btn" type="button" id="dt-corriger">✓ Corriger ma dictée</button><button class="btn sec" type="button" id="dt-retour">Autres exercices</button></div>
       <div id="dt-bilan"></div>
     </div>`;
   brancherCopie(zone());
+  { const rg = zone().querySelector(".dtx-reglages"); if (rg){ const loin = ev => { if (!rg.isConnected) return document.removeEventListener("pointerdown", loin, true); if (rg.open && !rg.contains(ev.target)) rg.open = false; }; document.addEventListener("pointerdown", loin, true); } }
   zone().querySelectorAll("[data-pave]").forEach(b => { b.onmousedown = ev => ev.preventDefault();
     b.onclick = () => { const v = zone().querySelector(`.et-feuille [data-cp-car="${b.dataset.pave}"]`); if (v) v.click(); }; });
   enHaut();   // on commence tout en haut, sur les informations de la dictée
@@ -17296,33 +17358,41 @@ function sectionDictees(){
     </button>`; };
   const barres = k => `<span class="dx-barres" aria-hidden="true">${[1, 2, 3].map(i => `<i class="${i <= k ? "on" : ""}"></i>`).join("")}</span>`;
   const niv = NIVEAUX_DICTEE.find(x => x[0] === choixDictee.niveau) || NIVEAUX_DICTEE[0];
+  const reussie = d => faites[d.id] >= 8, ico = petiteIcone(iconeDictee());
+  // rangées en cartes, comme les autres exercices : par thème ciblé, ou par sorte de texte
+  const groupes = cible ? [["Dictées pour travailler : " + th.nom.toLowerCase(), ls]]
+    : [["Textes d'écrivains", ls.filter(d => d.auteur)], ["Textes écrits pour Helper", ls.filter(d => !d.auteur && d.helper)], ["Dictées de la classe", ls.filter(d => !d.auteur && !d.helper)]].filter(([, l]) => l.length);
   return `<div class="exos-section dictees-section dx${estTelephone() ? " dt-tel" : ""}">
-    <div class="dx-tete"><span class="dx-tete-ico">${iconeDictee()}</span>
-      <div class="dx-tete-txt"><h3>Dictées</h3><p class="doux">Lue à voix haute, groupe par groupe. Tu écris, la correction souligne chaque faute.</p></div>
-      <div class="dx-niveau"><div class="dx-niveaux" id="dt-niv" role="group" aria-label="Niveau">${NIVEAUX_DICTEE.map(([v, t], k) => `<button type="button" data-v="${v}" aria-pressed="${choixDictee.niveau === v}">${barres(k + 1)}${t}</button>`).join("")}</div><small>${niv[2]}</small></div></div>
+    <h3>${iconeDictee().replace('width="36" height="44"', 'width="20" height="25"')} Dictées</h3>
+    <p class="doux">Lue à voix haute, groupe par groupe : tu écris sur une feuille, puis la correction souligne chaque faute et réécrit chaque ligne juste en dessous.</p>
     ${estTelephone() ? MSG_DICTEE_TEL : ""}
     <div class="dx-bloc">
-      <div class="dx-themes-t"><span class="mono">Ce que tu veux travailler</span><small>${esc(th.d)}</small></div>
-      <div class="dx-themes" id="dt-cible" role="group" aria-label="Thème ciblé">${THEMES_DICTEE.map(t => `<button type="button" data-v="${t.id}" aria-pressed="${th.id === t.id}"><i aria-hidden="true">${t.ic}</i>${t.nom}</button>`).join("")}</div>
+      <div class="dx-reglage"><span class="mono">Niveau</span><div class="dx-niveaux" id="dt-niv" role="group" aria-label="Niveau">${NIVEAUX_DICTEE.map(([v, t], k) => `<button type="button" data-v="${v}" aria-pressed="${choixDictee.niveau === v}">${barres(k + 1)}${t}</button>`).join("")}</div><small>${niv[2]}</small></div>
+      <div class="dx-reglage"><span class="mono">Travailler</span><div class="dx-themes" id="dt-cible" role="group" aria-label="Thème ciblé">${THEMES_DICTEE.map(t => `<button type="button" data-v="${t.id}" aria-pressed="${th.id === t.id}"><i aria-hidden="true">${t.ic}</i>${t.nom}</button>`).join("")}</div></div>
       ${th.regles ? th.regles() : ""}
       <div class="dx-cherche" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input type="search" id="dx-q" placeholder="Rechercher une dictée : titre, auteur, mot du texte…" value="${esc(rechercheDictee)}" autocomplete="off" spellcheck="false" aria-label="Rechercher une dictée"></div>
-      <details class="sd-grand dx-menu" id="dx-menu"${dxOuvert || cible || rechercheDictee ? " open" : ""}><summary><span class="sd-grand-fl" aria-hidden="true"></span><span>${cible ? "Dictées pour travailler : " + esc(th.nom.toLowerCase()) : "Choisis ta dictée"}</span><span class="sd-grand-nb" id="dx-nb">${ls.length} dictée${ls.length > 1 ? "s" : ""}</span></summary>
-        <div class="sd-grand-corps">${ls.length ? `<div class="dx-liste">${ls.map(ligne).join("")}</div><div class="vide" id="dx-vide" hidden>Aucune dictée ne correspond à ta recherche.</div>` : `<div class="vide">Aucune dictée pour le moment.</div>`}</div></details>
     </div>
-    <button type="button" class="dx-vers-dnb" data-vers-dnb>${iconeDicteeDnb(20, 24)}<span><b>Dictées du brevet</b> · les vraies dictées des sujets officiels, dans Exercices Brevet</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+    ${ls.length ? `<div class="exos-cats" id="dx-cats">${groupes.map(([t, l]) => casierExos("francais|dictees|" + (cible ? th.id : t), esc(t), {n: l.length, faits: l.filter(reussie).length, mot: "dictée", c: "#b06bff", ico}, `<div class="dx-liste">${l.map(ligne).join("")}</div>`, !!cible)).join("")}</div>
+      <div class="vide" id="dx-vide" hidden>Aucune dictée ne correspond à ta recherche.</div>` : `<div class="vide">Aucune dictée pour le moment.</div>`}
+    <button type="button" class="dc-vers-methode dx-vers-dnb2" data-vers-dnb><span class="dc-vm-ic">${iconeDicteeDnb(22, 27)}</span><span><b>Dictées du brevet</b><small>Les vraies dictées des sujets officiels du DNB, lues comme le jour de l'examen.</small></span><svg class="dc-vm-fl" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
   </div>`;
 }
 function brancherDictees(redessiner){
   zone().querySelectorAll("#dt-niv button").forEach(b => b.onclick = () => { choixDictee.niveau = b.dataset.v; redessiner(); });
   zone().querySelectorAll("#dt-cible button").forEach(b => b.onclick = () => { choixDictee.cible = b.dataset.v; if (b.dataset.v !== "tout") dxOuvert = true; redessiner(); });
   // recherche dans les dictées (titre, auteur, texte)
-  const q = $("#dx-q"); if (q){ const filtrer = () => { rechercheDictee = q.value; const mots = normRech(q.value).split(" ").filter(Boolean), menu = $("#dx-menu"); let n = 0;
-      zone().querySelectorAll(".dx-ligne[data-cherche]").forEach(l => { const ok = mots.every(m => l.dataset.cherche.includes(m)); l.hidden = !ok; if (ok) n++; });
-      if (mots.length && menu) menu.open = true; const v = $("#dx-vide"); if (v) v.hidden = n > 0; const nb = $("#dx-nb"); if (nb) nb.textContent = `${n} dictée${n > 1 ? "s" : ""}`; };
+  const q = $("#dx-q"); if (q){ const filtrer = () => { rechercheDictee = q.value; const mots = normRech(q.value).split(" ").filter(Boolean); let n = 0;
+      zone().querySelectorAll("#dx-cats .ex-cat").forEach(c => { let k = 0;
+        c.querySelectorAll(".dx-ligne[data-cherche]").forEach(l => { const ok = mots.every(m => l.dataset.cherche.includes(m)); l.hidden = !ok; if (ok) k++; });
+        n += k; c.hidden = mots.length && !k;
+        // pendant une recherche, les cartes qui contiennent un résultat s'ouvrent ; elles reprennent leur état ensuite
+        if (mots.length){ if (c.dataset.avant === undefined) c.dataset.avant = c.classList.contains("ouvert") ? "1" : "0"; c.classList.add("ouvert"); c.querySelector(".ex-cat-corps").inert = false; }
+        else if (c.dataset.avant !== undefined){ const o = c.dataset.avant === "1"; c.classList.toggle("ouvert", o); c.querySelector(".ex-cat-corps").inert = !o; delete c.dataset.avant; } });
+      const v = $("#dx-vide"); if (v) v.hidden = n > 0 || !mots.length; };
     q.oninput = filtrer; if (q.value) filtrer(); }
   zone().querySelectorAll("[data-dictee]").forEach(b => b.onclick = () => { const d = dicteesVisibles().find(x => x.id === b.dataset.dictee); if (d) lancerDictee(choixDictee, {...d, manuel: true}); });
   zone().querySelectorAll("[data-vers-dnb]").forEach(b => b.onclick = () => { choixBrevet.ex = "dnb"; changerVue("brevet"); });
-  const m = zone().querySelector("#dx-menu"); if (m) m.ontoggle = () => { dxOuvert = m.open; };
+  brancherCasiersExos(zone().querySelector(".dictees-section") || zone());
 }
 // une autre dictée (au hasard, sauf celle qu'on vient de faire)
 function autreDictee(d){ const ls = dicteesVisibles().filter(x => x.id !== d.id); return ls.length ? {...choisir(ls), manuel: true} : null; }
@@ -17375,19 +17445,20 @@ function blocDicteesDnb(){
       ${n === undefined ? `<span class="dx-record vide">Nouvelle</span>` : `<span class="dx-record ${cl}">${String(n).replace(".", ",")}<small>/10</small></span>`}
       <span class="dx-go">${n === undefined ? "Commencer" : "Refaire"}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span></button>`; };
   const ls = DICTEES_DNB.slice().sort((a, b) => b.an - a.an || String(a.session).localeCompare(String(b.session)));
-  return `<div class="dx bleu${estTelephone() ? " dt-tel" : ""}" id="bloc-dictees-dnb">
-    <div class="dx-tete"><span class="dx-tete-ico">${iconeDicteeDnb(28, 34)}</span>
-      <div class="dx-tete-txt"><h3>Dictées du brevet</h3><p class="doux">Les vraies dictées des sujets de français du DNB, lues à voix haute comme le jour de l'examen.</p></div>
-      <div class="dx-niveau"><div class="dx-niveaux" id="dd-niv" role="group" aria-label="Niveau">${NIVEAUX_DICTEE.map(([v, t], k) => `<button type="button" data-v="${v}" aria-pressed="${choixDictee.niveau === v}">${barres(k + 1)}${t}</button>`).join("")}</div><small>${niv[2]}</small></div></div>
+  // une carte par période, comme les autres exercices
+  const periodes = [[2023, 9999, "Sujets de 2023 à aujourd'hui"], [2020, 2022, "Sujets de 2020 à 2022"], [0, 2019, "Sujets jusqu'à 2019"]].map(([a, b, t]) => [t, ls.filter(x => x.an >= a && x.an <= b)]).filter(([, l]) => l.length);
+  return `<div class="dx bleu exos-section${estTelephone() ? " dt-tel" : ""}" id="bloc-dictees-dnb">
+    <h3>${iconeDicteeDnb(20, 25)} Dictées du brevet</h3>
+    <p class="doux">Les vraies dictées des sujets de français du DNB, lues à voix haute comme le jour de l'examen, avec les mots écrits au tableau.</p>
     ${estTelephone() ? MSG_DICTEE_TEL : ""}
-    <details class="sd-grand dx-menu" id="dd-menu"${ddOuvert ? " open" : ""}><summary><span class="sd-grand-fl" aria-hidden="true"></span><span>Choisis ta dictée du brevet</span><span class="sd-grand-nb">${ls.length} dictée${ls.length > 1 ? "s" : ""}</span></summary>
-      <div class="sd-grand-corps"><div class="dx-liste">${ls.map(ligne).join("")}</div></div></details>
+    <div class="dx-bloc"><div class="dx-reglage"><span class="mono">Niveau</span><div class="dx-niveaux" id="dd-niv" role="group" aria-label="Niveau">${NIVEAUX_DICTEE.map(([v, t], k) => `<button type="button" data-v="${v}" aria-pressed="${choixDictee.niveau === v}">${barres(k + 1)}${t}</button>`).join("")}</div><small>${niv[2]}</small></div></div>
+    <div class="exos-cats">${periodes.map(([t, l], i) => casierExos("brevet|dictees|" + t, esc(t), {n: l.length, faits: l.filter(x => faites[x.id] >= 8).length, mot: "dictée", c: "#3d7bff", ico: iconeDicteeDnb(21, 26)}, `<div class="dx-liste">${l.map(ligne).join("")}</div>`, i === 0)).join("")}</div>
   </div>`;
 }
 function brancherDicteesDnb(redessiner){
   const z = zone().querySelector("#bloc-dictees-dnb"); if (!z) return;
   z.querySelectorAll("#dd-niv button").forEach(b => b.onclick = () => { choixDictee.niveau = b.dataset.v; redessiner(); });
-  const m = z.querySelector("#dd-menu"); if (m) m.ontoggle = () => { ddOuvert = m.open; };
+  brancherCasiersExos(z);
   z.querySelectorAll("[data-dnb-dictee]").forEach(b => b.onclick = () => { const d = DICTEES_DNB.find(x => x.id === b.dataset.dnbDictee); if (!d) return; dicteeDnbChoisie = d.id; lancerDictee(choixDictee, {...d}); });
 }
 /* ===================== SUJETS DU DNB (Éducation nationale, depuis 2018) =====================
