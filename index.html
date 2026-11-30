@@ -3577,6 +3577,97 @@ html[data-theme="clair"] body.ambiance-dc .lateral{--amb1:rgba(224,135,58,.16);-
 .a-savoir-ic svg{display:block;margin:0}
 .a-savoir-corps{overflow:hidden}
 .a-savoir.fermeture summary::after{transform:rotate(-90deg)}
+
+/* ===== Méthode du DC : exemples animés ===== */
+@media (min-width:1280px){.mt-page{grid-template-columns:220px minmax(0,1fr) 380px}.mt-anim{position:sticky;top:12px}}
+@media (min-width:901px) and (max-width:1279px){.mt-page{grid-template-columns:220px minmax(0,1fr)}.mt-anim{grid-column:2}}
+.mt-anim{border:1px solid var(--ligne);border-radius:18px;background:radial-gradient(120% 90% at 50% 0%,color-mix(in srgb,#e0873a 10%,var(--surface)),var(--surface));padding:12px 14px 14px;overflow:hidden}
+.mt-anim-tete{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.mt-anim-tete .mono{font-size:.7rem;color:#e0965a;letter-spacing:.08em;text-transform:uppercase}
+.mt-anim-leg{margin:10px 2px 0;font-size:.85rem;color:var(--doux);line-height:1.45}
+.mt-scene{position:relative;min-height:420px;font-size:13px}
+.mt-mono{display:block;font:700 .62rem var(--f-mono);letter-spacing:.09em;text-transform:uppercase;color:#a0927c;margin-bottom:6px}
+.mt-papier{position:relative;background:#f7f2e7;color:#2a251d;border-radius:10px;padding:14px 16px;box-shadow:0 12px 30px rgba(0,0,0,.35);line-height:1.6;background-image:repeating-linear-gradient(transparent 0 23px,rgba(70,110,190,.13) 23px 24px);background-position:0 8px}
+.mt-papier p{margin:0}
+/* loupe */
+.mt-loupe{position:absolute;left:0;top:0;width:118px;height:118px;z-index:6;pointer-events:none;will-change:transform}
+.mt-loupe-in{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:#f7f2e7;filter:url(#mt-fisheye)}
+.mt-loupe::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:7px solid #2c2c31;box-shadow:0 10px 24px rgba(0,0,0,.5),inset 0 0 14px rgba(0,0,0,.25);z-index:2}
+.mt-loupe::after{content:"";position:absolute;inset:0;border-radius:50%;z-index:3;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.55),rgba(255,255,255,0) 38%),radial-gradient(circle at 50% 50%,rgba(255,255,255,0) 62%,rgba(120,160,220,.18) 100%)}
+.mt-loupe-manche{position:absolute;left:99px;top:96px;width:15px;height:58px;border-radius:8px;background:linear-gradient(90deg,#3a2412,#7a4a22 45%,#3a2412);transform:rotate(-45deg);transform-origin:50% 0;z-index:1;box-shadow:0 6px 14px rgba(0,0,0,.4)}
+.mt-clone{position:absolute!important;left:0;top:0;margin:0;transform-origin:0 0;box-shadow:none!important;border-radius:0}
+/* 1 : la copie qui se remplit */
+.mt-p1{padding:12px 14px}
+.mt-b{--t:#c0703a;position:relative;padding:3px 0 3px 10px;margin-bottom:6px;border-left:3px solid transparent;opacity:.3;transition:opacity .3s,border-color .3s}
+.mt-b.intro{--t:#5fa8d3}.mt-b.concl{--t:#3fb36b}
+.mt-b.vu{opacity:1;border-left-color:var(--t)}
+.mt-b-t{display:block;font:700 .6rem var(--f-mono);text-transform:uppercase;letter-spacing:.07em;color:var(--t)}
+.mt-b i{display:block;height:6px;margin:7px 0;border-radius:4px;width:0;background:#bfb3a0;transition:width .32s ease}
+.mt-b i.on{width:var(--w)}
+.mt-compteur{display:flex;align-items:center;gap:12px;margin-top:12px;padding:8px 12px;border-radius:11px;background:var(--surface-2);font-size:.82rem;color:var(--doux)}
+.mt-compteur b{color:var(--texte);font-variant-numeric:tabular-nums}
+.mt-jauge{flex:1;height:6px;border-radius:9px;background:color-mix(in srgb,var(--texte) 10%,transparent);overflow:hidden}.mt-jauge i{display:block;height:100%;width:0;background:#e0873a;transition:width .25s}
+.mt-compteur.ok .mt-jauge i{background:#3fb36b}
+/* 2 : loupe sur le sujet */
+.mt-p2 p{font-size:14px;line-height:1.9}
+.mt-cible{position:relative;border-radius:4px;padding:0 2px;transition:background .3s}
+.mt-cible.on[data-k="theme"]{background:rgba(95,168,211,.35)}.mt-cible.on[data-k="bornes"]{background:rgba(216,155,26,.38)}.mt-cible.on[data-k="notion"]{background:rgba(63,179,107,.35)}
+.mt-cible.on::after{content:attr(data-l);position:absolute;left:50%;top:-15px;transform:translateX(-50%);font:700 .56rem var(--f-mono);text-transform:uppercase;letter-spacing:.06em;padding:1px 6px;border-radius:6px;background:#2a251d;color:#fff;white-space:nowrap;animation:mt-pop .35s ease}
+@keyframes mt-pop{from{opacity:0;transform:translate(-50%,6px) scale(.8)}to{opacity:1;transform:translate(-50%,0)}}
+.mt-pb{margin-top:16px;padding:8px 12px;border-radius:9px;border:1.5px dashed #c9b99d;transition:border-color .3s,background .3s}
+.mt-pb.ok{border-style:solid;border-color:#e0873a;background:rgba(224,135,58,.1)}
+.mt-pb p{font-weight:700;min-height:1.6em}
+.mt-curseur{display:inline-block;width:2px;height:1.05em;margin-left:1px;vertical-align:-2px;background:#2a251d;animation:mt-clign 1s steps(1) infinite}
+@keyframes mt-clign{50%{opacity:0}}
+/* 3 et 4 : étiquettes qui se rangent */
+.mt-brouillon,.mt-tas{position:relative;height:150px;border-radius:10px;padding:10px 12px;background:#efe9dc;background-image:linear-gradient(rgba(70,110,190,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(70,110,190,.12) 1px,transparent 1px);background-size:14px 14px;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.mt-tas{height:128px}
+.mt-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:14px}
+.mt-col{display:flex;flex-direction:column;gap:5px;padding:7px 3px;min-width:0;border-radius:9px;background:var(--surface-2);border:1px solid var(--ligne);min-height:104px;transition:border-color .3s}
+.mt-col b{font-size:.68rem;text-align:center;color:#e0965a}
+.mt-col.ok{border-color:color-mix(in srgb,#3fb36b 60%,var(--ligne))}
+.mt-place{visibility:hidden;display:block;font-size:.68rem;padding:3px 7px;border:1px solid transparent;border-radius:6px;text-align:center;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mt-etiq{position:absolute;z-index:4;font-size:.68rem;line-height:1.25;padding:3px 7px;border-radius:6px;background:#fff;color:#2a251d;border:1px solid #d9ccb3;box-shadow:0 3px 8px rgba(0,0,0,.18);white-space:nowrap;opacity:0;transform:rotate(var(--r,0deg)) scale(.6);transition:left .75s cubic-bezier(.5,0,.2,1),top .75s cubic-bezier(.5,0,.2,1),transform .45s ease,opacity .3s,background .3s}
+.mt-etiq.vue{opacity:1;transform:rotate(var(--r,0deg)) scale(1)}
+.mt-etiq.posee{transform:none;background:#fdf1e3;border-color:#e0873a;text-align:center;overflow:hidden;text-overflow:ellipsis;transition:left .75s cubic-bezier(.5,0,.2,1),top .75s cubic-bezier(.5,0,.2,1),width .75s cubic-bezier(.5,0,.2,1),transform .45s ease,background .3s}
+.mt-parties{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.mt-partie{padding:8px 10px;border-radius:11px;background:var(--surface-2);border:1px solid var(--ligne);transition:border-color .25s,box-shadow .25s}
+.mt-partie>b{display:flex;align-items:center;gap:7px;font-size:.8rem;margin-bottom:6px}.mt-partie>b i{font-style:normal;font:700 .7rem var(--f-mono);width:22px;height:20px;border-radius:6px;display:grid;place-items:center;background:#e0873a;color:#fff}
+.mt-partie>div{display:flex;flex-wrap:wrap;gap:5px;min-height:22px}
+.mt-partie .mt-place{display:inline-block}
+.mt-partie.vise{border-color:#e0873a;box-shadow:0 0 0 3px rgba(224,135,58,.2)}
+.mt-partie.ok{border-color:color-mix(in srgb,#3fb36b 60%,var(--ligne))}
+.mt-etiq.idee{background:#fff8ea}
+/* 5 : introduction écrite morceau par morceau */
+.mt-p5 p{font-size:14px;line-height:1.9;min-height:150px}
+.mt-p5 .mt-i1,.mt-p6 .mt-mc-c{background:rgba(95,168,211,.3)}.mt-p5 .mt-i2{background:rgba(224,135,58,.32)}.mt-p5 .mt-i3{background:rgba(138,79,208,.24)}
+.mt-p5 span[data-k]{border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.mt-etiqs{display:flex;flex-direction:column;gap:7px;margin-top:14px}
+.mt-pill{display:flex;align-items:center;gap:8px;padding:7px 12px;border-radius:10px;border:1px solid var(--ligne);background:var(--surface-2);font-size:.85rem;font-weight:600;opacity:.35;transition:opacity .3s,border-color .3s}
+.mt-pill.on{opacity:1}.mt-pill.ok::after{content:"✓";margin-left:auto;color:#3fb36b;font-weight:800}
+.mt-pill.mt-i1.on{border-color:#5fa8d3}.mt-pill.mt-i2.on{border-color:#e0873a}.mt-pill.mt-i3.on{border-color:#8a4fd0}
+/* 6 : la recette du paragraphe */
+.mt-recette2{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-bottom:12px}
+.mt-recette2 i{font-style:normal;color:#e0873a;font-weight:800}
+.mt-pc{padding:4px 9px;border-radius:8px;font-size:.74rem;font-weight:700;border:1px solid var(--ligne);background:var(--surface-2);opacity:.35;transform:scale(.92);transition:all .35s}
+.mt-pc.on{opacity:1;transform:none}
+.mt-pc-c.on{border-color:#5fa8d3}.mt-pc-i.on{border-color:#e0873a}.mt-pc-x.on{border-color:#d89b1a}.mt-pc-e.on{border-color:#3fb36b}
+.mt-p6 p{font-size:14px;line-height:2;min-height:170px}
+.mt-mc{opacity:0;transition:opacity .5s;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}.mt-mc.on{opacity:1}
+.mt-mc-i{background:rgba(224,135,58,.22)}.mt-mc-x{background:rgba(216,155,26,.2)}.mt-mc-e{background:rgba(63,179,107,.22)}
+.mt-p6 .mt-cible.on{background:rgba(42,37,29,.12);text-decoration:underline 2px #c0703a;text-underline-offset:3px}
+/* 7 : relecture */
+.mt-p7 p{font-size:14px;line-height:2.2}
+.mt-err{position:relative;border-radius:3px;transition:background .3s}
+.mt-err.on{text-decoration:line-through 2px #d0453a;color:#b0322a}
+.mt-err.on::after{content:attr(data-c);position:absolute;left:50%;bottom:72%;transform:translateX(-50%);font-size:.72rem;font-weight:700;color:#1f7a3a;background:#e3f3e7;padding:0 5px;border-radius:5px;white-space:nowrap;animation:mt-pop .35s ease;text-decoration:none}
+.mt-liste-v{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.mt-liste-v li{display:flex;align-items:center;gap:9px;font-size:.84rem;color:var(--doux);transition:color .3s}
+.mt-liste-v li::before{content:"";flex:none;width:18px;height:18px;border-radius:6px;border:2px solid var(--ligne);transition:all .3s}
+.mt-liste-v li.ok{color:var(--texte)}.mt-liste-v li.ok::before{content:"✓";display:grid;place-items:center;font-size:.7rem;font-weight:800;color:#fff;background:#3fb36b;border-color:#3fb36b;animation:mt-pop2 .35s ease}
+@keyframes mt-pop2{from{transform:scale(.4)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){.mt-etiq,.mt-b i,.mt-pc,.mt-mc{transition:none}}
+
+main.contenu:has(.mt-page){max-width:1480px}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -8024,7 +8115,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.70";
+const VERSION_SITE = "2.71";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -18329,6 +18420,118 @@ function notifTelechargement({nom, taille, contenu}){
   const fermer = () => { el.classList.add("sort"); setTimeout(() => el.remove(), 300); };
   el.querySelector(".notif-dl-x").onclick = fermer; setTimeout(() => { if (el.isConnected) fermer(); }, 16000);
 }
+
+/* ----- Méthode du DC : un exemple animé pour chaque étape (loupe fisheye, idées qui se rangent, texte qui s'écrit…) ----- */
+let mtJeton = 0;
+const pauseMt = ms => new Promise(r => setTimeout(r, ms));
+// déformation « fisheye » de la loupe : une carte de déplacement radiale (le centre grossit, les bords se resserrent)
+function filtreFisheye(){
+  if (document.getElementById("mt-fisheye")) return;
+  const N = 118, c = document.createElement("canvas"); c.width = c.height = N;
+  const g = c.getContext("2d"), im = g.createImageData(N, N);
+  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++){
+    const dx = (x - N / 2) / (N / 2), dy = (y - N / 2) / (N / 2), r2 = dx * dx + dy * dy, f = r2 < 1 ? (1 - r2) : 0, o = (y * N + x) * 4;
+    im.data[o] = 128 - dx * f * 127; im.data[o + 1] = 128 - dy * f * 127; im.data[o + 2] = 128; im.data[o + 3] = 255; }
+  g.putImageData(im, 0, 0);
+  const d = document.createElement("div"); d.style.cssText = "position:absolute;width:0;height:0;overflow:hidden";
+  d.innerHTML = `<svg width="0" height="0"><filter id="mt-fisheye" x="0" y="0" width="${N}" height="${N}" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feImage href="${c.toDataURL()}" x="0" y="0" width="${N}" height="${N}" preserveAspectRatio="none" result="carte"/><feDisplacementMap in="SourceGraphic" in2="carte" scale="46" xChannelSelector="R" yChannelSelector="G"/></filter></svg>`;
+  document.body.appendChild(d);
+}
+// une loupe qui se promène sur la feuille et grossit ce qu'elle survole
+function creerLoupe(scene, papier){
+  filtreFisheye();
+  const Z = 1.8, T = 118, l = document.createElement("div"); l.className = "mt-loupe";
+  l.innerHTML = `<div class="mt-loupe-in"></div><i class="mt-loupe-manche"></i>`; scene.appendChild(l);
+  const dedans = l.firstElementChild; let copie = null, x = papier.offsetWidth + 70, y = papier.offsetHeight * .35;
+  const recopier = () => { copie = papier.cloneNode(true); copie.removeAttribute("id"); copie.classList.add("mt-clone"); copie.style.width = papier.offsetWidth + "px"; copie.style.height = papier.offsetHeight + "px"; dedans.replaceChildren(copie); placer(); };
+  const placer = () => { l.style.transform = `translate(${papier.offsetLeft + x - T / 2}px,${papier.offsetTop + y - T / 2}px)`; if (copie) copie.style.transform = `translate(${T / 2 - x * Z}px,${T / 2 - y * Z}px) scale(${Z})`; };
+  const aller = (nx, ny, d = 950) => new Promise(ok => { const x0 = x, y0 = y, t0 = performance.now();
+    const pas = t => { if (!l.isConnected) return ok(); const k = Math.min(1, (t - t0) / d), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+      x = x0 + (nx - x0) * e; y = y0 + (ny - y0) * e + Math.sin(k * Math.PI) * -10; placer(); k < 1 ? requestAnimationFrame(pas) : ok(); };
+    requestAnimationFrame(pas); });
+  const vers = (el, d) => { const r = el.getBoundingClientRect(), p = papier.getBoundingClientRect(); return aller(r.left + r.width / 2 - p.left, r.top + r.height / 2 - p.top, d); };
+  recopier();
+  return {aller, vers, recopier, sortir: () => aller(papier.offsetWidth + 80, y)};
+}
+// fait voler des étiquettes vers leurs places (les places sont des copies invisibles déjà dans la page)
+function volerVers(scene, etiquette, place){
+  const rs = scene.getBoundingClientRect(), rp = place.getBoundingClientRect();
+  etiquette.style.left = (rp.left - rs.left) + "px"; etiquette.style.top = (rp.top - rs.top) + "px"; etiquette.style.width = rp.width + "px"; etiquette.classList.add("posee");
+}
+const ANIMS_METHODE = [
+  {leg: "Une copie type : une introduction, trois parties et une conclusion, soit une vingtaine de lignes.", f: async (sc, vivant) => {
+    const blocs = [["intro", "Introduction", 3], ["partie", "Partie 1", 4], ["partie", "Partie 2", 4], ["partie", "Partie 3", 4], ["concl", "Conclusion", 3]];
+    sc.innerHTML = `<div class="mt-papier mt-p1">${blocs.map(([k, t, n]) => `<div class="mt-b ${k}"><span class="mt-b-t">${t}</span>${Array.from({length: n}, (_, i) => `<i style="--w:${i === n - 1 ? 45 + Math.round(Math.random() * 30) : 86 + Math.round(Math.random() * 14)}%"></i>`).join("")}</div>`).join("")}</div>
+      <div class="mt-compteur"><span><b id="mt-cl">0</b> lignes</span><span><b id="mt-cm">0</b> mots</span><span class="mt-jauge"><i id="mt-cj"></i></span></div>`;
+    let n = 0, m = 0;
+    for (const b of sc.querySelectorAll(".mt-b")){ b.classList.add("vu");
+      for (const i of b.querySelectorAll("i")){ if (!vivant()) return; i.classList.add("on"); n++; m += 12 + Math.round(Math.random() * 5);
+        sc.querySelector("#mt-cl").textContent = n; sc.querySelector("#mt-cm").textContent = m; sc.querySelector("#mt-cj").style.width = Math.min(100, m / 3) + "%"; await pauseMt(240); }
+      await pauseMt(260); }
+    sc.querySelector(".mt-compteur").classList.add("ok"); }},
+  {leg: "La loupe repère le thème, les bornes et la notion du sujet ; on en tire la problématique.", f: async (sc, vivant) => {
+    sc.innerHTML = `<div class="mt-papier mt-p2"><span class="mt-mono">Sujet</span><p>Dans un développement construit d'une vingtaine de lignes, montrez que <span class="mt-cible" data-k="theme" data-l="Thème">la Première Guerre mondiale</span> <span class="mt-cible" data-k="bornes" data-l="Bornes">(1914-1918)</span> est <span class="mt-cible" data-k="notion" data-l="Notion">une guerre totale</span>.</p>
+      <div class="mt-pb"><span class="mt-mono">Problématique</span><p><span class="mt-type"></span><span class="mt-curseur"></span></p></div></div>`;
+    const pap = sc.querySelector(".mt-papier"), lp = creerLoupe(sc, pap);
+    await pauseMt(400);
+    for (const c of sc.querySelectorAll(".mt-cible")){ if (!vivant()) return; await lp.vers(c); c.classList.add("on"); lp.recopier(); await pauseMt(1100); }
+    await lp.sortir();
+    const t = "En quoi la Première Guerre mondiale est-elle une guerre totale ?", el = sc.querySelector(".mt-type");
+    for (let i = 1; i <= t.length; i++){ if (!vivant()) return; el.textContent = t.slice(0, i); await pauseMt(38); }
+    sc.querySelector(".mt-pb").classList.add("ok"); }},
+  {leg: "Au brouillon, on note tout en vrac, puis on range chaque idée dans sa colonne.", f: async (sc, vivant) => {
+    const cols = [["Dates", ["1914", "1916", "1918"]], ["Acteurs", ["poilus", "femmes", "Clemenceau"]], ["Lieux", ["Verdun", "front"]], ["Chiffres", ["8 millions", "10 millions"]], ["Notions", ["tranchées", "propagande"]]];
+    sc.innerHTML = `<div class="mt-brouillon"><span class="mt-mono">Brouillon</span></div><div class="mt-cols">${cols.map(([c, ls]) => `<div class="mt-col"><b>${c}</b>${ls.map(w => `<span class="mt-place" data-w="${w}">${w}</span>`).join("")}</div>`).join("")}</div>`;
+    const br = sc.querySelector(".mt-brouillon"), rs = sc.getBoundingClientRect(), rb = br.getBoundingClientRect(), mots = cols.flatMap(([, ls]) => ls).sort(() => Math.random() - .5);
+    const ets = mots.map((w, i) => { const e = document.createElement("span"); e.className = "mt-etiq"; e.textContent = w;
+      e.style.left = (rb.left - rs.left + 14 + (i % 3) * ((rb.width - 110) / 2) + Math.random() * 20) + "px"; e.style.top = (rb.top - rs.top + 34 + Math.floor(i / 3) * 34 + Math.random() * 8) + "px";
+      e.style.setProperty("--r", (Math.random() * 14 - 7).toFixed(1) + "deg"); sc.appendChild(e); return e; });
+    for (const e of ets){ if (!vivant()) return; e.classList.add("vue"); await pauseMt(170); }
+    await pauseMt(700);
+    for (const e of ets){ if (!vivant()) return; volerVers(sc, e, sc.querySelector(`.mt-place[data-w="${e.textContent}"]`)); await pauseMt(260); }
+    await pauseMt(600); sc.querySelectorAll(".mt-col").forEach(c => c.classList.add("ok")); }},
+  {leg: "Chaque idée rejoint sa partie : trois parties, donc trois paragraphes.", f: async (sc, vivant) => {
+    const parts = [["I", "Les hommes", ["Soldats mobilisés", "Tranchées", "Verdun"]], ["II", "L'économie", ["Usines d'armement", "Munitionnettes", "Emprunts"]], ["III", "Les esprits et les civils", ["Propagande", "Censure", "Génocide arménien"]]];
+    sc.innerHTML = `<div class="mt-tas"><span class="mt-mono">Mes idées</span></div><div class="mt-parties">${parts.map(([n, t, ls]) => `<div class="mt-partie"><b><i>${n}</i>${t}</b><div>${ls.map(w => `<span class="mt-place" data-w="${w}">${w}</span>`).join("")}</div></div>`).join("")}</div>`;
+    const tas = sc.querySelector(".mt-tas"), rs = sc.getBoundingClientRect(), rt = tas.getBoundingClientRect(), ids = parts.flatMap(([, , ls]) => ls).sort(() => Math.random() - .5);
+    const ets = ids.map((w, i) => { const e = document.createElement("span"); e.className = "mt-etiq vue idee"; e.textContent = w;
+      e.style.left = (rt.left - rs.left + 12 + (i % 3) * ((rt.width - 120) / 2)) + "px"; e.style.top = (rt.top - rs.top + 30 + Math.floor(i / 3) * 30) + "px"; e.style.setProperty("--r", (Math.random() * 10 - 5).toFixed(1) + "deg"); sc.appendChild(e); return e; });
+    await pauseMt(900);
+    for (const e of ets){ if (!vivant()) return; const pl = sc.querySelector(`.mt-place[data-w="${e.textContent}"]`); volerVers(sc, e, pl); pl.closest(".mt-partie").classList.add("vise"); await pauseMt(420); pl.closest(".mt-partie").classList.remove("vise"); }
+    await pauseMt(400); sc.querySelectorAll(".mt-partie").forEach((p, i) => setTimeout(() => p.classList.add("ok"), i * 250)); }},
+  {leg: "Les trois morceaux de l'introduction, toujours dans cet ordre.", f: async (sc, vivant) => {
+    const ph = [["i1", "① Présenter", "La Première Guerre mondiale oppose de 1914 à 1918 la Triple-Entente à la Triple-Alliance. "], ["i2", "② Problématique", "En quoi est-elle une guerre totale ? "], ["i3", "③ Annoncer le plan", "Nous verrons d'abord les hommes, puis l'économie, enfin les esprits."]];
+    sc.innerHTML = `<div class="mt-papier mt-p5"><span class="mt-mono">Introduction</span><p>${ph.map(([k]) => `<span class="mt-${k}" data-k="${k}"></span>`).join("")}<span class="mt-curseur"></span></p></div>
+      <div class="mt-etiqs">${ph.map(([k, t]) => `<span class="mt-pill mt-${k}" data-k="${k}">${t}</span>`).join("")}</div>`;
+    for (const [k, , t] of ph){ const el = sc.querySelector(`p [data-k="${k}"]`), pill = sc.querySelector(`.mt-pill[data-k="${k}"]`); pill.classList.add("on");
+      for (let i = 1; i <= t.length; i++){ if (!vivant()) return; el.textContent = t.slice(0, i); await pauseMt(26); }
+      pill.classList.add("ok"); await pauseMt(500); } }},
+  {leg: "Un paragraphe = un connecteur + une idée + des exemples précis + une explication.", f: async (sc, vivant) => {
+    const mc = [["c", "Connecteur", "Tout d'abord, "], ["i", "Idée", "les États mobilisent des millions d'hommes : "], ["x", "Exemples", "en 1916, à Verdun, les poilus vivent l'enfer des tranchées. "], ["e", "Explication", "Toute la population masculine est donc engagée."]];
+    sc.innerHTML = `<div class="mt-recette2">${mc.map(([k, t]) => `<span class="mt-pc mt-pc-${k}" data-k="${k}">${t}</span>`).join("<i>+</i>")}</div>
+      <div class="mt-papier mt-p6"><span class="mt-mono">Partie 1</span><p>${mc.map(([k, , t]) => `<span class="mt-mc mt-mc-${k}" data-k="${k}">${t.replace("1916", '<span class="mt-cible" data-l="Date">1916</span>').replace("Verdun", '<span class="mt-cible" data-l="Lieu">Verdun</span>').replace("poilus", '<span class="mt-cible" data-l="Acteurs">poilus</span>')}</span>`).join("")}</p></div>`;
+    for (const [k] of mc){ if (!vivant()) return; sc.querySelector(`.mt-pc[data-k="${k}"]`).classList.add("on"); sc.querySelector(`.mt-mc[data-k="${k}"]`).classList.add("on"); await pauseMt(1000); }
+    const lp = creerLoupe(sc, sc.querySelector(".mt-papier"));
+    for (const c of sc.querySelectorAll(".mt-p6 .mt-cible")){ if (!vivant()) return; await lp.vers(c, 800); c.classList.add("on"); lp.recopier(); await pauseMt(900); }
+    await lp.sortir(); }},
+  {leg: "On relit sa copie à la loupe : les fautes sont corrigées, puis on vérifie la liste.", f: async (sc, vivant) => {
+    sc.innerHTML = `<div class="mt-papier mt-p7"><span class="mt-mono">Ma copie</span><p>En conclusion, la Première Guerre mondiale est une guerre totale car elle mobilise <span class="mt-err" data-c="les soldats">les soldat</span>, l'économie et les esprits. Les civils <span class="mt-err" data-c="ont">on</span> aussi été victimes. Elle fait environ 10 millions de morts et annonce la <span class="mt-err" data-c="Seconde">seconde</span> Guerre mondiale.</p></div>
+      <ul class="mt-liste-v">${["Introduction avec problématique", "Un connecteur par partie", "Des dates et des acteurs", "Une conclusion qui répond", "Orthographe relue"].map(t => `<li>${t}</li>`).join("")}</ul>`;
+    const lp = creerLoupe(sc, sc.querySelector(".mt-papier"));
+    await pauseMt(300);
+    for (const e of sc.querySelectorAll(".mt-err")){ if (!vivant()) return; await lp.vers(e, 900); e.classList.add("on"); lp.recopier(); await pauseMt(1000); }
+    await lp.sortir();
+    for (const li of sc.querySelectorAll(".mt-liste-v li")){ if (!vivant()) return; li.classList.add("ok"); await pauseMt(380); } }}
+];
+// lance (ou relance) l'animation de l'étape k, en boucle tant que la page est affichée
+async function lancerAnimMethode(k){
+  const j = ++mtJeton, sc = document.getElementById("mt-scene"); if (!sc) return;
+  const vivant = () => j === mtJeton && sc.isConnected;
+  while (vivant()){
+    try { await ANIMS_METHODE[k].f(sc, vivant); } catch (e){ console.warn(e); return; }
+    await pauseMt(2600);
+  }
+}
 /* ----- Méthode du développement construit : tutoriel pas à pas, avec un exemple annoté ----- */
 let methodeDcEtape = 0;
 function ouvrirMethodeDc(retourId = null){
@@ -18372,7 +18575,10 @@ function ouvrirMethodeDc(retourId = null){
         <ol class="mt-etapes">${ETAPES.map((x, i) => `<li><button type="button" data-mt="${i}" class="${i === k ? "actif" : i < k ? "vu" : ""}" aria-current="${i === k ? "step" : "false"}"><span class="mt-n">${i < k ? "✓" : i + 1}</span><span class="mt-t">${x.t}</span></button></li>`).join("")}</ol>
         <section class="mt-carte"><header><span class="mt-ic" aria-hidden="true">${e.ic}</span><div><span class="mono">Étape ${k + 1} sur ${ETAPES.length}</span><h3>${e.t}</h3></div></header>${e.html}
           <div class="mt-nav"><button type="button" class="btn sec" id="mt-prec"${k ? "" : " disabled"}>← Étape précédente</button>${k < ETAPES.length - 1 ? `<button type="button" class="btn" id="mt-suiv">Étape suivante →</button>` : `<button type="button" class="btn" id="mt-fin">${retourId ? "Revenir à mon sujet" : "M'entraîner sur un sujet"}</button>`}</div></section>
+        <aside class="mt-anim" aria-label="Exemple animé"><div class="mt-anim-tete"><span class="mono">Exemple animé</span><button type="button" class="mini-btn" id="mt-rejouer">↻ Rejouer</button></div>
+          <div class="mt-scene" id="mt-scene" aria-hidden="true"></div><p class="mt-anim-leg">${ANIMS_METHODE[k].leg}</p></aside>
       </div>`;
+    lancerAnimMethode(k); $("#mt-rejouer").onclick = () => lancerAnimMethode(k);
     const sortir = () => { if (retourId) lancerDeveloppement(retourId); else { matiereActive = "histoire"; changerVue("exos"); setTimeout(() => zone().querySelector(".dc-section")?.scrollIntoView({block: "start"}), 60); } };
     $("#mt-retour").onclick = sortir; if ($("#mt-fin")) $("#mt-fin").onclick = () => { methodeDcEtape = 0; sortir(); };
     $("#mt-prec").onclick = () => { methodeDcEtape--; dessiner(); enHaut(); };
