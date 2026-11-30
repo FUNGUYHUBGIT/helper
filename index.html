@@ -7693,7 +7693,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.64";
+const VERSION_SITE = "2.65";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -17562,7 +17562,7 @@ function problemesExoType(x){
 
 /* ----- Icônes : exercices en chaîne / exercices types ----- */
 // exercice en chaîne : des questions qui s'enchaînent une par une (deux faites, la suivante à faire)
-function iconeExoChaine(){ return docBase("#f2ae02", `<g transform="rotate(-40 18 29.5)" fill="none" stroke="#4a3500" stroke-width="2.6"><rect x="6.5" y="25.5" width="14" height="8" rx="4"/><rect x="15.5" y="25.5" width="14" height="8" rx="4"/></g>`); }
+function iconeExoChaine(){ return docBase("#f2ae02", `<g transform="rotate(-40 18 29.5)" fill="none" stroke="#fff" stroke-width="2.6"><rect x="6.5" y="25.5" width="14" height="8" rx="4"/><rect x="15.5" y="25.5" width="14" height="8" rx="4"/></g>`); }
 // exercice type : un énoncé (bloc de texte) puis des questions numérotées, comme dans le manuel
 function iconeExoType(){ return docBase("#2f86c8", `<g fill="#fff"><circle cx="10.5" cy="23" r="2.4"/><circle cx="10.5" cy="30" r="2.4"/><circle cx="10.5" cy="37" r="2.4"/></g><g stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M15.5 23h13M15.5 30h13M15.5 37h9"/></g>`); }
 
