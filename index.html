@@ -3743,6 +3743,77 @@ main.contenu:has(.mt-page){max-width:1480px}
 .dx .dx-niveaux button{padding:5px 10px;font-size:.82rem}
 .dx .dx-themes{gap:5px}.dx .dx-themes button{padding:4px 10px 4px 5px;font-size:.8rem;gap:6px}.dx .dx-themes button i{width:18px;height:18px;font-size:.66rem}
 .dx .dx-regles-pp{padding:6px 12px;font-size:.88rem}
+
+/* ===== 2.75 : sections des dictées resserrées ===== */
+.exos-section.dx,#bloc-dictees-dnb{display:block}
+.exos-section.dx>h3{margin:0 0 2px}
+.exos-section.dx>p.doux{margin:0 0 12px}
+.exos-section.dx>.dx-bloc{margin-bottom:8px}
+.exos-section.dx>.dx-vers-methode{margin:0 0 8px}
+.exos-section.dx>.dx-vers-dnb2{margin-top:8px}
+.exos-section.dx .exos-cats{margin-top:0}
+/* carte méthode des dictées */
+.dx-vers-methode{border-color:color-mix(in srgb,#b06bff 45%,var(--ligne));background:linear-gradient(135deg,color-mix(in srgb,#b06bff 13%,var(--surface)),var(--surface))}
+.dx-vers-methode:hover{border-color:#b06bff}.dx-vers-methode .dc-vm-ic{background:#b06bff}.dx-vers-methode .dc-vm-fl{stroke:#c9a6ff}
+.dx-vers-methode.bleu{border-color:color-mix(in srgb,#3d7bff 45%,var(--ligne));background:linear-gradient(135deg,color-mix(in srgb,#3d7bff 13%,var(--surface)),var(--surface))}
+.dx-vers-methode.bleu:hover{border-color:#3d7bff}.dx-vers-methode.bleu .dc-vm-ic{background:#3d7bff}.dx-vers-methode.bleu .dc-vm-fl{stroke:#8fb4ff}
+/* page de méthode en violet (ou bleu pour le brevet) */
+.mt-page.violet{--mc:var(--accent)}
+.mt-page.violet .mt-etapes button.actif{background:color-mix(in srgb,var(--mc) 14%,var(--surface));border-color:color-mix(in srgb,var(--mc) 45%,transparent)}
+.mt-page.violet .mt-etapes .actif .mt-n{background:var(--mc);border-color:var(--mc)}
+.mt-page.violet .mt-ic{background:linear-gradient(135deg,var(--mc),color-mix(in srgb,var(--mc) 60%,#000))}
+.mt-page.violet .mt-anim{background:radial-gradient(120% 90% at 50% 0%,color-mix(in srgb,var(--mc) 12%,var(--surface)),var(--surface))}
+.mt-page.violet .mt-anim-tete .mono{color:color-mix(in srgb,var(--mc) 70%,#fff)}
+.mt-page.violet .mt-plan li::before{background:var(--mc)}
+.mt-page.violet .mt-recette i{color:var(--mc)}
+.mt-page.violet .btn:not(.sec){background:var(--mc);border-color:var(--mc);color:#fff}
+/* animations des dictées */
+.mt-hp{display:flex;align-items:center;gap:10px;margin-bottom:12px;padding:8px 12px;border-radius:12px;background:var(--surface-2);font-size:.85rem}
+.mt-hp-ic{position:relative;display:flex;align-items:center;width:44px;height:28px}
+.mt-hp-ic svg{width:24px;height:24px;fill:var(--accent)}
+.mt-hp-ic i{position:absolute;left:14px;top:50%;width:10px;height:10px;border:2px solid var(--accent);border-color:transparent var(--accent) transparent transparent;border-radius:50%;transform:translateY(-50%);opacity:0}
+.mt-hp.on .mt-hp-ic i{animation:mt-onde 1.2s ease-out infinite}.mt-hp.on .mt-hp-ic i:nth-of-type(2){animation-delay:.4s}.mt-hp.on .mt-hp-ic i:nth-of-type(3){animation-delay:.8s}
+@keyframes mt-onde{from{opacity:1;width:8px;height:8px}to{opacity:0;width:30px;height:30px;left:4px}}
+.mt-d1 p{font-size:14px;line-height:1.9}
+.mt-mot{color:#bdb3a3;transition:color .2s,background .2s;border-radius:3px}
+.mt-mot.on{color:#2a251d}
+.mt-main{margin-top:12px;padding:8px 12px;border-radius:11px;border:1px dashed var(--ligne);font-size:.85rem;color:var(--doux);transition:all .3s}
+.mt-main.ok{border-style:solid;border-color:#3fb36b;color:var(--texte)}
+.mt-bulle-voix{display:flex;align-items:center;gap:8px;margin-bottom:12px;padding:9px 14px;border-radius:14px 14px 14px 4px;background:var(--surface-2);border:1px solid var(--ligne);font-size:.9rem;min-height:42px;transition:border-color .25s}
+.mt-bulle-voix.on{border-color:var(--accent)}
+.mt-cahier{padding:10px 12px}
+.mt-cl{display:flex;align-items:center;gap:10px;height:30px;border-bottom:1px solid rgba(70,110,190,.25)}
+.mt-cl-n{width:16px;font:600 .62rem var(--f-mono);color:#a0927c;text-align:right}
+.mt-cl-t{font-family:"Playwrite FR Moderne",cursive;font-size:.86rem;color:#2c3e8f;white-space:nowrap}
+.mt-cl.libre .mt-cl-l{font-size:.68rem;color:transparent;font-style:italic;transition:color .3s}
+.mt-cl.libre.vu .mt-cl-l{color:#a0927c}.mt-cl.libre.vu{background:repeating-linear-gradient(90deg,rgba(176,107,255,.08) 0 6px,transparent 6px 12px)}
+.mt-d3 p,.mt-d5 p{font-size:15px;line-height:2.7}
+.mt-w{position:relative;border-radius:4px;padding:0 2px;transition:background .3s}
+.mt-w.cle{background:rgba(176,107,255,.22)}
+.mt-w em{font-style:normal;transition:color .3s,background .3s;border-radius:3px}
+.mt-w.ok em{color:#1f7a3a;background:#d8f0de;font-weight:700}
+.mt-fin{display:inline-block;min-width:4px}
+.mt-fleches{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.mt-trace{fill:none;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:mt-trace .7s ease forwards}
+.mt-pointe{fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;opacity:0;animation:mt-pop2 .2s ease .65s forwards}
+@keyframes mt-trace{to{stroke-dashoffset:0}}
+.mt-etiqs .mt-pill{font-weight:500;font-size:.82rem}
+.mt-etiqs .mt-pill.on{border-color:var(--accent)}
+.mt-d4 .mt-h{font-size:15px;line-height:2.3;margin:0}
+.mt-trou{display:inline-block;min-width:34px;text-align:center;border-radius:5px;padding:0 4px;color:#a0927c;transition:all .3s}
+.mt-trou.vise{background:rgba(176,107,255,.22);color:#2a251d;animation:mt-clign 1s steps(1) infinite}
+.mt-trou.ok{color:#1f7a3a;background:#d8f0de;font-weight:700}
+.mt-test{margin-top:12px;min-height:44px;padding:9px 12px;border-radius:11px;background:var(--surface-2);border:1px solid var(--ligne);font-size:.85rem;opacity:.3;transition:opacity .3s}
+.mt-test.on{opacity:1}.mt-test i{color:var(--doux)}
+.mt-test b.oui{color:#4ccb66}.mt-test b.non{color:#ff6b6b}
+.mt-passes{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.mt-passe{padding:5px 10px;border-radius:9px;border:1px solid var(--ligne);background:var(--surface-2);font-size:.78rem;font-weight:600;opacity:.4;transition:all .3s}
+.mt-passe.on{opacity:1;border-color:var(--accent)}.mt-passe.ok{border-color:#3fb36b}.mt-passe.ok::after{content:" ✓";color:#3fb36b}
+.mt-d6{overflow:hidden}.mt-d6 p{font-size:15px;line-height:2.3}
+.mt-balai{position:absolute;top:0;bottom:0;left:-30%;width:30%;background:linear-gradient(90deg,transparent,rgba(176,107,255,.18),transparent);pointer-events:none;opacity:0}
+.mt-d6.balaye .mt-balai{opacity:1;animation:mt-balai 2s ease-in-out}
+@keyframes mt-balai{to{left:100%}}
+.mt-pt.on::after{bottom:60%}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -8190,7 +8261,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.74";
+const VERSION_SITE = "2.75";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -17440,6 +17511,7 @@ function sectionDictees(){
       <div class="dx-reglage"><span class="mono">Travailler</span><div class="dx-themes" id="dt-cible" role="group" aria-label="Thème ciblé">${THEMES_DICTEE.map(t => `<button type="button" data-v="${t.id}" aria-pressed="${th.id === t.id}"><i aria-hidden="true">${t.ic}</i>${t.nom}</button>`).join("")}</div></div>
       ${th.regles ? th.regles() : ""}
     </div>
+    <button type="button" class="dc-vers-methode dx-vers-methode" data-methode-dt><span class="dc-vm-ic"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8.5 8h7M8.5 11.5h5"/></svg></span><span><b>Méthode : réussir une dictée</b><small>Écouter, écrire, accorder, se relire : le tutoriel en 6 étapes, avec un exemple animé à chaque étape.</small></span><svg class="dc-vm-fl" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
     ${ls.length ? `<div class="exos-cats" id="dx-cats">${groupes.map(([t, l]) => casierExos("francais|dictees|" + (cible ? th.id : "toutes"), esc(t), {n: l.length, faits: l.filter(reussie).length, mot: "dictée", c: "#b06bff", ico}, `<div class="dx-liste">${l.map(ligne).join("")}</div>`, true)).join("")}</div>
       <div class="vide" id="dx-vide" hidden>Aucune dictée ne correspond à ta recherche.</div>` : `<div class="vide">Aucune dictée pour le moment.</div>`}
     <button type="button" class="dc-vers-methode dx-vers-dnb2" data-vers-dnb><span class="dc-vm-ic">${iconeDicteeDnb(22, 27)}</span><span><b>Dictées du brevet</b><small>Les vraies dictées des sujets officiels du DNB, lues comme le jour de l'examen.</small></span><svg class="dc-vm-fl" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
@@ -17461,6 +17533,7 @@ function brancherDictees(redessiner){
   zone().querySelectorAll("[data-dictee]").forEach(b => b.onclick = () => { const d = dicteesVisibles().find(x => x.id === b.dataset.dictee); if (d) lancerDictee(choixDictee, {...d, manuel: true}); });
   zone().querySelectorAll("[data-vers-dnb]").forEach(b => b.onclick = () => { choixBrevet.ex = "dnb"; changerVue("brevet"); });
   brancherCasiersExos(zone().querySelector(".dictees-section") || zone());
+  zone().querySelectorAll("[data-methode-dt]").forEach(b => b.onclick = () => ouvrirMethodeDictee(b.dataset.methodeDt === "dnb"));
 }
 // une autre dictée (au hasard, sauf celle qu'on vient de faire)
 function autreDictee(d){ const ls = dicteesVisibles().filter(x => x.id !== d.id); return ls.length ? {...choisir(ls), manuel: true} : null; }
@@ -17521,6 +17594,7 @@ function blocDicteesDnb(){
     <p class="doux">Les vraies dictées des sujets de français du DNB, lues à voix haute comme le jour de l'examen, avec les mots écrits au tableau.</p>
     ${estTelephone() ? MSG_DICTEE_TEL : ""}
     <div class="dx-bloc"><div class="dx-reglage"><span class="mono">Niveau</span><div class="dx-niveaux" id="dd-niv" role="group" aria-label="Niveau">${NIVEAUX_DICTEE.map(([v, t], k) => `<button type="button" data-v="${v}" aria-pressed="${choixDictee.niveau === v}">${barres(k + 1)}${t}</button>`).join("")}</div><small>${niv[2]}</small></div></div>
+    <button type="button" class="dc-vers-methode dx-vers-methode bleu" data-methode-dt="dnb"><span class="dc-vm-ic"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8.5 8h7M8.5 11.5h5"/></svg></span><span><b>Méthode : réussir une dictée</b><small>Le tutoriel en 6 étapes, avec un exemple animé à chaque étape.</small></span><svg class="dc-vm-fl" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
     <div class="exos-cats">${periodes.map(([t, l], i) => casierExos("brevet|dictees|" + t, esc(t), {n: l.length, faits: l.filter(x => faites[x.id] >= 8).length, mot: "dictée", c: "#3d7bff", ico: iconeDicteeDnb(21, 26)}, `<div class="dx-liste">${l.map(ligne).join("")}</div>`, true)).join("")}</div>
   </div>`;
 }
@@ -17528,6 +17602,7 @@ function brancherDicteesDnb(redessiner){
   const z = zone().querySelector("#bloc-dictees-dnb"); if (!z) return;
   z.querySelectorAll("#dd-niv button").forEach(b => b.onclick = () => { choixDictee.niveau = b.dataset.v; redessiner(); });
   brancherCasiersExos(z);
+  z.querySelectorAll("[data-methode-dt]").forEach(b => b.onclick = () => ouvrirMethodeDictee(true));
   z.querySelectorAll("[data-dnb-dictee]").forEach(b => b.onclick = () => { const d = DICTEES_DNB.find(x => x.id === b.dataset.dnbDictee); if (!d) return; dicteeDnbChoisie = d.id; lancerDictee(choixDictee, {...d}); });
 }
 /* ===================== SUJETS DU DNB (Éducation nationale, depuis 2018) =====================
@@ -18664,13 +18739,130 @@ const ANIMS_METHODE = [
     for (const li of sc.querySelectorAll(".mt-liste-v li")){ if (!vivant()) return; li.classList.add("ok"); await pauseMt(380); } }}
 ];
 // lance (ou relance) l'animation de l'étape k, en boucle tant que la page est affichée
-async function lancerAnimMethode(k){
+async function lancerAnimMethode(k, liste = ANIMS_METHODE){
   const j = ++mtJeton, sc = document.getElementById("mt-scene"); if (!sc) return;
   const vivant = () => j === mtJeton && sc.isConnected;
   while (vivant()){
-    try { await ANIMS_METHODE[k].f(sc, vivant); } catch (e){ console.warn(e); return; }
+    try { await liste[k].f(sc, vivant); } catch (e){ console.warn(e); return; }
     await pauseMt(2600);
   }
+}
+
+/* ----- Méthode des dictées : un tutoriel pas à pas, avec un exemple animé à chaque étape ----- */
+// flèche courbe tracée sous le texte, d'un mot vers un autre (accords)
+function flecheMt(papier, a, b, coul = "#b06bff"){
+  let svg = papier.querySelector("svg.mt-fleches");
+  if (!svg){ svg = document.createElementNS("http://www.w3.org/2000/svg", "svg"); svg.setAttribute("class", "mt-fleches"); papier.appendChild(svg); }
+  const p = papier.getBoundingClientRect(), ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect();
+  const x1 = ra.left + ra.width / 2 - p.left, y1 = ra.bottom - p.top + 1, x2 = rb.left + rb.width / 2 - p.left, y2 = rb.bottom - p.top + 1;
+  const cy = Math.max(y1, y2) + 16 + Math.min(18, Math.abs(x2 - x1) / 10);
+  const ch = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  ch.setAttribute("d", `M${x1} ${y1} C${x1} ${cy} ${x2} ${cy} ${x2} ${y2 + 3}`); ch.setAttribute("stroke", coul); ch.setAttribute("class", "mt-trace");
+  const pt = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  pt.setAttribute("d", `M${x2 - 5} ${y2 + 10} L${x2} ${y2 + 2} L${x2 + 5} ${y2 + 10}`); pt.setAttribute("stroke", coul); pt.setAttribute("class", "mt-pointe");
+  svg.append(ch, pt); const L = ch.getTotalLength(); ch.style.setProperty("--l", L);
+}
+const ANIMS_DICTEE = [
+  {leg: "Première lecture : on écoute tout le texte, sans écrire, pour comprendre l'histoire.", f: async (sc, vivant) => {
+    const t = "Depuis trois jours, la tempête soufflait sur la côte sans faiblir. Les vagues, hautes comme des maisons, venaient se briser contre les rochers.";
+    sc.innerHTML = `<div class="mt-hp"><span class="mt-hp-ic"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/></svg><i></i><i></i><i></i></span><b>Le professeur lit tout le texte</b></div>
+      <div class="mt-papier mt-d1"><span class="mt-mono">Ce que tu entends</span><p>${t.split(" ").map(m => `<span class="mt-mot">${m}</span>`).join(" ")}</p></div>
+      <div class="mt-main"><span>✋</span> Stylo posé : on écoute seulement.</div>`;
+    sc.querySelector(".mt-hp").classList.add("on");
+    for (const m of sc.querySelectorAll(".mt-mot")){ if (!vivant()) return; m.classList.add("on"); await pauseMt(170 + m.textContent.length * 12); }
+    sc.querySelector(".mt-hp").classList.remove("on"); sc.querySelector(".mt-main").classList.add("ok"); }},
+  {leg: "Puis on écrit groupe par groupe, en laissant une ligne libre sous chaque ligne pour la correction.", f: async (sc, vivant) => {
+    const lignes = [["Depuis trois jours,", "la tempête soufflait"], ["sur la côte", "sans faiblir."], ["Les vagues, hautes", "comme des maisons,"]];
+    sc.innerHTML = `<div class="mt-bulle-voix"><span>🔊</span><b id="mt-voix">…</b></div>
+      <div class="mt-papier mt-cahier">${lignes.map((_, i) => `<div class="mt-cl"><span class="mt-cl-n">${i * 2 + 1}</span><span class="mt-cl-t"></span></div><div class="mt-cl libre"><span class="mt-cl-n">${i * 2 + 2}</span><span class="mt-cl-l">ligne laissée libre</span></div>`).join("")}</div>`;
+    const cl = sc.querySelectorAll(".mt-cl:not(.libre) .mt-cl-t"), voix = sc.querySelector("#mt-voix");
+    for (const [i, gs] of lignes.entries()){
+      for (const g of gs){ if (!vivant()) return;
+        voix.textContent = "« " + g.replace(/,$/, " virgule").replace(/\.$/, " point") + " »"; sc.querySelector(".mt-bulle-voix").classList.add("on"); await pauseMt(700);
+        const deb = cl[i].textContent; for (let k = 1; k <= g.length; k++){ if (!vivant()) return; cl[i].textContent = (deb ? deb + " " : "") + g.slice(0, k); await pauseMt(45); }
+        sc.querySelector(".mt-bulle-voix").classList.remove("on"); await pauseMt(250); }
+      sc.querySelectorAll(".mt-cl.libre")[i].classList.add("vu"); await pauseMt(300); } }},
+  {leg: "Les accords : on relie chaque mot à celui qui commande son accord.", f: async (sc, vivant) => {
+    sc.innerHTML = `<div class="mt-papier mt-d3"><span class="mt-mono">Ma phrase</span><p><span class="mt-w" id="a-det">Les</span> <span class="mt-w" id="a-adj">haut<em>es</em></span> <span class="mt-w" id="a-nom">vagues</span> <span class="mt-w" id="a-vb">ven<em>aient</em></span> se briser.</p></div>
+      <div class="mt-etiqs">${[["n", "« vagues » : nom féminin pluriel"], ["a", "L'adjectif s'accorde avec le nom : -es"], ["v", "Le verbe s'accorde avec son sujet : ils → -aient"]].map(([k, t]) => `<span class="mt-pill" data-k="${k}">${t}</span>`).join("")}</div>`;
+    const pap = sc.querySelector(".mt-papier"), $s = id => sc.querySelector("#" + id), pill = k => sc.querySelector(`.mt-pill[data-k="${k}"]`);
+    await pauseMt(600); if (!vivant()) return;
+    $s("a-nom").classList.add("cle"); $s("a-det").classList.add("cle"); pill("n").classList.add("on", "ok"); await pauseMt(1200); if (!vivant()) return;
+    flecheMt(pap, $s("a-nom"), $s("a-adj")); await pauseMt(700); $s("a-adj").classList.add("ok"); pill("a").classList.add("on", "ok"); await pauseMt(1300); if (!vivant()) return;
+    flecheMt(pap, $s("a-nom"), $s("a-vb"), "#5fa8d3"); await pauseMt(700); $s("a-vb").classList.add("ok"); pill("v").classList.add("on", "ok"); }},
+  {leg: "Les homophones : on remplace le mot pour savoir lequel écrire.", f: async (sc, vivant) => {
+    const cas = [["Le marin", "a", "peur.", "il avait peur", true, "a = avoir"], ["Il rentre", "à", "la maison.", "il rentre avait la maison", false, "à = préposition"], ["La mer", "est", "calme.", "la mer était calme", true, "est = être"], ["Calme", "et", "froide.", "calme était froide", false, "et = et puis"]];
+    sc.innerHTML = `<div class="mt-papier mt-d4">${cas.map(([a, , b], i) => `<p class="mt-h">${a} <span class="mt-trou" data-i="${i}">___</span> ${b}</p>`).join("")}</div><div class="mt-test" id="mt-test"></div>`;
+    const test = sc.querySelector("#mt-test");
+    for (const [i, [, m, , essai, ok, regle]] of cas.entries()){ if (!vivant()) return;
+      const trou = sc.querySelector(`.mt-trou[data-i="${i}"]`); trou.classList.add("vise");
+      test.innerHTML = `<span>Je remplace par « ${m === "a" || m === "à" ? "avait" : "était"} » :</span> <i>${essai}</i> <b class="${ok ? "oui" : "non"}">${ok ? "✓ ça marche" : "✗ ça ne marche pas"}</b>`; test.className = "mt-test on";
+      await pauseMt(1500); if (!vivant()) return;
+      trou.textContent = m; trou.classList.remove("vise"); trou.classList.add("ok"); trou.title = regle; test.innerHTML = `<b class="oui">→ ${m}</b> <span>${regle}</span>`; await pauseMt(1000); }
+    test.className = "mt-test"; }},
+  {leg: "Les participes passés : on cherche avec quoi ils s'accordent avant d'écrire la fin.", f: async (sc, vivant) => {
+    sc.innerHTML = `<div class="mt-papier mt-d5"><span class="mt-mono">Avec avoir</span><p>Les <span class="mt-w" id="p-n">lettres</span> <span class="mt-w" id="p-q">qu'</span>il a <span class="mt-w" id="p-pp">écrit<em class="mt-fin"></em></span> sont là.</p>
+      <span class="mt-mono" style="margin-top:14px">Avec être</span><p><span class="mt-w" id="p-s">Elles</span> sont <span class="mt-w" id="p-pp2">parti<em class="mt-fin"></em></span> tôt.</p></div>
+      <div class="mt-etiqs"><span class="mt-pill" data-k="1">COD « qu' » placé avant = les lettres : féminin pluriel → -es</span><span class="mt-pill" data-k="2">Avec être : accord avec le sujet « elles » → -es</span></div>`;
+    const pap = sc.querySelector(".mt-papier"), $s = id => sc.querySelector("#" + id);
+    const lp = creerLoupe(sc, pap); await pauseMt(300); if (!vivant()) return;
+    await lp.vers($s("p-q")); $s("p-q").classList.add("cle"); lp.recopier(); await pauseMt(900); if (!vivant()) return;
+    await lp.sortir(); flecheMt(pap, $s("p-q"), $s("p-n")); await pauseMt(800); flecheMt(pap, $s("p-n"), $s("p-pp"));
+    await pauseMt(700); $s("p-pp").querySelector(".mt-fin").textContent = "es"; $s("p-pp").classList.add("ok"); sc.querySelector('.mt-pill[data-k="1"]').classList.add("on", "ok");
+    await pauseMt(1500); if (!vivant()) return;
+    flecheMt(pap, $s("p-s"), $s("p-pp2"), "#5fa8d3"); await pauseMt(800); $s("p-pp2").querySelector(".mt-fin").textContent = "es"; $s("p-pp2").classList.add("ok"); sc.querySelector('.mt-pill[data-k="2"]').classList.add("on", "ok"); }},
+  {leg: "On se relit trois fois : le sens, puis les accords, puis les accents et la ponctuation.", f: async (sc, vivant) => {
+    sc.innerHTML = `<div class="mt-passes">${["1. Le sens", "2. Les accords", "3. Accents et ponctuation"].map((t, i) => `<span class="mt-passe" data-i="${i}">${t}</span>`).join("")}</div>
+      <div class="mt-papier mt-d6"><p>Depuis trois jours, la <span class="mt-err" data-c="tempête" data-p="2">tempete</span> soufflait sur la côte. Les vagues <span class="mt-err" data-c="venaient" data-p="1">venait</span> se briser contre les rochers<span class="mt-err mt-pt" data-c="." data-p="2">&nbsp;</span></p><i class="mt-balai"></i></div>`;
+    const pap = sc.querySelector(".mt-papier"), passe = i => sc.querySelector(`.mt-passe[data-i="${i}"]`);
+    passe(0).classList.add("on"); pap.classList.add("balaye"); await pauseMt(2200); if (!vivant()) return; passe(0).classList.add("ok"); pap.classList.remove("balaye");
+    const lp = creerLoupe(sc, pap);
+    for (const i of [1, 2]){ passe(i).classList.add("on");
+      for (const e of sc.querySelectorAll(`.mt-err[data-p="${i}"]`)){ if (!vivant()) return; await lp.vers(e, 850); e.classList.add("on"); lp.recopier(); await pauseMt(950); }
+      passe(i).classList.add("ok"); }
+    await lp.sortir(); }}
+];
+let methodeDtEtape = 0;
+function ouvrirMethodeDictee(depuisBrevet = false){
+  rafraichir = null; ambianceDictee(true, !!depuisBrevet);
+  const ETAPES = [
+    {t: "Écouter d'abord", ic: "👂", html: `<p>Avant d'écrire quoi que ce soit, on <b>écoute tout le texte une première fois</b>. Le but : comprendre l'histoire, qui parle, à quel temps elle est racontée (présent ou passé), et repérer les noms propres.</p>
+      <div class="mt-grille3"><div><b>Qui ?</b><span>Les personnages : il, elle, ils… Ce sont les sujets des verbes.</span></div><div><b>Quand ?</b><span>Présent, imparfait, passé simple : les terminaisons en dépendent.</span></div><div><b>Quoi ?</b><span>L'histoire : un mot qui n'a pas de sens est souvent mal entendu.</span></div></div>
+      <p class="mt-astuce">Dans Helper : « Tout le texte » relit le texte en entier quand tu veux (2 fois au niveau moyen).</p>`},
+    {t: "Écrire groupe par groupe", ic: "✍", html: `<p>La dictée est lue <b>par petits groupes de mots</b>. On écoute le groupe en entier, puis on l'écrit. La ponctuation est dite à voix haute : « virgule », « point ».</p>
+      <ul class="mt-check"><li>On écrit sur une ligne, et on <b>laisse la ligne en dessous libre</b> pour la correction.</li><li>Si on n'a pas compris un mot, on laisse un petit espace et on continue : on le retrouvera à la relecture.</li><li>Une phrase commence toujours par une majuscule et finit par un point.</li></ul>
+      <p class="mt-astuce">Au niveau facile, tu peux réécouter chaque groupe autant de fois que tu veux.</p>`},
+    {t: "Les accords", ic: "🔗", html: `<p>La plupart des fautes de dictée sont des <b>fautes d'accord</b>. Pour chaque mot variable, on cherche le mot qui commande son accord.</p>
+      <div class="mt-recette"><span><b>Le nom</b>donne son genre et son nombre</span><i>→</i><span><b>Les adjectifs</b>s'accordent avec lui</span><i>+</i><span><b>Le verbe</b>s'accorde avec son sujet</span></div>
+      <p class="mt-astuce">Pour trouver le sujet, pose la question « Qui est-ce qui… ? » devant le verbe.</p>`},
+    {t: "Les homophones", ic: "⇄", html: `<p>Les homophones se prononcent pareil mais ne s'écrivent pas pareil. Pour choisir, on <b>remplace le mot</b> :</p>
+      <div class="mt-tableau"><div><b>a / à</b><span>« avait » marche → a ; sinon → à</span></div><div><b>et / est</b><span>« était » marche → est ; « et puis » → et</span></div><div><b>son / sont</b><span>« étaient » marche → sont ; sinon → son</span></div><div><b>on / ont</b><span>« avaient » marche → ont ; « il » marche → on</span></div><div><b>ces / ses</b><span>« les siens » → ses ; « ceux-là » → ces</span></div></div>`},
+    {t: "Les participes passés", ic: "✎", html: `<p>Le participe passé (-é, -i, -u, -is, -it…) change selon l'auxiliaire :</p>
+      <ul class="mt-check"><li><b>Avec être</b> : il s'accorde avec le sujet (elles sont parti<b>es</b>).</li><li><b>Avec avoir</b> : il ne s'accorde pas avec le sujet (elles ont mangé)…</li><li>…sauf si le <b>COD est placé avant</b> le verbe : les lettres qu'il a écrit<b>es</b>.</li></ul>
+      <p class="mt-astuce">Pour entendre la fin, remplace par un verbe du 3e groupe : il est pris / elle est prise.</p>`},
+    {t: "Se relire trois fois", ic: "🔍", html: `<p>À la fin, il reste du temps : on <b>relit sa copie trois fois</b>, avec à chaque fois un seul objectif.</p>
+      <ol class="mt-plan"><li><b>Le sens</b><span>chaque phrase veut-elle dire quelque chose ? un mot oublié ?</span></li><li><b>Les accords</b><span>chaque verbe avec son sujet, chaque adjectif et participe avec son nom</span></li><li><b>Accents, majuscules et ponctuation</b><span>é / è / ê, majuscule en début de phrase, point à la fin</span></li></ol>`}
+  ];
+  methodeDtEtape = Math.min(methodeDtEtape, ETAPES.length - 1);
+  const sortir = () => { if (depuisBrevet){ choixBrevet.ex = "dnb"; changerVue("brevet"); setTimeout(() => zone().querySelector("#bloc-dictees-dnb")?.scrollIntoView({block: "start"}), 60); }
+    else { matiereActive = "francais"; changerVue("exos"); setTimeout(() => zone().querySelector(".dictees-section")?.scrollIntoView({block: "start"}), 60); } };
+  const dessiner = () => {
+    const k = methodeDtEtape, e = ETAPES[k];
+    zone().innerHTML = `<button type="button" class="retour" id="mt-retour">← ${depuisBrevet ? "Dictées du brevet" : "Dictées"}</button>` + entete("Français · Méthode", "Réussir une dictée") + `
+      <div class="mt-page violet">
+        <ol class="mt-etapes">${ETAPES.map((x, i) => `<li><button type="button" data-mt="${i}" class="${i === k ? "actif" : i < k ? "vu" : ""}" aria-current="${i === k ? "step" : "false"}"><span class="mt-n">${i < k ? "✓" : i + 1}</span><span class="mt-t">${x.t}</span></button></li>`).join("")}</ol>
+        <section class="mt-carte"><header><span class="mt-ic" aria-hidden="true">${e.ic}</span><div><span class="mono">Étape ${k + 1} sur ${ETAPES.length}</span><h3>${e.t}</h3></div></header>${e.html}
+          <div class="mt-nav"><button type="button" class="btn sec" id="mt-prec"${k ? "" : " disabled"}>← Étape précédente</button>${k < ETAPES.length - 1 ? `<button type="button" class="btn" id="mt-suiv">Étape suivante →</button>` : `<button type="button" class="btn" id="mt-fin">M'entraîner sur une dictée</button>`}</div></section>
+        <aside class="mt-anim" aria-label="Exemple animé"><div class="mt-anim-tete"><span class="mono">Exemple animé</span><button type="button" class="mini-btn" id="mt-rejouer">↻ Rejouer</button></div>
+          <div class="mt-scene" id="mt-scene" aria-hidden="true"></div><p class="mt-anim-leg">${ANIMS_DICTEE[k].leg}</p></aside>
+      </div>`;
+    lancerAnimMethode(k, ANIMS_DICTEE); $("#mt-rejouer").onclick = () => lancerAnimMethode(k, ANIMS_DICTEE);
+    $("#mt-retour").onclick = sortir; if ($("#mt-fin")) $("#mt-fin").onclick = () => { methodeDtEtape = 0; sortir(); };
+    $("#mt-prec").onclick = () => { methodeDtEtape--; dessiner(); enHaut(); };
+    if ($("#mt-suiv")) $("#mt-suiv").onclick = () => { methodeDtEtape++; dessiner(); enHaut(); };
+    zone().querySelectorAll("[data-mt]").forEach(b => b.onclick = () => { methodeDtEtape = +b.dataset.mt; dessiner(); });
+  };
+  dessiner(); enHaut();
 }
 /* ----- Méthode du développement construit : tutoriel pas à pas, avec un exemple annoté ----- */
 let methodeDcEtape = 0;
