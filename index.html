@@ -3348,12 +3348,6 @@ html[data-theme="clair"] body.ambiance-dc .lateral .nav button[aria-selected="tr
 #exos-res:empty{display:none}#exos-corps>:first-child{margin-top:0}
 .exos-res-mat{margin-top:14px}.exos-res-mat h4{display:flex;align-items:baseline;gap:8px;margin:0 0 8px;font-size:.95rem;padding-bottom:4px;border-bottom:1px solid var(--ligne)}
 .exos-res-mat h4 small{color:var(--doux);font-weight:400}
-/* ===== Page Exercices : menus déroulants par thème ===== */
-.exos-cats{display:flex;flex-direction:column;gap:2px;margin-top:4px}
-.exos-cat{border-bottom:1px solid color-mix(in srgb,var(--ligne) 60%,transparent)}.exos-cat:last-child{border-bottom:0}
-.exos-cat>.sd-nom{padding:9px 6px;font-size:.97rem}
-.exos-cat .sd-casier-in{padding-left:12px}.exos-cat .sd-casier-in>.liste{padding:4px 2px 6px}
-.exos-cat.ouvert>.sd-casier{margin:0 0 10px 9px}
 /* ===== Téléphone : ce qui se fait sur ordinateur ===== */
 .exos-pc{margin:6px 0 16px;padding:14px 16px;border-radius:16px;border:1px solid color-mix(in srgb,var(--accent) 35%,var(--ligne));background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 10%,var(--surface)),var(--surface))}
 .exos-pc-tete{display:flex;gap:12px;align-items:flex-start}.exos-pc-ic{width:40px;height:34px;flex:none;color:var(--accent);margin-top:2px}
@@ -3442,6 +3436,142 @@ html[data-theme="clair"] .dx-regles-pp summary{color:#7b3fd1}
 .dx-pp-bilan{display:flex;flex-direction:column;gap:3px;margin:8px 0;padding:9px 13px;border-radius:11px;border-left:3px solid #e86f9a;background:color-mix(in srgb,#e86f9a 8%,transparent)}
 .dx-pp-bilan.ok{border-left-color:#6fbf73;background:color-mix(in srgb,#6fbf73 9%,transparent)}
 .dx-pp-bilan span{font-size:.9rem}
+
+/* ===== 2.67 : menus des exercices, une carte par thème ===== */
+#exos-corps>*+*{margin-top:30px}
+.exos-section>h3{font-size:1.12rem;gap:10px}.exos-section>h3 svg{width:20px;height:25px}
+.exos-section>p.doux{margin-bottom:12px}
+.exos-filtres{padding-top:4px}
+.exos-cats{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.ex-cat{--c:var(--accent);border:1px solid var(--ligne);border-radius:16px;background:var(--surface);transition:border-color .2s,box-shadow .2s}
+.ex-cat:hover{border-color:color-mix(in srgb,var(--c) 45%,var(--ligne))}
+.ex-cat.ouvert{border-color:color-mix(in srgb,var(--c) 55%,var(--ligne));box-shadow:0 8px 26px rgba(0,0,0,.22)}
+.ex-cat-tete{display:flex;align-items:center;gap:14px;width:100%;padding:12px 16px 12px 12px;background:none;border:0;border-radius:16px;color:var(--texte);font:inherit;text-align:left;cursor:pointer}
+.ex-cat-tete:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+.ex-cat-ic{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 15%,transparent)}
+.ex-cat-ic svg{display:block}
+.ex-cat-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.ex-cat-txt b{font-size:1rem;font-weight:600;line-height:1.3}
+.ex-cat-txt small{color:var(--doux);font-size:.8rem}.ex-cat-txt em{font-style:normal;color:color-mix(in srgb,#4ccb66 85%,var(--texte))}
+.ex-cat-prog{flex:none;width:110px;height:6px;border-radius:9px;background:color-mix(in srgb,var(--texte) 10%,transparent);overflow:hidden}
+.ex-cat-prog i{display:block;height:100%;min-width:0;border-radius:9px;background:var(--c)}
+.ex-cat-fl{flex:none;width:22px;height:22px;padding:3px;border-radius:50%;fill:none;stroke:var(--doux);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s,background .2s,stroke .2s}
+.ex-cat-tete:hover .ex-cat-fl{background:var(--surface-2)}
+.ex-cat.ouvert .ex-cat-fl{transform:rotate(180deg);stroke:var(--c)}
+.ex-cat-corps{display:grid;grid-template-rows:0fr;transition:grid-template-rows .28s ease}
+.ex-cat.ouvert .ex-cat-corps{grid-template-rows:1fr}
+.ex-cat-in{min-height:0;overflow:hidden}
+.ex-cat-in>.liste{margin:2px 12px 12px;border-radius:12px}
+.ex-cat-in>.liste>button{padding:14px 16px}
+@media (prefers-reduced-motion:reduce){.ex-cat-corps,.ex-cat-fl{transition:none}}
+@media (max-width:600px){.ex-cat-prog{display:none}.ex-cat-in>.liste{margin:2px 8px 8px}}
+/* ===== Dictées : thèmes ciblés et recherche ===== */
+.dx{gap:14px}
+.dx-bloc{display:flex;flex-direction:column;gap:12px;padding:14px;border-radius:16px;border:1px solid var(--ligne);background:color-mix(in srgb,var(--surface) 70%,transparent)}
+.dx-themes-t{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.dx-themes-t .mono{font-size:.7rem;color:var(--doux);text-transform:uppercase;letter-spacing:.07em}.dx-themes-t small{color:var(--doux);font-size:.82rem}
+.dx-themes{display:flex;flex-wrap:wrap;gap:6px}
+.dx-themes button{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;border:1px solid var(--ligne);background:var(--surface);color:var(--texte);font:inherit;font-size:.88rem;font-weight:500;cursor:pointer;transition:border-color .15s,background .15s}
+.dx-themes button i{font-style:normal;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;background:color-mix(in srgb,#b06bff 16%,transparent);color:#c9a6ff}
+.dx-themes button:hover{border-color:color-mix(in srgb,#b06bff 50%,var(--ligne))}
+.dx-themes button[aria-pressed=true]{background:#b06bff;border-color:#b06bff;color:#fff;font-weight:600}
+.dx-themes button[aria-pressed=true] i{background:rgba(255,255,255,.22);color:#fff}
+.dx-cherche{position:relative;display:flex;align-items:center}
+.dx-cherche svg{position:absolute;left:12px;width:17px;height:17px;fill:none;stroke:var(--doux);stroke-width:2.2;stroke-linecap:round;pointer-events:none}
+.dx-cherche input{width:100%;padding:10px 12px 10px 38px;border-radius:12px;border:1px solid var(--ligne);background:var(--surface);color:var(--texte);font:inherit;font-size:.92rem}
+.dx-cherche input:focus{outline:none;border-color:#b06bff;box-shadow:0 0 0 3px color-mix(in srgb,#b06bff 22%,transparent)}
+.dx-ligne[hidden]{display:none}
+.dx-regles-pp{margin:0}
+.dx-vers-dnb{margin-top:2px}
+.dx-themes-bilan{display:flex;flex-direction:column;gap:6px;margin:10px 0;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--texte) 4%,transparent)}
+.dx-themes-bilan>.mono{font-size:.7rem;color:var(--doux);text-transform:uppercase;letter-spacing:.07em}
+.dx-tb{display:grid;grid-template-columns:minmax(150px,1fr) 140px auto;align-items:center;gap:4px 12px;--t:#4ccb66}
+.dx-tb.moyen{--t:#f2ae02}.dx-tb.faible{--t:#ff6b6b}
+.dx-tb-n{display:flex;align-items:center;gap:7px;font-size:.9rem}.dx-tb-n i{font-style:normal;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;background:color-mix(in srgb,var(--t) 18%,transparent)}
+.dx-tb-n small{font-size:.7rem;padding:1px 7px;border-radius:8px;background:#b06bff;color:#fff}
+.dx-tb-barre{height:6px;border-radius:9px;background:color-mix(in srgb,var(--texte) 10%,transparent);overflow:hidden}.dx-tb-barre i{display:block;height:100%;background:var(--t)}
+.dx-tb>b{font-size:.88rem;font-variant-numeric:tabular-nums}
+.dx-tb-rates{grid-column:1/-1;font-size:.84rem;color:var(--doux);padding-left:27px}
+.dx-tb.cible{padding:6px 8px;margin:0 -8px;border-radius:9px;background:color-mix(in srgb,#b06bff 9%,transparent)}
+@media (max-width:600px){.dx-tb{grid-template-columns:1fr auto}.dx-tb-barre{display:none}}
+/* ===== Téléchargement en PDF : choix du contenu ===== */
+.ic-dl{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.dcx-dl{gap:8px}
+.dl-lbl{display:inline-flex;align-items:center;gap:7px}
+.dl-tete{display:flex;align-items:center;gap:14px;margin-bottom:14px}.dl-tete h3{margin:0}.dl-tete p{margin:2px 0 0;font-size:.88rem}
+.dl-tete-ic{flex:none;width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:#e0873a;color:#fff}.dl-tete-ic .ic-dl{width:24px;height:24px}
+.dl-options{display:flex;flex-direction:column;gap:7px}
+.dl-opt{display:flex;align-items:center;gap:13px;width:100%;padding:11px 14px;border-radius:13px;border:1px solid var(--ligne);background:var(--surface);color:var(--texte);font:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background .15s}
+.dl-opt:hover{border-color:color-mix(in srgb,#e0873a 50%,var(--ligne))}
+.dl-opt>svg{flex:none;width:30px;height:30px;padding:6px;border-radius:9px;fill:none;stroke:#e0873a;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;background:color-mix(in srgb,#e0873a 13%,transparent)}
+.dl-opt>span{flex:1;display:flex;flex-direction:column;gap:1px}.dl-opt small{color:var(--doux);font-size:.8rem;line-height:1.35}
+.dl-opt.tout{border-style:dashed}
+.dl-radio{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid var(--ligne)}
+.dl-opt[aria-checked=true]{border-color:#e0873a;background:color-mix(in srgb,#e0873a 10%,var(--surface));border-style:solid}
+.dl-opt[aria-checked=true] .dl-radio{border-color:#e0873a;background:radial-gradient(circle,#e0873a 0 4px,transparent 5px)}
+.dl-bas{display:flex;justify-content:flex-end;gap:10px;margin-top:16px}
+.dl-bas .btn{display:inline-flex;align-items:center;gap:8px}
+/* notification après le téléchargement */
+.notif-dl{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:90;display:flex;gap:13px;align-items:flex-start;width:min(400px,calc(100vw - 36px));padding:14px 16px;border-radius:16px;border:1px solid color-mix(in srgb,#3fb36b 45%,var(--ligne));background:var(--surface-2);box-shadow:0 14px 40px rgba(0,0,0,.45);animation:notif-dl-in .35s ease}
+.notif-dl.sort{opacity:0;transform:translateY(10px);transition:opacity .3s,transform .3s}
+@keyframes notif-dl-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.notif-dl-ic{flex:none;width:42px;height:50px;border-radius:7px 14px 7px 7px;display:grid;place-items:end center;padding-bottom:7px;font:800 .7rem var(--f-mono);color:#fff;background:linear-gradient(160deg,#e05a4a,#b8352a);box-shadow:inset 0 -3px 0 rgba(0,0,0,.15)}
+.notif-dl-txt{flex:1;min-width:0;font-size:.86rem}.notif-dl-txt>b{display:block;font-size:.98rem;color:#4ccb66}
+.notif-dl-nom{display:block;margin:2px 0 6px;font-weight:600;overflow-wrap:anywhere}.notif-dl-nom small{color:var(--doux);font-weight:400}
+.notif-dl-txt p{margin:0 0 4px;color:var(--doux);line-height:1.45}.notif-dl-txt p b{color:var(--texte)}
+.notif-dl-x{flex:none;width:28px;height:28px;border-radius:50%;border:0;background:var(--surface);color:var(--doux);font-size:1.1rem;cursor:pointer}
+/* ===== Contenu des PDF du développement construit (rendu en thème clair) ===== */
+.doc-lecon .dcp{font-family:var(--f-texte,inherit);color:#1f1d1a;font-size:14px;line-height:1.55}
+.doc-lecon .dcp-tete{margin:0 0 6px}
+.doc-lecon .dcp-tete header{display:flex;justify-content:space-between;gap:10px;font-size:11px;color:#8a8275;border-bottom:2px solid #e0873a;padding-bottom:7px;margin-bottom:14px}.doc-lecon .dcp-tete header b{color:#c96a2b}
+.doc-lecon .dcp-h1{font-size:22px;margin:0 0 10px;color:#1f1d1a;font-weight:700;border:0;padding:0}
+.doc-lecon .dcp-sujet{display:flex;flex-direction:column;gap:3px;padding:10px 14px;border-left:4px solid #e0873a;border-radius:0 10px 10px 0;background:#fbf4ea;font-size:13px}
+.doc-lecon h2.dcp-h{font-size:16px;margin:22px 0 8px;padding:0 0 5px;color:#c96a2b;border:0;border-bottom:1px solid #eadfce;background:none;font-weight:700}
+.doc-lecon .dcp-h::before,.doc-lecon .dcp-h::after{content:none;display:none}
+.doc-lecon .dcp-note-l{color:#6b6457;font-size:12.5px;margin:0 0 8px}
+.doc-lecon .dcp-copie{margin:0 0 10px;text-indent:1.6em;line-height:1.75;font-size:14.5px}
+.doc-lecon .dcp-legende{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11.5px;margin:0 0 10px}
+.doc-lecon .dcp-legende>*{padding:0 5px}
+.doc-lecon .dcp-para{display:block;border-left:4px solid #c0703a;padding:6px 12px 8px;margin:0 0 9px;background:#fdfaf5;border-radius:0 8px 8px 0}
+.doc-lecon .dcp-para.intro{border-left-color:#5fa8d3}.doc-lecon .dcp-para.concl{border-left-color:#3fb36b}
+.doc-lecon .dcp-para header{font:700 10.5px var(--f-mono,monospace);text-transform:uppercase;letter-spacing:.06em;color:#8a8275;margin-bottom:2px}.doc-lecon .dcp-para header em{font-style:normal;font-weight:600;text-transform:none;letter-spacing:0}
+.doc-lecon .dcp-para p{margin:0;line-height:1.8}
+.doc-lecon .dcp .dc-m-conn{background:#dfe8fb;border-radius:3px;font-weight:600;padding:0 2px}.doc-lecon .dcp .dc-m-date{background:#f7e6bf;border-radius:3px;padding:0 2px}.doc-lecon .dcp .dc-m-acteur{background:#ebe0f8;border-radius:3px;padding:0 2px}.doc-lecon .dcp .dc-m-notion{border-bottom:2px solid #2e8a4e}
+.doc-lecon .dcp-faux{color:#c8371f;text-decoration:line-through;text-decoration-thickness:1.5px}
+.doc-lecon .dcp-bon{color:#1f7a3a;font-weight:700;background:#e3f3e7;border-radius:3px;padding:0 3px}
+.doc-lecon .dcp-doute{text-decoration:underline wavy #d0453a;text-underline-offset:3px}
+.doc-lecon .dcp-note{display:flex;align-items:center;gap:18px;margin:4px 0 14px;--t:#2e8a4e}.doc-lecon .dcp-note.moyen{--t:#c98a10}.doc-lecon .dcp-note.faible{--t:#c8371f}
+.doc-lecon .dcp-rond{flex:none;width:86px;height:86px;border-radius:50%;border:7px solid var(--t);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.doc-lecon .dcp-rond b{font-size:24px}.doc-lecon .dcp-rond small{font-size:10px;color:#8a8275;margin-top:3px}
+.doc-lecon .dcp-note-txt{display:flex;flex-direction:column;gap:4px}.doc-lecon .dcp-note-txt b{font-size:18px;color:var(--t)}.doc-lecon .dcp-note-txt small{color:#6b6457;font-size:12px}
+.doc-lecon table.dcp-bareme,.doc-lecon table.dcp-fautes{width:100%;border-collapse:collapse;margin:0 0 12px;font-size:13px;border:0}
+.doc-lecon .dcp-bareme th,.doc-lecon .dcp-fautes th{text-align:left;font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;color:#8a8275;padding:5px 8px;border:0;border-bottom:1px solid #eadfce;background:none}
+.doc-lecon .dcp-bareme td,.doc-lecon .dcp-fautes td{padding:6px 8px;border:0;border-bottom:1px solid #f1e9dc;background:none;vertical-align:top}
+.doc-lecon .dcp-bareme td:last-child{text-align:right;font-weight:700;white-space:nowrap}.doc-lecon .dcp-bareme td:nth-child(2){width:45%}
+.doc-lecon .dcp-bareme tr.tot td{font-weight:800;border-bottom:0}
+.doc-lecon .dcp-barre{display:block;height:7px;border-radius:9px;background:#eee5d8;overflow:hidden;margin-top:6px}.doc-lecon .dcp-barre i{display:block;height:100%;background:#e0873a}
+.doc-lecon .dcp-fautes td s{color:#c8371f}.doc-lecon .dcp-fautes td:nth-child(2){color:#1f7a3a;font-weight:600}.doc-lecon .dcp-fautes td:nth-child(3){color:#6b6457;font-size:12px}
+.doc-lecon .dcp-deux{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 6px}
+.doc-lecon .dcp-col{display:flex;flex-direction:column;gap:5px;padding:10px 12px;border-radius:10px;font-size:13px}.doc-lecon .dcp-col.ok{background:#eaf5ed}.doc-lecon .dcp-col.ko{background:#fbeee9}
+.doc-lecon .dcp-col>b{font:700 10.5px var(--f-mono,monospace);text-transform:uppercase;letter-spacing:.06em}.doc-lecon .dcp-col.ok>b{color:#1f7a3a}.doc-lecon .dcp-col.ko>b{color:#b0482a}
+.doc-lecon .dcp-col>span{display:flex;gap:7px}
+.doc-lecon .dcp-i{flex:none;width:16px;height:16px;border-radius:50%;display:inline-grid;place-items:center;font-size:10px;font-weight:800;color:#fff;margin-top:2px}.doc-lecon .dcp-i.ok{background:#2e8a4e}.doc-lecon .dcp-i.ko{background:#c8371f}
+.doc-lecon .dcp-crit{display:block;padding:9px 12px;margin:0 0 8px;border:1px solid #eadfce;border-left:4px solid #2e8a4e;border-radius:0 10px 10px 0;font-size:13px}
+.doc-lecon .dcp-crit.moyen{border-left-color:#d89b1a}.doc-lecon .dcp-crit.faible{border-left-color:#c8371f}
+.doc-lecon .dcp-crit header{display:flex;justify-content:space-between;font-size:14px;margin-bottom:4px}
+.doc-lecon .dcp-item{display:flex;gap:7px;margin:3px 0}.doc-lecon .dcp-item small{display:block;color:#6b6457;font-size:12px}
+.doc-lecon .dcp-idees{display:block;margin-top:6px}.doc-lecon .dcp-idees b{display:block;font-size:12.5px}
+.doc-lecon .dcp-idees em{display:inline-block;font-style:normal;font-size:11.5px;padding:1px 8px;border-radius:10px;margin:2px 4px 0 0;background:#e3f1e7}.doc-lecon .dcp-idees em.ko{background:#fbe5e1}
+.doc-lecon .dcp-alerte{padding:8px 12px;border-radius:8px;background:#fdf1d9;font-size:13px}
+/* ===== Menu de côté : la couleur d'ambiance suit tout le menu, même quand il défile ===== */
+@property --amb1{syntax:"<color>";inherits:false;initial-value:transparent}
+@property --amb2{syntax:"<color>";inherits:false;initial-value:transparent}
+.lateral::before{content:none!important;display:none!important}
+:root body .lateral{background-image:linear-gradient(180deg,var(--amb1),var(--amb2));background-attachment:local;transition:--amb1 1.4s ease,--amb2 1.4s ease}
+body.ambiance-dictee .lateral{--amb1:rgba(60,38,100,.32);--amb2:rgba(40,26,70,.22)}
+body.ambiance-dnb .lateral{--amb1:rgba(30,60,130,.34);--amb2:rgba(20,40,90,.22)}
+body.ambiance-dc .lateral{--amb1:rgba(120,62,20,.34);--amb2:rgba(80,40,14,.22)}
+html[data-theme="clair"] body.ambiance-dc .lateral{--amb1:rgba(224,135,58,.16);--amb2:rgba(224,135,58,.06)}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -7844,7 +7974,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.66";
+const VERSION_SITE = "2.67";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -8344,7 +8474,7 @@ VUES.exos = function vueExos(){
   // chaque section est rangée en menus déroulants (un par thème), comme les sujets du DNB
   const parGroupes = (ls, carte, sec) => { const gs = [...new Set(ls.map(groupeSerie))].sort((a, b) => (a === "Autres séries") - (b === "Autres séries") || a.localeCompare(b, "fr"));
     return `<div class="exos-cats">${gs.map(g => { const lg = ls.filter(l => groupeSerie(l) === g), n = l => estPrecis(l) ? l.questions.length : l.exos.length, faits = lg.filter(l => prog.exos[l.id] === n(l)).length;
-      return casierExos(matiereActive + "|" + sec + "|" + g, esc(g), `${lg.length} exercice${lg.length > 1 ? "s" : ""}${faits ? ` · ${faits} réussi${faits > 1 ? "s" : ""}` : ""}`, `<div class="liste">${lg.map(carte).join("")}</div>`, gs.length === 1); }).join("")}</div>`; };
+      return casierExos(matiereActive + "|" + sec + "|" + g, esc(g), {n: lg.length, faits, mot: "exercice", c: sec === "type" ? "#2f86c8" : "#f2ae02", ico: petiteIcone(sec === "type" ? iconeExoType() : iconeExoChaine())}, `<div class="liste">${lg.map(carte).join("")}</div>`, gs.length === 1); }).join("")}</div>`; };
   const section = (titre, aide, ls, carte, sec) => ls.length ? `<div class="exos-section"><h3>${titre}</h3><p class="doux">${aide}</p>${parGroupes(ls, carte, sec)}</div>` : "";
   const dictees = matiereActive === "francais" ? sectionDictees() : "", dcs = matiereActive === "histoire" ? sectionDeveloppements() : "";
   const nbDcCaches = tel && matiereActive === "histoire" ? SUJETS_DC.length : 0;
@@ -8373,12 +8503,17 @@ function brancherCartesExos(racine){
 }
 /* ----- Menus déroulants des exercices (un par thème) ----- */
 const exosOuverts = new Set();
-const casierExos = (id, titre, info, contenu, ouvertDefaut = false) => { const ouvert = exosOuverts.has(id) || (ouvertDefaut && !exosOuverts.has("x:" + id));
-  return `<div class="sd-item exos-cat${ouvert ? " ouvert" : ""}"><button type="button" class="sd-nom" data-cat="${esc(id)}" aria-expanded="${ouvert}">${FLECHE_CASIER}<span>${titre}</span>${info ? `<span class="doux sd-info">${info}</span>` : ""}</button>
-    <div class="sd-casier"${ouvert ? "" : " inert"}><div class="sd-casier-in">${contenu}</div></div></div>`; };
+const FL_CAT = `<svg class="ex-cat-fl" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>`;
+// une carte par thème : icône, nom, nombre d'exercices, progression ; elle se déplie pour montrer les exercices
+const casierExos = (id, titre, o, contenu, ouvertDefaut = false) => { const ouvert = exosOuverts.has(id) || (ouvertDefaut && !exosOuverts.has("x:" + id)), pc = o.n ? Math.round(o.faits / o.n * 100) : 0;
+  return `<div class="ex-cat${ouvert ? " ouvert" : ""}" style="--c:${o.c}"><button type="button" class="ex-cat-tete" data-cat="${esc(id)}" aria-expanded="${ouvert}">
+    <span class="ex-cat-ic">${o.ico}</span><span class="ex-cat-txt"><b>${titre}</b><small>${o.n} ${o.mot}${o.n > 1 ? "s" : ""}${o.faits ? ` · <em>${o.faits} réussi${o.faits > 1 ? "s" : ""}</em>` : ""}</small></span>
+    <span class="ex-cat-prog" title="${o.faits} sur ${o.n} réussi${o.faits > 1 ? "s" : ""}"><i style="width:${pc}%"></i></span>${FL_CAT}</button>
+    <div class="ex-cat-corps"${ouvert ? "" : " inert"}><div class="ex-cat-in">${contenu}</div></div></div>`; };
+const petiteIcone = svg => svg.replace('width="36" height="44"', 'width="21" height="26"');
 function brancherCasiersExos(racine){
   racine.querySelectorAll("[data-cat]").forEach(b => b.onclick = () => { const id = b.dataset.cat, item = b.parentElement, ouvert = !item.classList.contains("ouvert");
-    item.classList.toggle("ouvert", ouvert); b.setAttribute("aria-expanded", ouvert); item.querySelector(".sd-casier").inert = !ouvert;
+    item.classList.toggle("ouvert", ouvert); b.setAttribute("aria-expanded", ouvert); item.querySelector(".ex-cat-corps").inert = !ouvert;
     if (ouvert){ exosOuverts.add(id); exosOuverts.delete("x:" + id); } else { exosOuverts.delete(id); exosOuverts.add("x:" + id); } });
 }
 /* ----- Sur téléphone : ce qui n'est disponible que sur ordinateur ----- */
@@ -16398,7 +16533,7 @@ function lancerDictee(opts = choixDictee, deja = null){
       ${d.dnb ? `<div class="dt-tableau"><span class="mono">Au tableau, comme le jour du brevet</span>
         <p class="dt-craie">${esc(d.auteur)}, <i>${esc(d.oeuvre)}</i>, ${esc(d.date)}${d.tableau.length ? `<br>${d.tableau.map(esc).join(" · ")}` : ""}</p>
         ${d.consignes ? `<p class="doux">${esc(d.consignes)}</p>` : ""}<p class="doux dt-bareme">Au brevet, la dictée est notée sur 10 points et dure 20 minutes. Le niveau « Difficile » la lit comme le surveillant.</p></div>` : ""}
-      ${!d.dnb && (opts.cible === "pp" || d.cible === "pp") ? `<div class="dx-pp-rappel"><b>Dictée ciblée : le participe passé.</b> Fais très attention aux accords après <i>être</i> et <i>avoir</i>. ${REGLES_PP}</div>` : ""}
+      ${(() => { const t = themeDictee(opts.cible && opts.cible !== "tout" ? opts.cible : d.cible); return !d.dnb && t.idx ? `<div class="dx-pp-rappel"><b>Dictée ciblée : ${esc(t.nom.toLowerCase())}.</b> ${esc(t.d)} ${t.regles()}</div>` : ""; })()}
       <p class="et-mode-emploi">Écris sur les lignes ${d.dnb ? "bleues" : "violettes"} : le texte saute une ligne à chaque fois, pour laisser la place à la correction. La correction automatique du navigateur est désactivée : c'est ton orthographe qui compte.</p>
       <aside class="dt-pave" aria-label="Caractères spéciaux"><div class="dt-pave-in"><span class="mono">Caractères spéciaux</span>
         <div class="dt-pave-gr">${[["Minuscules", ["é", "è", "ê", "ë", "à", "â", "ù", "û", "ü", "ç", "î", "ï", "ô", "œ", "æ"]], ["Majuscules", ["É", "È", "Ê", "À", "Ç", "Œ"]], ["Ponctuation", ["«", "»", "—", "’", "…"]]].map(([t, l]) => `<small>${t}</small><div class="dt-pave-l">${l.map(x => `<button type="button" data-pave="${x}" title="Insérer ${x}">${x}</button>`).join("")}</div>`).join("")}</div>
@@ -16487,8 +16622,10 @@ function lancerDictee(opts = choixDictee, deja = null){
     });
     const parNat = {}; c.fautes.forEach(f => parNat[f.nat] = (parNat[f.nat] || 0) + 1);
     // participes passés du texte : combien sont justes sur la copie ?
-    const motsRef = c.parLigne.flatMap(L => L.corr || []), ipp = indicesPP(motsRef.map(x => x.t)), ppRates = ipp.filter(k => motsRef[k].faute).map(k => motsRef[k].t.replace(/[.,;:!?»«]+$/g, ""));
-    const ciblePP = opts.cible === "pp" || d.cible === "pp";
+    // bilan par thème : pour chaque difficulté (participe passé, homophones…), combien de mots sont justes sur la copie
+    const motsRef = c.parLigne.flatMap(L => L.corr || []), toks = motsRef.map(x => x.t), idCible = opts.cible && opts.cible !== "tout" ? opts.cible : d.cible;
+    const parTheme = THEMES_DICTEE.filter(t => t.idx).map(t => { const ix = t.idx(toks), rates = ix.filter(k => motsRef[k].faute).map(k => motNet(motsRef[k].t)); return {t, n: ix.length, rates}; }).filter(x => x.n)
+      .sort((a, b) => (b.t.id === idCible) - (a.t.id === idCible) || b.rates.length / b.n - a.rates.length / a.n);
     const note = Math.max(0, 10 - c.points), cle = auj();
     let gain = 0;
     if (prog && d.manuel && !opts.essai){ prog.dicteesFaites = prog.dicteesFaites || {}; if (prog.dicteesFaites[d.id] === undefined || note > prog.dicteesFaites[d.id]) prog.dicteesFaites[d.id] = note; }
@@ -16498,7 +16635,9 @@ function lancerDictee(opts = choixDictee, deja = null){
     $("#dt-bilan").innerHTML = `<div class="bloc accent"><div class="score">${c.fautes.length}<small> faute${c.fautes.length > 1 ? "s" : ""}</small></div>
       <p>${c.fautes.length ? Object.entries(parNat).map(([k, n]) => `<span class="dt-pastille dt-${k}">${NOMS_FAUTES[k]} : ${n}</span>`).join(" ") : "Aucune faute, bravo !"}</p>
       <p>Note : <b>${note % 1 ? String(note).replace(".", ",") : note} / 10</b> (1 point par faute, ½ point pour une majuscule ou une ponctuation). ${gain ? `<strong>+${gain} points.</strong>` : ""}</p>
-      ${ipp.length && (ciblePP || ppRates.length) ? `<div class="dx-pp-bilan${ppRates.length ? "" : " ok"}"><b>Participes passés : ${ipp.length - ppRates.length} / ${ipp.length} justes</b>${ppRates.length ? `<span>À revoir : ${ppRates.map(t => `<span class="dt-bon">${esc(t)}</span>`).join(", ")}</span>` : `<span>Tous les participes passés sont bien accordés. Bravo !</span>`}</div>` : ""}
+      ${parTheme.length ? `<div class="dx-themes-bilan"><span class="mono">Bilan par thème</span>${parTheme.map(({t, n, rates}) => { const q = (n - rates.length) / n;
+        return `<div class="dx-tb${t.id === idCible ? " cible" : ""} ${q >= .9 ? "bon" : q >= .7 ? "moyen" : "faible"}"><span class="dx-tb-n"><i aria-hidden="true">${t.ic}</i>${esc(t.nom)}${t.id === idCible ? " <small>thème ciblé</small>" : ""}</span><span class="dx-tb-barre"><i style="width:${Math.round(q * 100)}%"></i></span><b>${n - rates.length} / ${n}</b>
+          ${rates.length ? `<span class="dx-tb-rates">À revoir : ${[...new Set(rates)].slice(0, 10).map(x => `<span class="dt-bon">${esc(x)}</span>`).join(", ")}</span>` : ""}</div>`; }).join("")}</div>` : ""}
       <p class="doux">Sur ta copie : les fautes sont soulignées (survole un mot pour voir la bonne forme), les accents manquants sont ajoutés en couleur et chaque ligne est réécrite juste en dessous.</p>
       ${ref ? `<p class="dt-ref">📖 ${esc(ref)}</p>` : ""}
       <details ${ref ? "open" : ""}><summary>Le texte de la dictée</summary><p class="cp-ecrit dt-texte">${esc(d.texte).replace(/\n/g, "<br>")}</p></details>
@@ -16965,6 +17104,37 @@ function indicesPP(mots){
   return [...new Set(res)];
 }
 const nbPP = t => indicesPP(String(t || "").split(/\s+/)).length;
+// autres thèmes : repérage des mots à surveiller dans un texte (liste de mots → positions)
+const motNet = m => String(m).toLowerCase().replace(/^[«"(\[—–-]+|[.,;:!?»")\]…]+$/g, "");
+const HOMOPH_DICTEE = new Set("a à et est son sont ou où ces ses on ont ce se c'est s'est c’est s’est ça sa là leur leurs peu peut".split(" "));
+function indicesHomophones(mots){ return mots.map((m, i) => HOMOPH_DICTEE.has(motNet(m)) ? i : -1).filter(i => i >= 0); }
+const DET_PL = new Set("les des ces mes tes ses nos vos leurs aux plusieurs quelques certains certaines nombreux nombreuses deux trois quatre cinq dix cent mille".split(" "));
+function indicesGN(mots){ const res = new Set();
+  mots.forEach((m, i) => { if (!DET_PL.has(motNet(m))) return;
+    for (let j = i + 1; j < Math.min(mots.length, i + 3); j++){ const x = motNet(mots[j]); if (/[.,;:!?]$/.test(mots[j - 1]) && j > i + 1) break;
+      if (x.length >= 3 && /[sx]$/.test(x) && !/^(des|les|ses|ces|mes|tes|nos|vos|plus|tous|sous|dans|vers|sans|puis|alors|toujours|jamais|mais|avec|sont|ont|est)$/.test(x)) res.add(j); else break; } });
+  return [...res].sort((a, b) => a - b); }
+function indicesE(mots){ return mots.map((m, i) => { const x = motNet(m); return /^[a-zà-ÿ]/.test(m) && x.length >= 4 && /(é|ée|és|ées|er|ez|ai|ais|ait|aient)$/.test(x) && !/^(était|étaient|avait|avaient|mais|jamais|vrai|vraie|frais|anglais|français|palais|hier|fer|mer|cher|chez|assez|nez|alors)$/.test(x) ? i : -1; }).filter(i => i >= 0); }
+function indicesTemps(mots){ return mots.map((m, i) => { const x = motNet(m), av = i ? motNet(mots[i - 1]) : "";
+  if (x.length >= 5 && /(ait|aient|ais|ions|iez)$/.test(x) && !/^(mais|jamais|palais|anglais|français|frais|désormais|ensuite)$/.test(x)) return i;
+  if (/(èrent|irent|urent|inrent|âmes|îmes|âtes)$/.test(x)) return i;
+  if (/^(il|elle|on|qui)$/.test(av) && x.length >= 3 && /(a|it|ut|int)$/.test(x) && !/^(la|sa|ça|va|là|déjà|voilà|cela|celà|petit|lit|nuit|tout|bout|haut|faut|veut|peut|doit)$/.test(x)) return i;
+  return -1; }).filter(i => i >= 0); }
+const reglesDictee = (titre, l) => `<details class="dx-regles-pp"><summary>${titre}</summary><div class="dx-regles-grille">${l.map(([b, p, i]) => `<div><b>${b}</b><p>${p}</p><i>${i}</i></div>`).join("")}</div></details>`;
+const THEMES_DICTEE = [
+  {id: "tout", nom: "Tous les textes", ic: "✦", d: "Toute l'orthographe, sans cible particulière."},
+  {id: "pp", nom: "Participe passé", ic: "✎", d: "Des textes pleins de participes passés à accorder, avec être et avec avoir.", idx: indicesPP, mot: "participes passés", seuil: 6, regles: () => REGLES_PP},
+  {id: "homo", nom: "Homophones", ic: "⇄", d: "a / à, et / est, son / sont, ou / où, ces / ses, on / ont, ce / se…", idx: indicesHomophones, mot: "homophones", seuil: 10,
+    regles: () => reglesDictee("Les homophones grammaticaux", [["a / à", "« a » est le verbe avoir : on peut dire « avait ».", "Il <u>a</u> faim. Il va <u>à</u> Paris."], ["et / est", "« est » est le verbe être : on peut dire « était ».", "Il <u>est</u> grand <u>et</u> fort."], ["son / sont", "« sont » est le verbe être : on peut dire « étaient ».", "Ils <u>sont</u> partis avec <u>son</u> frère."], ["ou / où", "« ou » = ou bien ; « où » indique le lieu ou le moment.", "Thé <u>ou</u> café ? La ville <u>où</u> je vis."], ["ces / ses", "« ses » = les siens ; « ces » montre (ceux-là).", "Il range <u>ses</u> livres. Regarde <u>ces</u> nuages."], ["on / ont", "« ont » est le verbe avoir : on peut dire « avaient ».", "<u>On</u> sait qu'ils <u>ont</u> gagné."]])},
+  {id: "gn", nom: "Accords du nom", ic: "≡", d: "Les pluriels des noms et des adjectifs après les, des, ces, leurs…", idx: indicesGN, mot: "mots au pluriel", seuil: 12,
+    regles: () => reglesDictee("Les accords dans le groupe nominal", [["Le pluriel en -s", "La plupart des noms et des adjectifs prennent un -s.", "des maison<u>s</u> ancienne<u>s</u>"], ["Le pluriel en -x", "-eau, -au, -eu prennent un -x (sauf pneus, bleus…).", "des bat<u>eaux</u>, des chev<u>eux</u>"], ["-al → -aux", "La plupart des noms en -al font -aux.", "un cheval, des chev<u>aux</u>"], ["L'adjectif s'accorde", "Il prend le genre et le nombre du nom qu'il qualifie.", "des rues étroit<u>es</u>"], ["Leur / leurs", "« leurs » devant un nom pluriel ; « leur » devant un verbe ne s'accorde pas.", "<u>leurs</u> enfants · je <u>leur</u> parle"]])},
+  {id: "e", nom: "Le son [é]", ic: "é", d: "é, er, ez, ai, ait… à la fin des verbes : choisir la bonne terminaison.", idx: indicesE, mot: "finales en [é]", seuil: 14,
+    regles: () => reglesDictee("Le son [é] à la fin des verbes", [["-er : l'infinitif", "Après une préposition (à, de, pour…) ou un autre verbe : remplace par « vendre ».", "Il va mang<u>er</u> (→ vendre)."], ["-é : le participe passé", "Après avoir ou être : remplace par « vendu ».", "Il a mang<u>é</u> (→ vendu)."], ["-ez : vous", "Avec « vous », au présent ou au futur.", "Vous chant<u>ez</u>."], ["-ait / -ais : l'imparfait", "Une action qui dure dans le passé : « il chantait ».", "Il march<u>ait</u> lentement."], ["-ai : je, au passé simple ou au futur", "Je chant<u>ai</u> hier (passé simple), je chanter<u>ai</u> demain (futur).", "Demain, je partir<u>ai</u>."]])},
+  {id: "temps", nom: "Imparfait et passé simple", ic: "⏱", d: "Les terminaisons des deux temps du récit au passé.", idx: indicesTemps, mot: "verbes au passé", seuil: 8,
+    regles: () => reglesDictee("Imparfait et passé simple", [["Imparfait", "Décor, description, habitude : -ais, -ais, -ait, -ions, -iez, -aient.", "Le vent souffl<u>ait</u>, les vagues mont<u>aient</u>."], ["Passé simple (verbes en -er)", "Actions de premier plan : -ai, -as, -a, -âmes, -âtes, -èrent.", "Il entr<u>a</u>, ils cri<u>èrent</u>."], ["Passé simple (autres verbes)", "-is / -us / -ins : il prit, il fut, il vint ; ils prirent, ils furent.", "Elle pr<u>it</u> la lampe et sort<u>it</u>."], ["Les distinguer", "Remplace par « nous » : imparfait = « nous chantions », passé simple = « nous chantâmes ».", "Il chantait / il chanta."]])}
+];
+const themeDictee = id => THEMES_DICTEE.find(t => t.id === id) || THEMES_DICTEE[0];
+let rechercheDictee = "";
 const REGLES_PP = `<details class="dx-regles-pp"><summary><span aria-hidden="true">✎</span> Les règles du participe passé</summary><div class="dx-regles-grille">
   <div><b>Avec être</b><p>Il s'accorde avec le <b>sujet</b>.</p><i>Elles sont parti<u>es</u>. La porte est ouvert<u>e</u>.</i></div>
   <div><b>Avec avoir</b><p>Il ne s'accorde <b>pas</b> avec le sujet…</p><i>Elles ont mangé.</i></div>
@@ -16973,13 +17143,13 @@ const REGLES_PP = `<details class="dx-regles-pp"><summary><span aria-hidden="tru
   <div><b>Employé seul</b><p>Comme un adjectif : il s'accorde avec le nom.</p><i>Des feuilles tomb<u>ées</u>, une ville détruit<u>e</u>.</i></div>
   <div><b>L'astuce</b><p>Remplace par un verbe du 3e groupe pour entendre la fin : <i>pris / prise</i>, <i>fait / faite</i>.</p><i>Il est fini → il est pris.</i></div></div></details>`;
 function sectionDictees(){
-  const pp = choixDictee.cible === "pp", faites = (prog && prog.dicteesFaites) || {};
-  const ls = pp ? dicteesVisibles().map(d => ({...d, _pp: nbPP(d.texte)})).filter(d => d._pp >= 6).sort((a, b) => (b.cible === "pp") - (a.cible === "pp") || b._pp - a._pp) : dicteesVisibles();
+  const th = themeDictee(choixDictee.cible), cible = th.idx, faites = (prog && prog.dicteesFaites) || {};
+  const ls = cible ? dicteesVisibles().map(d => ({...d, _n: th.idx(String(d.texte).split(/\s+/)).length})).filter(d => d._n >= th.seuil).sort((a, b) => (b.cible === th.id) - (a.cible === th.id) || b._n - a._n) : dicteesVisibles();
   const ligne = d => {
     const n = faites[d.id], mots = nbMots(d.texte), gs = groupesManuels(d).length, lg = mots < 90 ? "Courte" : mots < 180 ? "Moyenne" : "Longue";
     const cl = n === undefined ? "" : n >= 8 ? "fait" : n >= 5 ? "moyen" : "faible";
-    return `<button type="button" class="dx-ligne" data-dictee="${esc(d.id)}">
-      <span class="dx-ligne-corps"><b>${esc(d.titre)}</b><span class="dx-meta">${d._pp ? `<span class="dx-pp">${d._pp} participes passés</span> · ` : ""}${d.auteur ? esc(d.auteur) : d.helper ? "Texte Helper" : "Texte de la classe"} · ${mots} mots · ${gs} groupe${gs > 1 ? "s" : ""} · ${lg}</span></span>
+    return `<button type="button" class="dx-ligne" data-dictee="${esc(d.id)}" data-cherche="${esc(normRech([d.titre, d.auteur, d.oeuvre, d.texte].join(" ")))}">
+      <span class="dx-ligne-corps"><b>${esc(d.titre)}</b><span class="dx-meta">${d._n ? `<span class="dx-pp">${d._n} ${th.mot}</span> · ` : ""}${d.auteur ? esc(d.auteur) : d.helper ? "Texte Helper" : "Texte de la classe"} · ${mots} mots · ${gs} groupe${gs > 1 ? "s" : ""} · ${lg}</span></span>
       ${n === undefined ? `<span class="dx-record vide">Nouvelle</span>` : `<span class="dx-record ${cl}">${String(n).replace(".", ",")}<small>/10</small></span>`}
       <span class="dx-go">${n === undefined ? "Commencer" : "Refaire"}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
     </button>`; };
@@ -16990,16 +17160,25 @@ function sectionDictees(){
       <div class="dx-tete-txt"><h3>Dictées</h3><p class="doux">Lue à voix haute, groupe par groupe. Tu écris, la correction souligne chaque faute.</p></div>
       <div class="dx-niveau"><div class="dx-niveaux" id="dt-niv" role="group" aria-label="Niveau">${NIVEAUX_DICTEE.map(([v, t], k) => `<button type="button" data-v="${v}" aria-pressed="${choixDictee.niveau === v}">${barres(k + 1)}${t}</button>`).join("")}</div><small>${niv[2]}</small></div></div>
     ${estTelephone() ? MSG_DICTEE_TEL : ""}
-    <div class="dx-cible"><span class="mono">Travailler</span><div class="dx-cibles" id="dt-cible" role="group" aria-label="Ce que tu veux travailler">${[["tout", "Toute l'orthographe", "Tous les textes"], ["pp", "Le participe passé", "Des textes pleins de participes à accorder"]].map(([v, t, d]) => `<button type="button" data-v="${v}" aria-pressed="${(choixDictee.cible || "tout") === v}"><b>${t}</b><small>${d}</small></button>`).join("")}</div></div>
-    ${pp ? REGLES_PP : ""}
-    <details class="sd-grand dx-menu" id="dx-menu"${dxOuvert || pp ? " open" : ""}><summary><span class="sd-grand-fl" aria-hidden="true"></span><span>${pp ? "Dictées sur le participe passé" : "Choisis ta dictée"}</span><span class="sd-grand-nb">${ls.length} dictée${ls.length > 1 ? "s" : ""}</span></summary>
-      <div class="sd-grand-corps">${ls.length ? `<div class="dx-liste">${ls.map(ligne).join("")}</div>` : `<div class="vide">Aucune dictée pour le moment.</div>`}</div></details>
+    <div class="dx-bloc">
+      <div class="dx-themes-t"><span class="mono">Ce que tu veux travailler</span><small>${esc(th.d)}</small></div>
+      <div class="dx-themes" id="dt-cible" role="group" aria-label="Thème ciblé">${THEMES_DICTEE.map(t => `<button type="button" data-v="${t.id}" aria-pressed="${th.id === t.id}"><i aria-hidden="true">${t.ic}</i>${t.nom}</button>`).join("")}</div>
+      ${th.regles ? th.regles() : ""}
+      <div class="dx-cherche" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input type="search" id="dx-q" placeholder="Rechercher une dictée : titre, auteur, mot du texte…" value="${esc(rechercheDictee)}" autocomplete="off" spellcheck="false" aria-label="Rechercher une dictée"></div>
+      <details class="sd-grand dx-menu" id="dx-menu"${dxOuvert || cible || rechercheDictee ? " open" : ""}><summary><span class="sd-grand-fl" aria-hidden="true"></span><span>${cible ? "Dictées pour travailler : " + esc(th.nom.toLowerCase()) : "Choisis ta dictée"}</span><span class="sd-grand-nb" id="dx-nb">${ls.length} dictée${ls.length > 1 ? "s" : ""}</span></summary>
+        <div class="sd-grand-corps">${ls.length ? `<div class="dx-liste">${ls.map(ligne).join("")}</div><div class="vide" id="dx-vide" hidden>Aucune dictée ne correspond à ta recherche.</div>` : `<div class="vide">Aucune dictée pour le moment.</div>`}</div></details>
+    </div>
     <button type="button" class="dx-vers-dnb" data-vers-dnb>${iconeDicteeDnb(20, 24)}<span><b>Dictées du brevet</b> · les vraies dictées des sujets officiels, dans Exercices Brevet</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
   </div>`;
 }
 function brancherDictees(redessiner){
   zone().querySelectorAll("#dt-niv button").forEach(b => b.onclick = () => { choixDictee.niveau = b.dataset.v; redessiner(); });
-  zone().querySelectorAll("#dt-cible button").forEach(b => b.onclick = () => { choixDictee.cible = b.dataset.v; if (b.dataset.v === "pp") dxOuvert = true; redessiner(); });
+  zone().querySelectorAll("#dt-cible button").forEach(b => b.onclick = () => { choixDictee.cible = b.dataset.v; if (b.dataset.v !== "tout") dxOuvert = true; redessiner(); });
+  // recherche dans les dictées (titre, auteur, texte)
+  const q = $("#dx-q"); if (q){ const filtrer = () => { rechercheDictee = q.value; const mots = normRech(q.value).split(" ").filter(Boolean), menu = $("#dx-menu"); let n = 0;
+      zone().querySelectorAll(".dx-ligne[data-cherche]").forEach(l => { const ok = mots.every(m => l.dataset.cherche.includes(m)); l.hidden = !ok; if (ok) n++; });
+      if (mots.length && menu) menu.open = true; const v = $("#dx-vide"); if (v) v.hidden = n > 0; const nb = $("#dx-nb"); if (nb) nb.textContent = `${n} dictée${n > 1 ? "s" : ""}`; };
+    q.oninput = filtrer; if (q.value) filtrer(); }
   zone().querySelectorAll("[data-dictee]").forEach(b => b.onclick = () => { const d = dicteesVisibles().find(x => x.id === b.dataset.dictee); if (d) lancerDictee(choixDictee, {...d, manuel: true}); });
   zone().querySelectorAll("[data-vers-dnb]").forEach(b => b.onclick = () => { choixBrevet.ex = "dnb"; changerVue("brevet"); });
   const m = zone().querySelector("#dx-menu"); if (m) m.ontoggle = () => { dxOuvert = m.open; };
@@ -18008,7 +18187,7 @@ function sectionDeveloppements(){
     <p class="doux">Comme au brevet : tu réponds à une problématique en rédigeant une vingtaine de lignes, avec une introduction, des parties reliées par des connecteurs et une conclusion. Brouillon et copie, puis une correction complète de ta copie.</p>
     <button type="button" class="dc-vers-methode" data-methode-dc><span class="dc-vm-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8.5 8h7M8.5 11.5h5"/></svg></span><span><b>Méthode : réussir un développement construit</b><small>Le tutoriel en 7 étapes, avec un exemple corrigé et annoté. À lire avant ton premier sujet.</small></span><svg class="dc-vm-fl" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
     <div class="exos-cats">${themes.map(th => { const ls = SUJETS_DC.filter(s => s.theme === th), faits = ls.filter(s => notes[s.id] >= 14).length;
-      return casierExos("histoire|dc|" + th, esc(th), `${ls.length} sujet${ls.length > 1 ? "s" : ""}${faits ? ` · ${faits} réussi${faits > 1 ? "s" : ""}` : ""}`, `<div class="liste">${ls.map(carteDc).join("")}</div>`, themes.length === 1); }).join("")}</div>
+      return casierExos("histoire|dc|" + th, esc(th), {n: ls.length, faits, mot: "sujet", c: "#e0873a", ico: iconeDc(26)}, `<div class="liste">${ls.map(carteDc).join("")}</div>`, themes.length === 1); }).join("")}</div>
   </div>`;
 }
 function carteDc(s){
@@ -18086,6 +18265,20 @@ function lancerDeveloppement(id){
   if (dcLire(id, "rendu") && tc.value.trim()) chargerDico().then(() => { if (tc.isConnected) afficherCorrectionDc(s, analyserDeveloppement(s, tc.value), tc, true); });
 }
 
+// icône « télécharger un PDF » : une feuille et une flèche vers le bas
+const ICONE_PDF_DL = `<svg class="ic-dl" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2.5H7A2.5 2.5 0 0 0 4.5 5v14A2.5 2.5 0 0 0 7 21.5h10a2.5 2.5 0 0 0 2.5-2.5V8z"/><path d="M14 2.5V8h5.5"/><path d="M12 11v6.5M9.2 14.8 12 17.6l2.8-2.8"/></svg>`;
+// notification après un téléchargement : ce qui a été téléchargé, où le trouver, comment l'ouvrir
+function notifTelechargement({nom, taille, contenu}){
+  document.querySelector(".notif-dl")?.remove();
+  const el = document.createElement("div"); el.className = "notif-dl"; el.setAttribute("role", "status");
+  const app = !!window.HelperApp, ko = Math.max(1, Math.round(taille / 1024));
+  el.innerHTML = `<span class="notif-dl-ic" aria-hidden="true">PDF</span><div class="notif-dl-txt"><b>Ton PDF est téléchargé</b><span class="notif-dl-nom">${esc(nom)} <small>· ${ko > 1024 ? (ko / 1024).toFixed(1).replace(".", ",") + " Mo" : ko + " Ko"}</small></span>
+    <p>Il contient ${esc(contenu)}.</p><p>${app ? "Il est enregistré dans le dossier <b>Téléchargements</b> de ton téléphone." : "Tu le trouveras dans ton dossier <b>Téléchargements</b>, ou en cliquant sur l'icône des téléchargements de ton navigateur."} Ouvre-le pour le relire, l'imprimer ou l'envoyer à ton professeur.</p></div>
+    <button type="button" class="notif-dl-x" aria-label="Fermer">×</button>`;
+  document.body.appendChild(el);
+  const fermer = () => { el.classList.add("sort"); setTimeout(() => el.remove(), 300); };
+  el.querySelector(".notif-dl-x").onclick = fermer; setTimeout(() => { if (el.isConnected) fermer(); }, 16000);
+}
 /* ----- Méthode du développement construit : tutoriel pas à pas, avec un exemple annoté ----- */
 let methodeDcEtape = 0;
 function ouvrirMethodeDc(retourId = null){
@@ -18262,7 +18455,7 @@ function afficherCorrectionDc(s, r, tc, dejaRendu = false){
         <div class="dcx-anneau"><svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="${R}" class="fond"/><circle cx="55" cy="55" r="${R}" class="val" stroke-dasharray="${(P * q).toFixed(1)} ${P.toFixed(1)}"/></svg><div class="dcx-note${fr(r.note).length > 2 ? " long" : ""}"><b>${fr(r.note)}</b><small>sur 20</small></div></div>
         <div class="dcx-hero-txt"><span class="mono">Correction de ta copie</span><h3>${mention}</h3>
           <div class="dcx-chips"><span>${r.mots} mots</span><span>${r.np} paragraphe${r.np > 1 ? "s" : ""}</span><span>${Math.round(r.conn.couverture * 100)} % des idées</span><span>${r.fautes.length} faute${r.fautes.length > 1 ? "s" : ""} · 0 point retiré</span></div>
-          <button type="button" class="btn sec dcx-dl" id="dcx-dl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Télécharger la correction</button></div>
+          <button type="button" class="btn sec dcx-dl" id="dcx-dl">${ICONE_PDF_DL}Télécharger en PDF</button></div>
         <div class="dcx-bilan2">
           <div class="dcx-col ok"><span class="dcx-col-t">Points forts</span>${forts.slice(0, 3).map(i => `<p>${icone(true)}<span>${i.t}</span></p>`).join("") || `<p class="doux">—</p>`}</div>
           <div class="dcx-col ko"><span class="dcx-col-t">À travailler en priorité</span>${aTravailler.slice(0, 3).map(i => `<p>${icone(false)}<span>${i.conseil}</span></p>`).join("") || `<p>${icone(true)}<span>Rien de prioritaire : bravo !</span></p>`}</div>
@@ -18293,50 +18486,69 @@ function afficherCorrectionDc(s, r, tc, dejaRendu = false){
   const c = $("#dc-correction");
   c.querySelectorAll("[data-dcx]").forEach(b => b.onclick = () => { dcEtat.ongletCorr = b.dataset.dcx; c.querySelectorAll("[data-dcx]").forEach(x => x.setAttribute("aria-selected", x === b)); c.querySelectorAll("[data-pan]").forEach(p => p.hidden = p.dataset.pan !== b.dataset.dcx); });
   const recommencer = () => { ["copie", "rendu"].forEach(k => dcEcrire(s.id, k, "")); dcEtat.id = null; dcEtat.ongletCorr = "bilan"; lancerDeveloppement(s.id); enHaut(); };
-  // la correction complète dans un fichier à part (page web lisible hors ligne, imprimable en PDF)
+  // ---- téléchargement en PDF : au choix, la copie, la copie corrigée, les résultats, le corrigé, ou tout
+  const date = new Date().toLocaleDateString("fr-FR", {day: "numeric", month: "long", year: "numeric"});
+  const ic = ok => `<span class="dcp-i ${ok ? "ok" : "ko"}"><svg viewBox="0 0 16 16" width="10" height="10"><path d="${ok ? "M3.5 8.5l3 3L12.5 5" : "M4.5 4.5l7 7M11.5 4.5l-7 7"}" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`;
+  // copie corrigée : chaque faute barrée, suivie de la bonne forme ; connecteurs, dates, acteurs surlignés
+  const annoterCorr = (deb, fin) => { const t = tc.value.slice(deb, fin), ms = r.marques.filter(([a, b]) => a >= deb && b <= fin).sort((x, y) => x[0] - y[0] || priorite[y[2]] - priorite[x[2]]);
+    let out = "", i = 0; ms.forEach(([a, b, cl]) => { if (a - deb < i) return; const f = cl === "dc-m-faute" ? r.fautes.find(x => x.a === a && x.b === b) : null; a -= deb; b -= deb;
+      out += esc(t.slice(i, a)) + (f ? (f.sugg.length ? `<s class="dcp-faux">${esc(t.slice(a, b))}</s> <span class="dcp-bon">${esc(f.sugg[0])}</span>` : `<span class="dcp-doute">${esc(t.slice(a, b))}</span>`) : `<span class="${cl}">${esc(t.slice(a, b))}</span>`); i = b; });
+    return out + esc(t.slice(i)); };
+  const enTete = titre => `<div class="dcp-tete"><header><span><b>Helper by Entarsh</b> · Histoire · Développement construit</span><span>${date}</span></header>
+    <h1 class="dcp-h1">${titre}</h1><div class="dcp-sujet"><span><b>Sujet :</b> ${esc(s.sujet)}</span><span><b>Problématique :</b> ${esc(s.problematique)}</span></div></div>`;
+  const paraPdf = ([k, t, sous], html) => `<div class="dcp-para ${k}"><header>${t}${sous ? ` · <em>${esc(sous)}</em>` : ""}</header><p>${html}</p></div>`;
+  const PARTIES_PDF = {
+    copie: () => `<h2 class="dcp-h">Ma copie</h2><p class="dcp-note-l">${r.mots} mots · ${r.np} paragraphe${r.np > 1 ? "s" : ""} · telle qu'elle a été rendue</p>`
+      + tc.value.split(/\n+/).map(p => p.trim()).filter(Boolean).map(p => `<p class="dcp-copie">${esc(p)}</p>`).join(""),
+    copieCorr: () => `<h2 class="dcp-h">Ma copie corrigée</h2><p class="dcp-legende"><s class="dcp-faux">faute</s> <span class="dcp-bon">correction</span><span class="dc-m-conn">connecteur</span><span class="dc-m-date">date</span><span class="dc-m-acteur">acteur</span><span class="dc-m-notion">notion</span></p>`
+      + r.paras.map((p, i) => paraPdf(lbl(i), annoterCorr(p.debut, p.fin))).join(""),
+    resultats: () => `<h2 class="dcp-h">Mes résultats</h2><div class="dcp-note ${teinte(q)}"><span class="dcp-rond"><b>${fr(r.note)}</b><small>sur 20</small></span><span class="dcp-note-txt"><b>${mention}</b><small>${r.mots} mots · ${r.np} paragraphes · ${Math.round(r.conn.couverture * 100)} % des idées attendues · ${r.fautes.length} faute${r.fautes.length > 1 ? "s" : ""} d'orthographe (0 point retiré)</small></span></div>
+      <table class="dcp-bareme"><thead><tr><th>Critère</th><th>Réussite</th><th>Points</th></tr></thead><tbody>${CR.map(c => `<tr><td>${c.t}</td><td><span class="dcp-barre"><i style="width:${Math.round(c.pts / c.max * 100)}%"></i></span></td><td>${fr(c.pts)} / ${String(c.max).replace(".", ",")}</td></tr>`).join("")}<tr class="tot"><td>Total</td><td></td><td>${fr(r.note)} / 20</td></tr></tbody></table>
+      <div class="dcp-deux"><span class="dcp-col ok"><b>Points forts</b>${forts.slice(0, 3).map(i => `<span>${ic(true)}${i.t}</span>`).join("") || "<span>—</span>"}</span><span class="dcp-col ko"><b>À travailler en priorité</b>${aTravailler.slice(0, 3).map(i => `<span>${ic(false)}${i.conseil}</span>`).join("") || `<span>${ic(true)}Rien de prioritaire : bravo !</span>`}</span></div>
+      <h2 class="dcp-h">Bilan détaillé</h2>` + CR.map(c => `<div class="dcp-crit ${teinte(c.pts / c.max)}"><header><b>${c.t}</b><span>${fr(c.pts)} / ${String(c.max).replace(".", ",")}</span></header>
+        ${c.items.map(i => `<span class="dcp-item">${ic(i.ok)}<span>${i.t}${i.ok ? "" : `<small>${i.conseil}</small>`}</span></span>`).join("")}
+        ${c.id === "conn" ? s.parties.map((p, ip) => `<span class="dcp-idees"><b>${esc(p.titre)}</b>${r.conn.idees[ip].map(i => `<em class="${i.ok ? "ok" : "ko"}">${i.ok ? "✓" : "+"} ${esc(i.nom)}</em>`).join("")}</span>`).join("") : ""}</div>`).join("")
+      + (r.limites.length ? `<p class="dcp-alerte">${r.limites.map(esc).join(" ")}</p>` : ""),
+    ortho: () => `<h2 class="dcp-h">Orthographe</h2><p class="dcp-note-l">Les fautes sont corrigées mais ne retirent aucun point.</p>` + (r.fautes.length
+      ? `<table class="dcp-fautes"><thead><tr><th>Ce que tu as écrit</th><th>Correction</th><th>Explication</th></tr></thead><tbody>${r.fautes.map(f => `<tr><td><s>${esc(f.mot)}</s></td><td>${f.sugg.length ? f.sugg.map(esc).join(" ou ") : "mot inconnu"}</td><td>${esc(f.exp || f.type || "")}</td></tr>`).join("")}</tbody></table>`
+      : `<p>Aucune faute repérée. Bravo !</p>`),
+    corrige: () => `<h2 class="dcp-h">La correction proposée</h2><p class="dcp-note-l">Un exemple de développement construit sur ce sujet : compare l'introduction, les connecteurs au début des parties, les dates et les exemples.</p>`
+      + s.corrige.split("\n").map((p, i, a) => paraPdf(i === 0 ? ["intro", "Introduction", ""] : i === a.length - 1 ? ["concl", "Conclusion", ""] : ["partie", "Partie " + i, (s.parties[i - 1] || {}).titre || ""], esc(p))).join("")
+  };
+  const CHOIX_PDF = [
+    {id: "copie", t: "Ma copie", d: "Ton texte tel que tu l'as rendu, avec le sujet.", p: ["copie"], ico: `<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 12h6M9 16h4"/>`},
+    {id: "copieCorr", t: "Ma copie corrigée", d: "Ton texte avec les fautes corrigées et les connecteurs, dates et acteurs repérés.", p: ["copieCorr"], ico: `<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="m9 14 2 2 4-4.5"/>`},
+    {id: "resultats", t: "Mes résultats", d: "La note, le barème, les points forts et le bilan détaillé de chaque critère.", p: ["resultats"], ico: `<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>`},
+    {id: "corrige", t: "La correction proposée", d: "Un exemple de développement construit sur ce sujet, partie par partie.", p: ["corrige"], ico: `<path d="M12 3 2 8l10 5 10-5z"/><path d="M6 10.5V16c3 2.5 9 2.5 12 0v-5.5"/>`},
+    {id: "tout", t: "Tout", d: "Les résultats, ta copie corrigée, l'orthographe et la correction proposée, dans un seul fichier.", p: ["resultats", "copieCorr", "ortho", "corrige"], ico: `<path d="M8 3h9a2 2 0 0 1 2 2v12"/><path d="M13 7H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M7.5 12h4M7.5 15.5h4"/>`}
+  ];
   const telecharger = () => {
-    const date = new Date().toLocaleDateString("fr-FR", {day: "numeric", month: "long", year: "numeric"});
-    const ic = ok => ok ? `<span class="i ok">✓</span>` : `<span class="i ko">✗</span>`;
-    const css = `*{box-sizing:border-box}body{font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1f1d1a;background:#f4f1ea;margin:0;padding:28px 16px}
-main{max-width:860px;margin:0 auto;background:#fff;border-radius:16px;padding:34px 38px;box-shadow:0 4px 24px rgba(0,0,0,.08)}
-.marque{display:flex;justify-content:space-between;gap:10px;font-size:.8rem;color:#8a8275;border-bottom:2px solid #e0873a;padding-bottom:10px;margin-bottom:20px}.marque b{color:#c96a2b}
-h1{font-size:1.45rem;margin:0 0 6px}h2{font-size:1.08rem;margin:28px 0 10px;color:#c96a2b;border-bottom:1px solid #eee5d8;padding-bottom:5px}
-.sujet{background:#fbf6ee;border-left:4px solid #e0873a;border-radius:0 10px 10px 0;padding:10px 14px;margin:10px 0}.sujet p{margin:2px 0}
-.note{display:flex;align-items:center;gap:18px;margin:16px 0}.rond{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;border:7px solid ${q >= .8 ? "#2e8a4e" : q >= .5 ? "#d89b1a" : "#c8371f"};text-align:center;flex:none}
-.rond b{font-size:1.6rem;line-height:1}.rond small{display:block;font-size:.7rem;color:#8a8275}.mention{font-size:1.2rem;font-weight:700}
-.chips span{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:20px;background:#f1ece2;margin:3px 4px 0 0}
-table{width:100%;border-collapse:collapse;margin:6px 0}td,th{text-align:left;padding:6px 8px;border-bottom:1px solid #eee5d8}th{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:#8a8275}td.n{text-align:right;font-weight:700;white-space:nowrap}
-.barre{height:7px;border-radius:9px;background:#eee5d8;overflow:hidden;min-width:90px}.barre i{display:block;height:100%;background:#e0873a}
-.crit{margin:10px 0 14px}.crit h3{font-size:.98rem;margin:0 0 4px}.crit ul{list-style:none;margin:0;padding:0}.crit li{display:flex;gap:8px;padding:3px 0}.crit small{display:block;color:#6b6457}
-.i{flex:none;width:18px;height:18px;border-radius:50%;display:inline-grid;place-items:center;font-size:.72rem;font-weight:800;color:#fff;margin-top:2px}.i.ok{background:#2e8a4e}.i.ko{background:#c8371f}
-.para{border-left:4px solid #c0703a;padding:6px 12px;margin:8px 0;background:#fdfbf7;border-radius:0 8px 8px 0}.para.intro{border-color:#5fa8d3}.para.concl{border-color:#3fb36b}
-.para .t{font:700 .7rem ui-monospace,monospace;text-transform:uppercase;letter-spacing:.06em;color:#8a8275}.para p{margin:2px 0 0;line-height:1.75}
-.dc-m-conn{background:#dfe8fb;border-radius:3px;font-weight:600}.dc-m-date{background:#f7e6bf;border-radius:3px}.dc-m-acteur{background:#ebe0f8;border-radius:3px}.dc-m-notion{border-bottom:2px solid #2e8a4e}.dc-m-faute{text-decoration:underline wavy #d0453a;text-underline-offset:3px}
-.legende span{font-size:.78rem;margin-right:10px;padding:1px 6px}.fautes{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px}.faute{padding:5px 9px;border:1px solid #eee5d8;border-radius:8px;font-size:.9rem}.faute s{color:#c8371f}.faute small{display:block;color:#6b6457}
-.idees span{display:inline-block;font-size:.8rem;padding:1px 8px;border-radius:12px;margin:2px 3px 0 0;background:#e3f1e7}.idees span.ko{background:#fbe5e1}
-.imp{position:fixed;right:18px;bottom:18px;background:#e0873a;color:#fff;border:0;border-radius:10px;padding:10px 16px;font:600 .9rem system-ui;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18)}
-@media print{body{background:#fff;padding:0}main{box-shadow:none;padding:0}.imp{display:none}h2{break-after:avoid}.para,.crit{break-inside:avoid}}`;
-    const html = `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Correction · ${esc(s.problematique)}</title><style>${css}</style></head><body><main>
-<div class="marque"><span><b>Helper by Entarsh</b> · Histoire · Développement construit</span><span>Corrigé le ${date}</span></div>
-<h1>Correction de mon développement construit</h1>
-<div class="sujet"><p><b>Sujet :</b> ${esc(s.sujet)}</p><p><b>Problématique :</b> ${esc(s.problematique)}</p></div>
-<div class="note"><div class="rond"><div><b>${fr(r.note)}</b><small>sur 20</small></div></div><div><div class="mention">${mention}</div><div class="chips"><span>${r.mots} mots</span><span>${r.np} paragraphe${r.np > 1 ? "s" : ""}</span><span>${Math.round(r.conn.couverture * 100)} % des idées</span><span>${r.fautes.length} faute${r.fautes.length > 1 ? "s" : ""} d'orthographe (0 point retiré)</span></div></div></div>
-<h2>Barème</h2><table><tr><th>Critère</th><th></th><th style="text-align:right">Points</th></tr>${CR.map(c => `<tr><td>${c.t}</td><td style="width:45%"><div class="barre"><i style="width:${Math.round(c.pts / c.max * 100)}%"></i></div></td><td class="n">${fr(c.pts)} / ${String(c.max).replace(".", ",")}</td></tr>`).join("")}<tr><td><b>Total</b></td><td></td><td class="n">${fr(r.note)} / 20</td></tr></table>
-<h2>Points forts et priorités</h2><div class="crit"><ul>${forts.slice(0, 3).map(i => `<li>${ic(true)}<span>${i.t}</span></li>`).join("")}${aTravailler.slice(0, 3).map(i => `<li>${ic(false)}<span>${i.conseil}</span></li>`).join("")}</ul></div>
-<h2>Bilan détaillé</h2>${CR.map(c => `<div class="crit"><h3>${c.t} · ${fr(c.pts)} / ${String(c.max).replace(".", ",")}</h3><ul>${c.items.map(i => `<li>${ic(i.ok)}<span>${i.t}${i.ok ? "" : `<small>${i.conseil}</small>`}</span></li>`).join("")}</ul>
-  ${c.id === "conn" ? s.parties.map((p, ip) => `<p style="margin:8px 0 2px"><b>${esc(p.titre)}</b></p><div class="idees">${r.conn.idees[ip].map(i => `<span class="${i.ok ? "ok" : "ko"}">${i.ok ? "✓" : "+"} ${esc(i.nom)}</span>`).join("")}</div>`).join("") : ""}</div>`).join("")}
-${r.limites.length ? `<p><b>Attention :</b> ${r.limites.map(esc).join(" ")}</p>` : ""}
-<h2>Ma copie annotée</h2><p class="legende"><span class="dc-m-conn">connecteur</span><span class="dc-m-date">date</span><span class="dc-m-acteur">acteur</span><span class="dc-m-notion">notion</span><span class="dc-m-faute">faute</span></p>
-${r.paras.map((p, i) => { const [k, t, sous] = lbl(i); return `<div class="para ${k}"><div class="t">${t}${sous ? " · " + esc(sous) : ""}</div><p>${annoter(p.debut, p.fin)}</p></div>`; }).join("")}
-<h2>Orthographe</h2>${r.fautes.length ? `<div class="fautes">${r.fautes.slice(0, 80).map(f => `<div class="faute"><s>${esc(f.mot)}</s> → ${f.sugg.length ? f.sugg.map(esc).join(" ou ") : "mot inconnu"}${f.exp ? `<small>${esc(f.exp)}</small>` : ""}</div>`).join("")}</div>` : "<p>Aucune faute repérée. Bravo !</p>"}
-<h2>Corrigé</h2>${s.corrige.split("\n").map((p, i, a) => { const k = i === 0 ? ["intro", "Introduction"] : i === a.length - 1 ? ["concl", "Conclusion"] : ["partie", "Partie " + i + ((s.parties[i - 1] || {}).titre ? " · " + esc(s.parties[i - 1].titre) : "")]; return `<div class="para ${k[0]}"><div class="t">${k[1]}</div><p>${esc(p)}</p></div>`; }).join("")}
-</main><button class="imp" onclick="print()">Imprimer ou enregistrer en PDF</button></body></html>`;
-    Telechargements.save({filename: `Correction DC - ${s.problematique.replace(/[\\/:*?"<>|]+/g, "").slice(0, 70).trim()}.html`, data: new Blob([html], {type: "text/html"})});
-    toast("Correction téléchargée : ouvre le fichier pour la lire ou l'imprimer en PDF.");
+    let choix = "tout";
+    const fen = ouvrirVoile(`<div class="dl-choix"><div class="dl-tete"><span class="dl-tete-ic">${ICONE_PDF_DL}</span><div><h3>Télécharger en PDF</h3><p class="doux">Choisis ce que tu veux mettre dans le fichier.</p></div></div>
+      <div class="dl-options" role="radiogroup" aria-label="Contenu du PDF">${CHOIX_PDF.map(o => `<button type="button" role="radio" class="dl-opt${o.id === "tout" ? " tout" : ""}" data-dl="${o.id}" aria-checked="${o.id === choix}"><svg viewBox="0 0 24 24" aria-hidden="true">${o.ico}</svg><span><b>${o.t}</b><small>${o.d}</small></span><i class="dl-radio" aria-hidden="true"></i></button>`).join("")}</div>
+      <div class="dl-bas"><button type="button" class="btn sec" id="dl-annuler">Annuler</button><button type="button" class="btn" id="dl-go">${ICONE_PDF_DL}Télécharger le PDF</button></div></div>`, 560);
+    fen.querySelector(".fenetre").classList.add("dl-fen");
+    fen.querySelectorAll("[data-dl]").forEach(b => b.onclick = () => { choix = b.dataset.dl; fen.querySelectorAll("[data-dl]").forEach(x => x.setAttribute("aria-checked", x === b)); });
+    fen.querySelector("#dl-annuler").onclick = fermerFenetre;
+    fen.querySelector("#dl-go").onclick = async () => {
+      const o = CHOIX_PDF.find(x => x.id === choix), titre = o.id === "tout" ? "Correction complète" : o.t;
+      const f = fen.querySelector(".fenetre"); f.classList.add("pdf-p");
+      f.innerHTML = `<h3 class="pdf-p-titre">Création du PDF · ${esc(titre)}</h3><div class="pdf-p-barre" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><div class="pdf-p-bas"><span id="pdf-p-etape">Préparation…</span><b id="pdf-p-pc">0 %</b></div>`;
+      const avance = (pc, t) => { if (!fen.isConnected) return; const v = Math.round(pc); f.querySelector(".pdf-p-barre i").style.width = v + "%"; f.querySelector("#pdf-p-pc").textContent = v + " %"; if (t) f.querySelector("#pdf-p-etape").textContent = t; };
+      try {
+        const html = `<div class="dcp">${enTete(titre)}${o.p.map(k => PARTIES_PDF[k]()).join("")}</div>`;
+        const blob = await leconEnPdf(html, `${titre} - ${s.problematique}`, avance);
+        const nom = `DC - ${titre} - ${s.problematique.replace(/[\\/:*?"<>|]+/g, "").slice(0, 60).trim()}.pdf`;
+        avance(99, "Enregistrement du fichier…");
+        await enregistrerBlob(blob, nom);
+        avance(100, "Terminé"); setTimeout(() => { if (fen.isConnected) fermerFenetre(); }, 500);
+        notifTelechargement({nom, taille: blob.size, contenu: o.id === "tout" ? "tes résultats, ta copie corrigée, l'orthographe et la correction proposée" : o.d.charAt(0).toLowerCase() + o.d.slice(1).replace(/\.$/, "")});
+      } catch (e){ console.warn(e); if (fen.isConnected) fermerFenetre(); statut("Le PDF n'a pas pu être créé : " + (e && e.message || e), false); }
+    };
   };
   $("#dcx-dl").onclick = telecharger;
   verrouillerExo(zone().querySelector(".dc-page"), c, {titre: "Développement construit terminé", texte: `Ta copie a été rendue et corrigée : ${fr(r.note)}/20. Elle ne peut plus être modifiée.`,
-    actions: [["Voir la correction", () => c.scrollIntoView({behavior: "smooth", block: "start"}), true], ["⇩ Télécharger la correction", telecharger], ["Effacer et recommencer", recommencer, false, "Effacer ta copie et recommencer ce sujet"], ["Autres sujets", () => changerVue("exos")]]});
+    actions: [["Voir la correction", () => c.scrollIntoView({behavior: "smooth", block: "start"}), true], [`<span class="dl-lbl">${ICONE_PDF_DL}Télécharger en PDF</span>`, telecharger], ["Effacer et recommencer", recommencer, false, "Effacer ta copie et recommencer ce sujet"], ["Autres sujets", () => changerVue("exos")]]});
   if (!dejaRendu) c.scrollIntoView({behavior: "smooth", block: "start"});
 }
 
@@ -19213,10 +19425,10 @@ async function leconEnPdf(html, titre, avance = () => {}){
     const obj = (num, corps) => { offs[num] = pos; ajout(`${num} 0 obj\n`); corps.forEach(ajout); ajout("\nendobj\n"); };
     ajout("%PDF-1.4\n%\xE2\xE3\xCF\xD3\n");
     const N = feuillets.length, kids = feuillets.map((_, i) => `${4 + i * 3} 0 R`).join(" ");
-    const pdfTxt = t => String(t).normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^\x20-\x7e]/g, "").replace(/[\\()]/g, m => "\\" + m);
+    const pdfTxt = t => String(t).replace(/[’‘]/g, "'").replace(/[«»“”]/g, '"').replace(/[–—]/g, "-").normalize("NFC").replace(/[^\x20-\xff]/g, "").replace(/[\\()]/g, m => "\\" + m).replace(/[\x80-\xff]/g, c => "\\" + c.charCodeAt(0).toString(8).padStart(3, "0"));
     obj(1, ["<< /Type /Catalog /Pages 2 0 R >>"]);
     obj(2, [`<< /Type /Pages /Kids [${kids}] /Count ${N} >>`]);
-    obj(3, ["<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>"]);
+    obj(3, ["<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>"]);
     feuillets.forEach((p, i) => {
       const o = 4 + i * 3, W = p.wpt, H = p.hpt, y = PH - MARGE - H;
       const pied = `BT /F1 8 Tf 0.45 0.45 0.45 rg ${MARGE} ${(MARGE / 2).toFixed(2)} Td (${pdfTxt(titre)} - Helper by Entarsh) Tj ET BT /F1 8 Tf 0.45 0.45 0.45 rg ${(PW - MARGE - 40).toFixed(2)} ${(MARGE / 2).toFixed(2)} Td (${i + 1} / ${N}) Tj ET`;
