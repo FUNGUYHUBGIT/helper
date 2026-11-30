@@ -3814,6 +3814,38 @@ main.contenu:has(.mt-page){max-width:1480px}
 .mt-d6.balaye .mt-balai{opacity:1;animation:mt-balai 2s ease-in-out}
 @keyframes mt-balai{to{left:100%}}
 .mt-pt.on::after{bottom:60%}
+
+/* ===== 2.76 : brouillon de calcul simplifié (cahier à carreaux, résultat à droite) ===== */
+.fm2 .lg-tete{margin-bottom:8px}
+.fm2-outils{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px}
+.fm2-outils button{min-width:40px;height:36px;padding:0 10px;border-radius:9px;border:1px solid var(--ligne);background:var(--surface-2);color:var(--texte);font:600 1rem var(--f-texte,inherit);cursor:pointer}
+.fm2-outils button:hover{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,var(--surface-2))}
+.fm2-feuille{counter-reset:fm2;position:relative;min-height:170px;padding:8px 12px 18px 44px;border-radius:12px;cursor:text;color:#1f1d1a;
+  background-color:#f8f5ec;background-image:linear-gradient(rgba(70,110,190,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(70,110,190,.16) 1px,transparent 1px);background-size:20px 20px;background-position:-1px 7px;
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.08),0 8px 22px rgba(0,0,0,.25)}
+.fm2-feuille::before{content:"";position:absolute;left:34px;top:0;bottom:0;width:2px;background:rgba(220,80,80,.45)}
+.fm2-l{counter-increment:fm2;position:relative;display:flex;align-items:center;gap:8px;min-height:40px;border-radius:8px;padding:0 4px}
+.fm2-l::before{content:counter(fm2);position:absolute;left:-38px;width:24px;text-align:right;font:600 .7rem var(--f-mono);color:#a0927c}
+.fm2-l.actif{background:rgba(47,111,208,.08)}
+.fm2-feuille math-field.fm-champ{flex:1;min-width:0;min-height:36px;padding:2px 4px;background:transparent;border:0;outline:none;color:#1f1d1a;font-size:1.2rem;--caret-color:#2f6fd0;--selection-background-color:#cfe0ff;--text-font-family:inherit}
+.fm2-feuille math-field::part(menu-toggle),.fm2-feuille math-field::part(virtual-keyboard-toggle){display:none}
+.fm2-res{flex:none;font:700 1.05rem var(--f-texte,inherit);color:#1f7a3a;white-space:nowrap}
+.fm2-x{flex:none;width:24px;height:24px;border-radius:50%;border:0;background:transparent;color:#a0927c;font-size:1.05rem;cursor:pointer;opacity:0;transition:opacity .15s}
+.fm2-l:hover .fm2-x,.fm2-l.actif .fm2-x{opacity:1}.fm2-x:hover{background:rgba(0,0,0,.07);color:#c8371f}
+.fm2 .fm-pied{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
+.fm2 .fm-aide{font-size:.78rem;color:var(--doux)}
+.panneau-brouillon .fm2-feuille{min-height:220px}
+/* problème : énoncé et questions à gauche, brouillon-calculatrice à droite */
+@media (min-width:1100px){
+  main.contenu:has(.et-calc){max-width:1400px}
+  .et-calc .et-dispo{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:16px;align-items:start}
+  .et-calc .et-brouillon{position:sticky;top:12px}
+}
+.et-calc .et-brouillon{margin-top:14px}
+@media (min-width:1100px){.et-calc .et-brouillon{margin-top:0}}
+.et-brouillon .lg-mod{padding:12px 14px;border-radius:16px;border:1px solid var(--ligne);background:var(--surface)}
+/* fond « papier quadrillé » des exercices de maths */
+.papier-maths,.bloc.papier-maths{background-image:linear-gradient(color-mix(in srgb,var(--texte) 5%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--texte) 5%,transparent) 1px,transparent 1px);background-size:22px 22px;background-position:-1px -1px}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -8261,7 +8293,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.75";
+const VERSION_SITE = "2.76";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -15813,18 +15845,19 @@ const FM_OUTILS = [
 const fmLignesDepart = o => String(o.lignes || "").split("\n").map(l => l.trim()).filter(Boolean);
 const FM_CASE = 24, FM_MARGE = 3;   // taille d'un carreau (px) et marge à gauche (en carreaux)
 // Page de brouillon : grille transparente à petits carreaux, on clique où l'on veut pour écrire.
+// Brouillon de calcul : un cahier à carreaux, une ligne par calcul ; le résultat de chaque calcul s'affiche à droite
+const FM_OUTILS_SIMPLES = [["<sup>a</sup>⁄<sub>b</sub>", "\\frac{#0}{#?}", "Fraction"], ["√", "\\sqrt{#0}", "Racine carrée"], ["x²", "#0^{2}", "Au carré"], ["xⁿ", "#0^{#?}", "Puissance"],
+  ["×", "\\times", "Multiplier"], ["÷", "\\div", "Diviser"], ["( )", "\\left(#0\\right)", "Parenthèses"], ["π", "\\pi", "Pi"]];
+const fmLigne = (ascii = "") => `<div class="fm2-l"><math-field class="fm-champ" data-ascii="${esc(ascii)}" aria-label="Calcul" math-virtual-keyboard-policy="manual"></math-field><output class="fm2-res"></output><button type="button" class="fm2-x" tabindex="-1" title="Effacer cette ligne" aria-label="Effacer cette ligne">×</button></div>`;
 function htmlFicheMaths(o){
-  const depart = fmLignesDepart(o), rangs = Math.max(12, depart.length * 2 + 2 + Math.max(0, Math.min(30, +o.vides || 0)) * 2);
-  return `<div class="lg-mod fm-fiche" data-fm="1" data-o="${encoderObjet(o)}">
+  const depart = fmLignesDepart(o), n = Math.max(depart.length + 1, Math.min(8, Math.max(3, +o.vides || 3)));
+  return `<div class="lg-mod fm-fiche fm2" data-fm="1"${o.calcul ? ' data-calc="1"' : ""} data-o="${encoderObjet(o)}">
     <div class="lg-tete"><span class="lg-drapeau fm-drapeau">√x</span><b>${esc(o.titre || "Brouillon")}</b>${o.consigne ? `<span class="lg-consigne fm-consigne">${esc(o.consigne)}</span>` : ""}</div>
-    ${o.outils !== false || o.texte || o.reponses ? `<div class="fm-outils" role="toolbar" aria-label="Outils de la feuille">
-      ${o.texte ? `<span class="fm-groupe fm-modes" role="group" aria-label="Ce que l'on écrit en cliquant sur la grille"><button type="button" data-fm-mode="calcul" aria-pressed="true" title="Cliquer sur la grille crée une ligne de calcul">√x Calcul</button><button type="button" data-fm-mode="texte" aria-pressed="false" title="Cliquer sur la grille crée une ligne de texte, pour la phrase réponse">Aa Phrase</button></span>` : ""}
-      ${o.outils !== false ? FM_OUTILS.map(([t, , titre], i) => `<button type="button" data-fm-outil="${i}" title="${esc(titre)}" aria-label="${esc(titre)}">${t}</button>`).join("") : ""}
-      ${+o.reponses ? `<span class="fm-groupe fm-reps" role="group" aria-label="Outil réponse"><span class="fm-reps-lab">✓ Réponse</span>${Array.from({length: +o.reponses}, (_, k) => `<button type="button" data-fm-rep="${k + 1}" title="Marquer la ligne sélectionnée comme réponse à la question ${k + 1}">${k + 1}</button>`).join("")}</span>` : ""}</div>` : ""}
-    <div class="fm-page" style="--case:${FM_CASE}px;height:${rangs * FM_CASE}px" data-rangs="${rangs}" tabindex="-1" aria-label="Page de brouillon : clique n'importe où pour écrire un calcul">
-      ${depart.map((l, k) => fmBloc(FM_MARGE + 1, 1 + k * 2, l)).join("")}</div>
-    <div class="fm-pied"><button type="button" class="mini-btn" data-fm-ajout>+ Agrandir la page</button><button type="button" class="mini-btn" data-fm-vider>↺ Tout effacer</button>
-      <span class="fm-aide">Clique n'importe où sur la grille pour écrire. <b>/</b> fraction, <b>sqrt</b> racine, <b>^</b> exposant, <b>_</b> indice, <b>Entrée</b> = ligne suivante. Glisse <b>⠿</b> pour déplacer un calcul.${o.texte ? ` <b>Aa Phrase</b> pour écrire une phrase.` : ""}${+o.reponses ? ` Pour rendre une réponse : clique dans ta ligne, puis sur son numéro dans <b>✓ Réponse</b>.` : ""}</span></div></div>`;
+    ${o.outils !== false ? `<div class="fm2-outils" role="toolbar" aria-label="Symboles">${FM_OUTILS_SIMPLES.map(([t, , titre], k) => `<button type="button" data-fm-outil="${k}" title="${esc(titre)}" aria-label="${esc(titre)}">${t}</button>`).join("")}</div>` : ""}
+    <div class="fm2-feuille">${Array.from({length: n}, (_, k) => fmLigne(depart[k] || "")).join("")}</div>
+    <div class="fm-pied"><button type="button" class="mini-btn" data-fm-ajout>+ Ligne</button><button type="button" class="mini-btn" data-fm-vider>↺ Tout effacer</button>
+      <span class="fm-aide">Écris un calcul par ligne${o.calcul ? " : le résultat s'affiche à droite" : ""}. <b>Entrée</b> = ligne suivante, <b>/</b> = fraction, <b>→</b> pour sortir d'une puissance ou d'une racine.</span></div>
+  </div>`;
 }
 const fmBloc = (col, rang, ascii, sorte) => `<div class="fm-bloc${sorte === "texte" ? " fm-bloc-texte" : ""}" data-col="${col}" data-rang="${rang}" style="left:${col * FM_CASE}px;top:${rang * FM_CASE}px"><span class="fm-poignee" title="Déplacer" aria-hidden="true">⠿</span>${sorte === "texte"
   ? `<span class="fm-txt" contenteditable="true" spellcheck="true" role="textbox" aria-label="Phrase">${esc(ascii || "")}</span>`
@@ -15846,71 +15879,46 @@ function brancherFicheMaths(racine){
   if (!fiches.length) return;
   fiches.forEach(f => f.dataset.pret = "1");
   chargerMaths().then(M => fiches.forEach(f => {
-    const page = f.querySelector(".fm-page");
-    if (!M){ page.insertAdjacentHTML("beforebegin", `<p class="doux">L'éditeur de formules n'a pas pu se charger. Vérifie ta connexion puis recharge la page.</p>`); return; }
-    let dernier = null, dernierBloc = null, mode = "calcul";
-    const blocs = () => [...page.querySelectorAll(".fm-bloc")];
-    const placer = (b, col, rang) => { b.dataset.col = col; b.dataset.rang = rang; b.style.left = col * FM_CASE + "px"; b.style.top = rang * FM_CASE + "px";
-      const r = +page.dataset.rangs; if (rang + 3 > r){ page.dataset.rangs = rang + 4; page.style.height = (rang + 4) * FM_CASE + "px"; } };
-    const occupe = (col, rang, sauf) => blocs().some(b => b !== sauf && Math.abs(+b.dataset.rang - rang) < 2 && col >= +b.dataset.col - 1 && col <= +b.dataset.col + Math.ceil(b.offsetWidth / FM_CASE));
-    const preparer = b => {
-      const tx = b.querySelector(".fm-txt");
-      if (tx){ if (tx.dataset.fmPret) return tx; tx.dataset.fmPret = "1";
-        tx.addEventListener("focusin", () => { dernier = null; dernierBloc = b; b.classList.add("actif"); });
-        tx.addEventListener("focusout", () => { b.classList.remove("actif"); setTimeout(() => { if (!tx.textContent.trim() && b.isConnected && document.activeElement !== tx) b.remove(); }, 150); });
-        tx.addEventListener("keydown", ev => { ev.stopPropagation(); if (ev.key === "Enter"){ ev.preventDefault(); let r = +b.dataset.rang + 2; while (occupe(+b.dataset.col, r)) r += 2; nouveau(+b.dataset.col, r, "texte"); } });
-        tx.addEventListener("paste", ev => { ev.preventDefault(); document.execCommand("insertText", false, (ev.clipboardData.getData("text/plain") || "").replace(/\s+/g, " ")); });
-        b.querySelector(".fm-poignee").onpointerdown = poignee(b);
-        return tx; }
-      const mf = b.querySelector(".fm-champ"); if (mf.dataset.fmPret) return mf; mf.dataset.fmPret = "1";
-      try { mf.mathVirtualKeyboardPolicy = "auto"; mf.smartFence = true; mf.smartSuperscript = true; } catch {}
+    const feuille = f.querySelector(".fm2-feuille"); if (!feuille) return;
+    if (!M){ feuille.insertAdjacentHTML("beforebegin", `<p class="doux">L'éditeur de formules n'a pas pu se charger. Vérifie ta connexion puis recharge la page.</p>`); return; }
+    let dernier = null;
+    const lignes = () => [...feuille.querySelectorAll(".fm2-l")];
+    const fmt = v => Number(v.toFixed(8)).toLocaleString("fr-FR", {maximumFractionDigits: 6});
+    // résultat d'une ligne : seulement s'il y a un vrai calcul (une opération, une racine, une puissance…)
+    const resultat = l => { if (!f.dataset.calc) return; const mf = l.querySelector(".fm-champ"), out = l.querySelector(".fm2-res"); let a = "";
+      try { a = mf.getValue("ascii-math"); } catch { a = mf.value || ""; }
+      const dernierMembre = String(a).split(/=|≈|~~/).pop();
+      const calc = /[-+*/^]|xx|sqrt|root|pi|÷|×/.test(dernierMembre.replace(/^\s*-/, "")) && !/[a-wyzA-Z]{2,}(?<!pi|sqrt|root)/.test(dernierMembre.replace(/sqrt|root|pi|xx/g, ""));
+      const v = calc ? valeurCalcul(a) : NaN;
+      out.textContent = Number.isFinite(v) ? "= " + fmt(v) : ""; l.classList.toggle("calc", Number.isFinite(v)); };
+    const preparer = l => { const mf = l.querySelector(".fm-champ"); if (mf.dataset.fmPret) return mf; mf.dataset.fmPret = "1";
+      try { mf.smartFence = true; mf.smartSuperscript = true; mf.mathVirtualKeyboardPolicy = "manual"; } catch {}
       if (mf.dataset.ascii){ try { mf.setValue(mf.dataset.ascii, {format: "ascii-math"}); } catch { mf.value = mf.dataset.ascii; } }
-      mf.addEventListener("focusin", () => { dernier = mf; dernierBloc = b; b.classList.add("actif"); });
-      mf.addEventListener("focusout", () => { b.classList.remove("actif"); setTimeout(() => { if (!mf.value && b.isConnected && document.activeElement !== mf) b.remove(); }, 150); });
-      mf.addEventListener("keydown", ev => { if (ev.key === "Enter"){ ev.preventDefault(); let r = +b.dataset.rang + 2; while (occupe(+b.dataset.col, r)) r += 2; nouveau(+b.dataset.col, r, "calcul"); } });
+      mf.addEventListener("focusin", () => { dernier = mf; l.classList.add("actif"); });
+      mf.addEventListener("focusout", () => l.classList.remove("actif"));
+      mf.addEventListener("input", () => resultat(l));
+      mf.addEventListener("keydown", ev => {
+        if (ev.key === "Enter"){ ev.preventDefault(); const suiv = l.nextElementSibling; (suiv ? preparer(suiv) : ajouter(l)).focus(); }
+        else if (ev.key === "Backspace" && !mf.value && lignes().length > 1){ ev.preventDefault(); const prec = l.previousElementSibling || l.nextElementSibling; l.remove(); if (prec){ const m = preparer(prec); m.focus(); try { m.executeCommand("moveToMathfieldEnd"); } catch {} } }
+        else if (ev.key === "ArrowDown" && l.nextElementSibling){ ev.preventDefault(); preparer(l.nextElementSibling).focus(); }
+        else if (ev.key === "ArrowUp" && l.previousElementSibling){ ev.preventDefault(); preparer(l.previousElementSibling).focus(); } });
       ["keydown", "keypress", "input", "paste"].forEach(t => mf.addEventListener(t, ev => ev.stopPropagation()));
-      b.querySelector(".fm-poignee").onpointerdown = poignee(b);
-      return mf;
-    };
-    // déplacer une ligne avec sa poignée (aimantée à la grille)
-    const poignee = b => ev => {
-      ev.preventDefault(); const pr = page.getBoundingClientRect(), dx = ev.clientX - b.getBoundingClientRect().left, dy = ev.clientY - b.getBoundingClientRect().top;
-      b.classList.add("deplace");
-      const bouger = e => placer(b, Math.max(0, Math.round((e.clientX - pr.left - dx) / FM_CASE)), Math.max(0, Math.round((e.clientY - pr.top - dy) / FM_CASE)));
-      const fin = () => { b.classList.remove("deplace"); removeEventListener("pointermove", bouger); removeEventListener("pointerup", fin); };
-      addEventListener("pointermove", bouger); addEventListener("pointerup", fin);
-    };
-    const nouveau = (col, rang, sorte = mode) => { const t = document.createElement("div"); t.innerHTML = fmBloc(col, rang, "", sorte); const b = t.firstElementChild; page.appendChild(b); placer(b, col, rang);
-      const el = preparer(b); setTimeout(() => el.focus(), 30); return el; };
-    blocs().forEach(preparer);
-    page.addEventListener("pointerdown", ev => {
-      if (ev.target !== page) return; ev.preventDefault();
-      const r = page.getBoundingClientRect(), col = Math.max(0, Math.floor((ev.clientX - r.left) / FM_CASE)), rang = Math.max(0, Math.round((ev.clientY - r.top) / FM_CASE - .5));
-      nouveau(col, rang);
-    });
-    f.querySelectorAll("[data-fm-outil]").forEach(b => {
-      b.onmousedown = ev => ev.preventDefault();
+      l.querySelector(".fm2-x").onclick = () => { if (lignes().length > 1) l.remove(); else { mf.value = ""; resultat(l); } };
+      resultat(l); return mf; };
+    const ajouter = (apres = null) => { const t = document.createElement("div"); t.innerHTML = fmLigne(); const l = t.firstElementChild;
+      apres ? apres.after(l) : feuille.appendChild(l); return preparer(l); };
+    lignes().forEach(preparer);
+    // un clic sous les lignes : on reprend la dernière ligne vide, ou on en crée une
+    feuille.addEventListener("pointerdown", ev => { if (ev.target !== feuille) return; ev.preventDefault();
+      const ls = lignes(), der = ls[ls.length - 1], mf = der && !der.querySelector(".fm-champ").value ? preparer(der) : ajouter(); setTimeout(() => mf.focus(), 20); });
+    f.querySelectorAll("[data-fm-outil]").forEach(b => { b.onmousedown = ev => ev.preventDefault();
       b.onclick = () => { let mf = dernier && dernier.isConnected ? dernier : null;
-        if (!mf){ let r = 1; while (occupe(FM_MARGE + 1, r)) r += 2; mf = nouveau(FM_MARGE + 1, r, "calcul"); }
-        mf.focus(); setTimeout(() => mf.executeCommand(["insert", FM_OUTILS[+b.dataset.fmOutil][1], {focus: true, selectionMode: "placeholder"}]), 40); };
-    });
-    f.querySelectorAll("[data-fm-mode]").forEach(b => { b.onmousedown = ev => ev.preventDefault();
-      b.onclick = () => { mode = b.dataset.fmMode; f.querySelectorAll("[data-fm-mode]").forEach(x => x.setAttribute("aria-pressed", x === b)); page.classList.toggle("mode-texte", mode === "texte"); }; });
-    // outil réponse : la ligne sélectionnée devient la réponse à la question n (un nouveau clic l'enlève)
-    f.querySelectorAll("[data-fm-rep]").forEach(b => { b.onmousedown = ev => ev.preventDefault();
-      b.onclick = () => {
-        const bl = dernierBloc && dernierBloc.isConnected ? dernierBloc : null, n = b.dataset.fmRep;
-        if (!bl){ f.dispatchEvent(new CustomEvent("fm-message", {detail: "Clique d'abord dans la ligne qui contient ta réponse, puis sur son numéro."})); return; }
-        if (bl.dataset.rep === n){ delete bl.dataset.rep; }
-        else { page.querySelectorAll(`.fm-bloc[data-rep="${n}"]`).forEach(x => delete x.dataset.rep); bl.dataset.rep = n; }
-        bl.classList.remove("rep-juste", "rep-faux");
-        f.querySelectorAll("[data-fm-rep]").forEach(x => x.classList.toggle("pris", !!page.querySelector(`.fm-bloc[data-rep="${x.dataset.fmRep}"]`)));
-        f.dispatchEvent(new CustomEvent("fm-reponses"));
-      }; });
-    f.querySelector("[data-fm-ajout]").onclick = () => { const r = +page.dataset.rangs + 8; page.dataset.rangs = r; page.style.height = r * FM_CASE + "px"; };
+        if (!mf){ const ls = lignes(), der = ls[ls.length - 1]; mf = der && !der.querySelector(".fm-champ").value ? preparer(der) : ajouter(); }
+        mf.focus(); setTimeout(() => mf.executeCommand(["insert", FM_OUTILS_SIMPLES[+b.dataset.fmOutil][1], {focus: true, selectionMode: "placeholder"}]), 40); }; });
+    f.querySelector("[data-fm-ajout]").onclick = () => ajouter().focus();
     const vider = f.querySelector("[data-fm-vider]"); let confirmer = false;
     vider.onclick = () => { if (!confirmer){ confirmer = true; vider.textContent = "Confirmer ?"; setTimeout(() => { confirmer = false; vider.textContent = "↺ Tout effacer"; }, 2500); return; }
-      confirmer = false; vider.textContent = "↺ Tout effacer"; blocs().forEach(b => b.remove()); dernier = dernierBloc = null; f.querySelectorAll("[data-fm-rep]").forEach(x => x.classList.remove("pris")); };
+      confirmer = false; vider.textContent = "↺ Tout effacer"; feuille.innerHTML = Array.from({length: 3}, () => fmLigne()).join(""); dernier = null; lignes().forEach(preparer); };
   }));
 }
 MODULES.splice(MODULES.findIndex(m => m.id === "fonction"), 0,
@@ -18425,19 +18433,18 @@ function lancerExoType(s, vals){
   const qs = s.questions.filter(q => String(q.q || "").trim());
   const lignes = feuilleDe(s) === "lignes";
   const att = qs.map(q => lignes ? null : attenduDe(q, vals));
-  const feuille = {kind: "module", type: "fiche-maths", titre: "Mon brouillon", consigne: "", lignes: "", vides: 22, outils: true, texte: true, reponses: qs.length};
+  const feuille = {kind: "module", type: "fiche-maths", titre: "Brouillon et calculatrice", consigne: "", lignes: "", vides: 6, outils: true, calcul: true};
   zone().innerHTML = entete(esc(nomMatiere(s.matiere) + " · Problème"), esc(nomExoType(s))) + `
-    <div class="exo-type-page">
+    <div class="exo-type-page${lignes ? "" : " et-calc"}${s.matiere === "maths" ? " et-maths" : ""}">
       ${htmlSavoir(s)}
-      <div class="et-enonce"><div class="rangee" style="justify-content:space-between"><span class="et-etiquette">${iconeExoType()}<span><b>Exercice</b><span class="doux"> · ${qs.length} question${qs.length > 1 ? "s" : ""}</span></span></span>
+      <div class="et-dispo"><div class="et-enonce${s.matiere === "maths" ? " papier-maths" : ""}"><div class="rangee" style="justify-content:space-between"><span class="et-etiquette">${iconeExoType()}<span><b>Exercice</b><span class="doux"> · ${qs.length} question${qs.length > 1 ? "s" : ""}</span></span></span>
         <button type="button" class="mini-btn" id="et-autres" title="Le même exercice avec d'autres valeurs (la feuille est effacée)">↻ Autres valeurs</button></div>
         <div class="et-texte">${esc(remplirTexte(s.enonce, vals)).replace(/\n/g, "<br>")}</div>
         ${htmlDocs(s.docs, vals)}
-        <ol class="et-consignes">${qs.map((q, i) => `<li data-i="${i}">${esc(remplirTexte(q.q, vals)).replace(/\n/g, "<br>")}${q.phrase !== false ? ` <span class="et-ph" title="La réponse doit être une phrase">phrase réponse</span>` : ""}${lignes ? "" : `<label class="et-rep-l"><span>Ta réponse</span><input type="text" class="et-rep" data-i="${i}" autocomplete="off" spellcheck="false" placeholder="${q.phrase !== false ? `Une phrase complète${q.unite ? ", avec l'unité (" + esc(q.unite) + ")" : ""}, terminée par un point.` : "Ton résultat"}"></label>`}<div class="et-corr" hidden></div></li>`).join("")}</ol></div>
+        <ol class="et-consignes">${qs.map((q, i) => `<li data-i="${i}">${esc(remplirTexte(q.q, vals)).replace(/\n/g, "<br>")}${q.phrase !== false ? ` <span class="et-ph" title="La réponse doit être une phrase">phrase réponse</span>` : ""}${lignes ? "" : `<label class="et-rep-l"><span>Ta réponse</span><input type="text" class="et-rep" data-i="${i}" autocomplete="off" spellcheck="false" placeholder="${q.phrase !== false ? `Ta phrase réponse${q.unite ? " (avec l'unité : " + esc(q.unite) + ")" : ""}` : "Ton résultat"}"></label>`}<div class="et-corr" hidden></div></li>`).join("")}</ol></div>
       ${lignes ? `<p class="et-mode-emploi">Rédige tes réponses sur la copie, comme sur une feuille de classe. Commence chaque réponse par le numéro de la question (<b>1.</b>, <b>2.</b>…) et réponds par des phrases complètes. Pour citer le texte, recopie-le exactement entre guillemets.</p>
-      <div class="et-feuille">${htmlCopie({titre: "Ma copie", lignes: Math.max(18, qs.length * 4 + 4)})}</div>`
-      : `<div class="et-etapes"><span><b>1</b>Lis l'énoncé et les documents.</span><span><b>2</b>Cherche sur le brouillon (calculs, schémas) si tu en as besoin.</span><span><b>3</b>Écris ta réponse dans la case sous chaque question${qs.some(q => q.phrase !== false) ? ", en phrase quand c'est demandé" : ""}.</span><span><b>4</b>Clique sur « Vérifier mes réponses ».</span></div>
-      <div class="et-feuille">${rendreModule(feuille)}</div>`}
+      <div class="et-feuille">${htmlCopie({titre: "Ma copie", lignes: Math.max(18, qs.length * 4 + 4)})}</div></div>`
+      : `<aside class="et-brouillon">${rendreModule(feuille)}</aside></div>`}
       <p class="statut" id="et-msg" role="status"></p>
       <div class="rangee"><button class="btn" type="button" id="et-verifier">Vérifier mes réponses</button><button class="btn sec" type="button" id="et-retour">Autres exercices</button></div>
       <div id="et-bilan"></div>
@@ -18505,7 +18512,29 @@ const dcNorm = t => Array.from(String(t || "")).map(c => { if (c === "’" || c 
 // recherche d'une alternative (radical ou expression) : début de mot obligatoire ; renvoie [début, fin] dans le texte
 const dcChercher = (n, alt) => { const out = []; const a = dcNorm(alt).trim(); if (!a) return out; let i = n.indexOf(a);
   while (i >= 0){ if (i === 0 || !/[a-z0-9]/.test(n[i - 1])){ let j = i + a.length; while (j < n.length && /[a-z0-9-]/.test(n[j])) j++; out.push([i, j]); } i = n.indexOf(a, i + 1); } return out; };
-const dcTrouve = (n, mots) => String(mots).split("|").flatMap(a => dcChercher(n, a));
+// Synonymes : une idée est reconnue même si l'élève emploie un autre mot que celui attendu
+const DC_SYNONYMES = [
+  ["soldat", "combattant|militaire|troupe|poilu|mobilise|armee"], ["usine", "industri|manufacture|production|fabriqu"], ["mort", "tue|victime|deces|perte|massacr|extermin"],
+  ["femme", "ouvriere|munitionnette|travailleuse"], ["propagande", "bourrage de crane|affiche|endoctrin|embrigad"], ["censure", "controle de la presse|information controlee"],
+  ["civil", "population|habitant|non-combattant"], ["allemagne", "allemand|reich|nazi"], ["urss", "sovieti|russie|union sovietique|bolchevi|communis"], ["etats-unis", "americain|usa|amerique"],
+  ["juif", "shoah|antisemit|genocide"], ["deport", "camp|extermin|convoi"], ["resistan", "maquis|clandestin|france libre|reseau"], ["collabor", "vichy|petain|occupant"],
+  ["coloni", "empire colonial|tirailleur|indigene|metropole"], ["independan", "decolonis|liberation nationale|autodetermin"], ["guerre froide", "bloc|rideau de fer|affrontement indirect"],
+  ["vote", "suffrage|election|electeur|scrutin"], ["president", "chef de l'etat|elysee"], ["constitution", "institution|loi fondamentale"], ["econom", "richesse|croissance|commerce|production"],
+  ["mobilis", "enrol|recrut|appel"], ["violence", "brutalit|horreur|massacr|terreur"], ["tranchee", "boue|front|no man's land"], ["armement", "arme|munition|obus|canon"],
+  ["totalitaire", "dictature|parti unique|culte du chef|terreur"], ["emprunt", "financ|dette|bon de la defense"], ["conquet", "invasion|annex|expansion|occup"],
+  ["europe", "europeen|cee|union europeenne|communaute"], ["paix", "reconciliation|cooperation|traite"], ["droit", "liberte|egalite|loi"]
+];
+const dcSynonymes = alt => { const a = dcNorm(alt).trim(); return DC_SYNONYMES.filter(([k]) => a.startsWith(k) || (k.startsWith(a) && a.length >= 4)).flatMap(([, v]) => v.split("|")); };
+// mots du texte (avec leur position), pour la recherche « floue » qui tolère une faute de frappe ou d'orthographe
+const dcMotsTexte = n => { if (dcMotsTexte.c && dcMotsTexte.c[0] === n) return dcMotsTexte.c[1]; const l = []; const re = /[a-z0-9][a-z0-9'-]*/g; let m; while ((m = re.exec(n))) l.push([m[0], m.index]); dcMotsTexte.c = [n, l]; return l; };
+const dcDistance = (a, b, max) => { if (Math.abs(a.length - b.length) > max) return max + 1; let p = Array.from({length: b.length + 1}, (_, i) => i);
+  for (let i = 1; i <= a.length; i++){ const c = [i]; let best = i; for (let j = 1; j <= b.length; j++){ c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); best = Math.min(best, c[j]); } if (best > max) return max + 1; p = c; } return p[b.length]; };
+const dcFlou = (n, alt) => { const a = dcNorm(alt).trim(); if (a.length < 5 || /\s/.test(a)) return []; const max = a.length >= 9 ? 2 : 1;
+  return dcMotsTexte(n).filter(([w]) => w.length >= a.length - 1 && dcDistance(a, w.slice(0, a.length), max) <= max).map(([w, i]) => [i, i + w.length]); };
+// recherche d'une idée : mot exact, puis synonymes, puis mot mal orthographié
+const dcTrouve = (n, mots) => { const alts = String(mots).split("|"), ex = alts.flatMap(a => dcChercher(n, a)); if (ex.length) return ex;
+  const sy = alts.flatMap(dcSynonymes).flatMap(a => dcChercher(n, a)); if (sy.length) return sy;
+  return alts.flatMap(a => dcFlou(n, a)); };
 const DC_CONN = {
   chronologie: ["tout d'abord", "d'abord", "dans un premier temps", "premierement", "en premier lieu", "ensuite", "puis", "dans un second temps", "dans un deuxieme temps", "dans un troisieme temps", "par la suite", "enfin", "des lors", "a partir de", "apres", "plus tard"],
   ajout: ["de plus", "en outre", "par ailleurs", "egalement", "de meme", "d'autre part", "d'une part", "non seulement"],
@@ -18923,8 +18952,15 @@ function ouvrirMethodeDc(retourId = null){
 /* ----- Analyse de la copie ----- */
 function analyserDeveloppement(s, brut){
   const texte = String(brut).replace(/\r/g, "").replace(/[ \t]+\n/g, "\n");
-  const paras = []; let pos = 0;
+  let paras = []; let pos = 0;
   texte.split("\n").forEach(l => { const d = texte.indexOf(l, pos); pos = d + l.length; if (l.trim()) paras.push({t: l, debut: d, fin: d + l.length}); });
+  // copie écrite d'un seul bloc : on retrouve les parties grâce aux connecteurs qui ouvrent une phrase (Tout d'abord, Ensuite, Enfin, En conclusion…)
+  let virtuels = false;
+  if (paras.length < 3 && nbMotsDc(texte) > 120){
+    const reDeb = /(?:^|[.!?…]\s+)((?:tout d'abord|d'abord|dans un premier temps|en premier lieu|premierement|ensuite|dans un (?:second|deuxieme) temps|puis|de plus|par ailleurs|enfin|dans un (?:troisieme|dernier) temps|en conclusion|pour conclure|en definitive|en somme|pour finir)\b)/g;
+    const nn = dcNorm(texte), coupes = [0]; let mm; while ((mm = reDeb.exec(nn))){ const k = mm.index + mm[0].length - mm[1].length; if (k - coupes[coupes.length - 1] > 80) coupes.push(k); }
+    if (coupes.length >= 3){ virtuels = true; paras = coupes.map((d, i) => { const f = i < coupes.length - 1 ? coupes[i + 1] : texte.length, t = texte.slice(d, f); const dd = d + (t.length - t.trimStart().length); return {t: texte.slice(dd, f).trimEnd(), debut: dd, fin: dd + texte.slice(dd, f).trimEnd().length}; }).filter(p => p.t.trim()); }
+  }
   const n = dcNorm(texte), mots = nbMotsDc(texte), np = paras.length;
   const marques = [];   // [début, fin, classe, info]
   const pn = paras.map(p => dcNorm(p.t));
@@ -18937,9 +18973,10 @@ function analyserDeveloppement(s, brut){
   // --- dates et chiffres
   const dates = []; const reDate = /\b(1[5-9]\d\d|20[0-2]\d)\b/g; let m;
   while ((m = reDate.exec(texte))){ dates.push(+m[1]); marques.push([m.index, m.index + 4, "dc-m-date", "Date"]); }
+  const re1418 = /\b14\s*-\s*18\b/g; while ((m = re1418.exec(texte))){ dates.push(1914, 1918); marques.push([m.index, m.index + m[0].length, "dc-m-date", "Date"]); }
   const datesAtt = s.dates.filter(d => dates.includes(d.an));
-  const acteurs = s.acteurs.filter(a => dcTrouve(n, a.split(" ").slice(-1)[0]).length);
-  acteurs.forEach(a => dcTrouve(n, a.split(" ").slice(-1)[0]).forEach(([x, y]) => marques.push([x, y, "dc-m-acteur", "Acteur"])));
+  const acteurs = s.acteurs.filter(a => dcChercher(n, a.split(" ").slice(-1)[0]).length || dcFlou(n, a.split(" ").slice(-1)[0]).length);
+  acteurs.forEach(a => { const nom = a.split(" ").slice(-1)[0], o = dcChercher(n, nom); (o.length ? o : dcFlou(n, nom)).forEach(([x, y]) => marques.push([x, y, "dc-m-acteur", "Acteur"])); });
   // --- idées attendues, partie par partie
   const idees = s.parties.map((p, ip) => p.idees.map(id => { const occ = dcTrouve(n, id.mots); occ.forEach(([x, y]) => marques.push([x, y, "dc-m-notion", "Notion : " + id.nom])); return {...id, ip, ok: occ.length > 0, occ}; }));
   const toutes = idees.flat(), couverture = toutes.filter(i => i.ok).length / toutes.length;
@@ -18951,15 +18988,18 @@ function analyserDeveloppement(s, brut){
   const connDebut = t => Object.entries(DC_CONN).some(([cat, ls]) => ["chronologie", "ajout", "opposition", "conclusion", "consequence"].includes(cat) && ls.some(c => debutPara(t).startsWith(dcNorm(c)) || new RegExp("^[^.]{0,25}\\b" + dcNorm(c).replace(/'/g, "'")).test(debutPara(t))));
   const critIntro = [
     {ok: !!intro && (/\b1[89]\d\d|20[0-2]\d\b/.test(intro) || idees.flat().some(i => dcTrouve(intro, i.mots).length)), t: "Présenter le sujet (contexte, dates, de quoi on parle)"},
-    {ok: !!intro && (intro.includes("?") || reprendPb(intro) >= 2 || /nous (allons|verrons|nous demanderons)|on (peut|va) se demander|il s'agit de/.test(intro)), t: "Poser la problématique"},
-    {ok: !!intro && ((intro.match(/\b(d'abord|tout d'abord|dans un premier temps|premiere partie|puis|ensuite|enfin|dans un second temps|dans un deuxieme temps)\b/g) || []).length >= 2 || /nous verrons|nous etudierons|nous analyserons|nous montrerons/.test(intro)), t: "Annoncer le plan"}];
+    {ok: !!intro && (intro.includes("?") || reprendPb(intro) >= 2 || /nous (allons|verrons|nous demanderons)|on (peut|va|pourrait) se demander|il (s'agit|faut se demander|convient de se demander)|la question (est|se pose)|(en quoi|comment|pourquoi|dans quelle mesure)\b/.test(intro)), t: "Poser la problématique"},
+    {ok: !!intro && ((intro.match(/\b(d'abord|tout d'abord|dans un premier temps|premiere partie|puis|ensuite|enfin|dans un second temps|dans un deuxieme temps|deuxieme partie|seconde partie|troisieme partie|pour commencer|pour finir)\b/g) || []).length >= 2 || /nous (verrons|etudierons|analyserons|montrerons|allons voir|allons etudier|expliquerons)|(plusieurs|trois|deux) (parties|temps|aspects)/.test(intro)), t: "Annoncer le plan"}];
   // chaque partie attendue doit avoir son paragraphe
-  const partieDe = dev.map(t => { const sc = s.parties.map(p => p.idees.filter(i => dcTrouve(t, i.mots).length).length); const best = Math.max(...sc); return best ? sc.indexOf(best) : -1; });
+  // on rattache chaque paragraphe à une partie : d'abord avec les mots exacts, puis (si rien) avec les synonymes et l'orthographe approchée
+  const partieDe = dev.map(t => { const exact = i => String(i.mots).split("|").some(a => dcChercher(t, a).length);
+    let sc = s.parties.map(p => p.idees.filter(exact).length); if (!Math.max(...sc)) sc = s.parties.map(p => p.idees.filter(i => dcTrouve(t, i.mots).length).length);
+    const best = Math.max(...sc); return best ? sc.indexOf(best) : -1; });
   const partiesTraitees = new Set(partieDe.filter(x => x >= 0));
   const devConn = dev.map(connDebut);
   const critConcl = [
-    {ok: !!concl && /^(en conclusion|pour conclure|en definitive|en somme|pour finir|finalement|ainsi|en resume|en bref|donc)/.test(concl.trim()), t: "Commencer par un connecteur de conclusion"},
-    {ok: !!concl && (reprendPb(concl) >= 2 || /\b(car|parce que|donc|ainsi)\b/.test(concl)), t: "Répondre clairement à la problématique"},
+    {ok: !!concl && /^(en conclusion|pour conclure|en definitive|en somme|pour finir|finalement|ainsi|en resume|en bref|donc|pour terminer|au final|c'est pourquoi|on peut donc)/.test(concl.trim()), t: "Commencer par un connecteur de conclusion"},
+    {ok: !!concl && (reprendPb(concl) >= 2 || /\b(car|parce que|donc|ainsi|c'est pourquoi|on peut (donc )?dire|nous avons (vu|montre))\b/.test(concl)), t: "Répondre clairement à la problématique"},
     {ok: !!concl && (/\?/.test(concl) || /aujourd'hui|plus tard|apres|ensuite|encore|annonce|ouvre/.test(concl)), t: "Ouvrir (suite des événements, lien avec aujourd'hui)"}];
   // --- expression
   const phrases = texte.split(/(?<=[.!?…])\s+/).filter(x => nbMotsDc(x) > 0), longues = phrases.filter(x => nbMotsDc(x) > 45);
@@ -18979,7 +19019,7 @@ function analyserDeveloppement(s, brut){
   const pIntro = critIntro.filter(c => c.ok).length;                                            // /3
   const ratioDates = Math.min(1, datesAtt.length / Math.min(3, s.dates.length)), precis = Math.min(1, (new Set(dates).size + acteurs.length) / 4);
   let pConn = 5 * Math.min(1, couverture / .7) + 1.5 * ratioDates + 1.5 * precis;                // /8
-  const pStruct = (np >= 4 ? 1 : np === 3 ? .6 : np === 2 ? .3 : 0) + 1.5 * (partiesTraitees.size / s.parties.length);   // /2,5
+  const pStruct = (virtuels ? .3 : np >= 4 ? 1 : np === 3 ? .6 : np === 2 ? .3 : 0) + 1.5 * (partiesTraitees.size / s.parties.length);   // /2,5
   const pLiens = (dev.length ? 1 * devConn.filter(Boolean).length / dev.length : 0) + 1.5 * Math.min(1, cats.size / 4);   // /2,5
   const pConcl = (critConcl[0].ok ? 1 : 0) + (critConcl[1].ok ? 1.5 : 0) + (critConcl[2].ok ? .5 : 0);   // /3
   const pExpr = Math.max(0, 1 - .5 * (familier.length > 0) - .25 * (longues.length > 0) - .25 * (je > 2));   // /1
@@ -18987,9 +19027,10 @@ function analyserDeveloppement(s, brut){
   const limites = [];
   if (mots < 120){ note = Math.min(note, 8); limites.push(`Ta copie est trop courte (${mots} mots) : la note est plafonnée à 8/20. Vise une vingtaine de lignes (220 à 350 mots).`); }
   else if (mots < 200){ note -= 1; limites.push(`Ta copie est un peu courte (${mots} mots) : −1 point. Vise une vingtaine de lignes (220 à 350 mots).`); }
+  if (virtuels) limites.push("Tu n'es pas allé à la ligne entre les parties : le correcteur a retrouvé ton plan grâce à tes connecteurs, mais pense à faire un paragraphe par partie.");
   if (couverture < .15){ note = Math.min(note, 6); limites.push("Ta copie semble hors sujet : très peu d'idées attendues ont été trouvées. Relis bien le sujet et la problématique."); }
   note = Math.max(0, Math.min(20, Math.round(note * 2) / 2));
-  return {note, mots, np, paras, intro: {pts: pIntro, crit: critIntro}, conn: {pts: pConn, couverture, idees, datesAtt, dates: [...new Set(dates)], acteurs},
+  return {note, mots, np, paras, virtuels, intro: {pts: pIntro, crit: critIntro}, conn: {pts: pConn, couverture, idees, datesAtt, dates: [...new Set(dates)], acteurs},
     struct: {pts: pStruct, partieDe, partiesTraitees, nbDev: dev.length}, liens: {pts: pLiens, cats, devConn, conns}, concl: {pts: pConcl, crit: critConcl},
     expr: {pts: pExpr, familier, longues, je}, fautes, marques, limites};
 }
@@ -19007,7 +19048,7 @@ function afficherCorrectionDc(s, r, tc, dejaRendu = false){
       {ok: r.conn.datesAtt.length >= Math.min(3, s.dates.length), t: r.conn.datesAtt.length ? `Dates repères : ${r.conn.datesAtt.map(d => `${d.an} (${esc(d.t)})`).join(", ")}` : "Aucune des dates clés du sujet", conseil: "Dates à connaître : " + s.dates.slice(0, 4).map(d => `${d.an} (${esc(d.t)})`).join(", ") + "."},
       {ok: r.conn.dates.length + r.conn.acteurs.length >= 4, t: `Exemples précis : ${r.conn.dates.length} date${r.conn.dates.length > 1 ? "s" : ""}, ${r.conn.acteurs.length} acteur${r.conn.acteurs.length > 1 ? "s" : ""}${r.conn.acteurs.length ? " (" + r.conn.acteurs.map(esc).join(", ") + ")" : ""}`, conseil: "Cite des acteurs : " + s.acteurs.slice(0, 4).map(esc).join(", ") + "."}]},
     {id: "struct", t: "Structure", max: 2.5, pts: r.struct.pts, ic: "③", items: [
-      {ok: r.np >= 4, t: r.np >= 4 ? "Des paragraphes bien séparés" : `Seulement ${r.np} paragraphe${r.np > 1 ? "s" : ""}`, conseil: "Va à la ligne pour l'introduction, pour chaque partie et pour la conclusion."},
+      {ok: r.np >= 4 && !r.virtuels, t: r.virtuels ? "Pas de retour à la ligne entre les parties" : r.np >= 4 ? "Des paragraphes bien séparés" : `Seulement ${r.np} paragraphe${r.np > 1 ? "s" : ""}`, conseil: "Va à la ligne pour l'introduction, pour chaque partie et pour la conclusion."},
       {ok: r.struct.partiesTraitees.size === s.parties.length, t: `${r.struct.partiesTraitees.size} partie${r.struct.partiesTraitees.size > 1 ? "s" : ""} sur ${s.parties.length} traitée${r.struct.partiesTraitees.size > 1 ? "s" : ""} dans un paragraphe à part`, conseil: "Parties attendues : " + s.parties.map(p => esc(p.titre)).join(" · ") + "."},
       ...(r.struct.partieDe.length > 1 && new Set(r.struct.partieDe.filter(x => x >= 0)).size < r.struct.partieDe.filter(x => x >= 0).length ? [{ok: false, t: "Deux paragraphes parlent de la même chose", conseil: "Regroupe-les, ou consacre le second à une autre partie du plan."}] : [])]},
     {id: "liens", t: "Connecteurs", max: 2.5, pts: r.liens.pts, ic: "④", items: [
@@ -21577,7 +21618,7 @@ function lancerQuiz(questions, ctx){
     zone().innerHTML = entete(esc(ctx.sur), esc(ctx.titre)) + (ctx.lecon ? htmlSavoir(ctx.lecon, savOuvert, q) : "") + `
       ${q.ctx || ctx.contexte || q.sujet ? `<details class="contexte" open><summary>Document et énoncé</summary>${q.ctxTitre ? `<p class="ctx-titre">${esc(q.ctxTitre)}</p>` : ""}${q.ctx || ctx.contexte ? `<p class="${String(q.ctx || ctx.contexte).length > 380 ? "ctx-long" : ""}">${esc(q.ctx || ctx.contexte)}</p>` : ""}${q.ctxFig ? figureHtml(q.ctxFig) : ""}
         ${q.sujet && SUJETS[q.sujet] ? `<p class="source-q">Source : ${esc(SUJETS[q.sujet].titre)}${q.src ? " · " + esc(q.src) : ""} — <a href="#" data-sujet-doc="${esc(q.sujet)}">Lire le sujet complet${q.sujet.startsWith("bia-") ? " et son corrigé" : ""}</a></p>` : ""}</details>` : ""}
-      <div class="bloc">
+      <div class="bloc${(ctx.lecon && ctx.lecon.matiere === "maths") || q.mat === "maths" ? " papier-maths" : ""}">
         <div class="rangee" style="justify-content:space-between">${dnb ? `<span class="rangee" style="gap:10px">${bandeauDnbQ(q)}<span class="mono">${esc(String(q.matiere || "").split(" · ").slice(1).join(" · "))}</span></span>` : `<span class="mono">${q.matiere ? esc(q.matiere) : "Question"}${NIVEAUX[q.n] ? ` · <span class="niveau">${NIVEAUX[q.n]}</span>` : ""}</span>`}<span class="rangee" style="gap:10px">${avecBrouillon(q, ctx) ? `<button type="button" class="btn-brouillon" id="ouvrir-brouillon" title="Ouvrir une page de brouillon pour poser tes calculs">✎ Brouillon</button>` : ""}<button type="button" class="prevenir" id="prevenir" title="Signaler un bug, une erreur ou un glitch">⚑ Prévenir</button><span class="mono">${i + 1} / ${questions.length}</span></span></div>
         <div class="avance"><i style="width:${i / questions.length * 100}%"></i></div>
         ${q.exemple ? `<div class="exemple-q"><span class="mono">Exemple</span><p>${esc(q.exemple)}</p></div>` : ""}
