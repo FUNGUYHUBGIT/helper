@@ -3611,7 +3611,7 @@ html[data-theme="clair"] body.ambiance-dc .lateral{--amb1:rgba(224,135,58,.16);-
 .mt-p2 p{font-size:14px;line-height:1.9}
 .mt-cible{position:relative;border-radius:4px;padding:0 2px;transition:background .3s}
 .mt-cible.on[data-k="theme"]{background:rgba(95,168,211,.35)}.mt-cible.on[data-k="bornes"]{background:rgba(216,155,26,.38)}.mt-cible.on[data-k="notion"]{background:rgba(63,179,107,.35)}
-.mt-cible.on::after{content:attr(data-l);position:absolute;left:50%;top:-15px;transform:translateX(-50%);font:700 .56rem var(--f-mono);text-transform:uppercase;letter-spacing:.06em;padding:1px 6px;border-radius:6px;background:#2a251d;color:#fff;white-space:nowrap;animation:mt-pop .35s ease}
+.mt-cible.on::before{content:attr(data-l);display:inline-block;margin-right:4px;vertical-align:2px;font:700 .52rem var(--f-mono);text-transform:uppercase;letter-spacing:.06em;padding:1px 5px;border-radius:5px;background:#2a251d;color:#fff;white-space:nowrap;animation:mt-pop2 .3s ease}
 @keyframes mt-pop{from{opacity:0;transform:translate(-50%,6px) scale(.8)}to{opacity:1;transform:translate(-50%,0)}}
 .mt-pb{margin-top:16px;padding:8px 12px;border-radius:9px;border:1.5px dashed #c9b99d;transition:border-color .3s,background .3s}
 .mt-pb.ok{border-style:solid;border-color:#e0873a;background:rgba(224,135,58,.1)}
@@ -3620,7 +3620,7 @@ html[data-theme="clair"] body.ambiance-dc .lateral{--amb1:rgba(224,135,58,.16);-
 @keyframes mt-clign{50%{opacity:0}}
 /* 3 et 4 : étiquettes qui se rangent */
 .mt-brouillon,.mt-tas{position:relative;height:150px;border-radius:10px;padding:10px 12px;background:#efe9dc;background-image:linear-gradient(rgba(70,110,190,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(70,110,190,.12) 1px,transparent 1px);background-size:14px 14px;box-shadow:0 10px 26px rgba(0,0,0,.3)}
-.mt-tas{height:128px}
+.mt-tas{height:160px}
 .mt-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:14px}
 .mt-col{display:flex;flex-direction:column;gap:5px;padding:7px 3px;min-width:0;border-radius:9px;background:var(--surface-2);border:1px solid var(--ligne);min-height:104px;transition:border-color .3s}
 .mt-col b{font-size:.68rem;text-align:center;color:#e0965a}
@@ -3734,6 +3734,15 @@ main.contenu:has(.mt-page){max-width:1480px}
 .dtc-texte{padding:16px 18px;border-radius:12px;border:1px solid var(--ligne);background:var(--surface);font-family:var(--f-texte,inherit);font-size:1.02rem;line-height:1.9;color:var(--texte);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .dtc-bas{margin-top:14px}
 .dtc .dcx-legende .dt-err,.dtc .dcx-legende .dt-bon{padding:0 4px}
+
+/* 2.74 : réglages des dictées plus compacts */
+.dx .dx-bloc{gap:9px;padding:10px 12px}
+.dx-reglage>.mono{width:72px}
+.dx-reglage .dx-cherche{flex:1;min-width:200px}
+.dx-reglage .dx-cherche input{padding:7px 10px 7px 34px;font-size:.86rem}.dx-reglage .dx-cherche svg{left:11px;width:15px;height:15px}
+.dx .dx-niveaux button{padding:5px 10px;font-size:.82rem}
+.dx .dx-themes{gap:5px}.dx .dx-themes button{padding:4px 10px 4px 5px;font-size:.8rem;gap:6px}.dx .dx-themes button i{width:18px;height:18px;font-size:.66rem}
+.dx .dx-regles-pp{padding:6px 12px;font-size:.88rem}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -8181,7 +8190,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.73";
+const VERSION_SITE = "2.74";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -16859,7 +16868,8 @@ function lancerDictee(opts = choixDictee, deja = null){
     const fr10 = n => String(n).replace(".", ","), q = note / 10, teinte = q >= .8 ? "bon" : q >= .5 ? "moyen" : "faible";
     const mention = note >= 9 ? "Excellente dictée" : note >= 7 ? "Bonne dictée" : note >= 5 ? "Dictée correcte, à consolider" : note >= 3 ? "Dictée fragile" : "À retravailler";
     const nbRef = motsRef.length, justes = motsRef.filter(x => !x.faute).length, R = 46, PER = 2 * Math.PI * R;
-    const fortsD = [...parTheme.filter(x => x.rates.length === 0).map(x => `${x.t.nom} : tout est juste (${x.n} / ${x.n})`),
+    const ecrite = nbRef && justes / nbRef >= .6;   // une copie presque vide n'a pas de points forts
+    const fortsD = !ecrite ? [] : [...parTheme.filter(x => x.rates.length === 0).map(x => `${x.t.nom} : tout est juste (${x.n} / ${x.n})`),
       ...["accent", "majuscule", "ponctuation", "accord", "conjugaison"].filter(k => !parNat[k]).map(k => ({accent: "Aucune faute d'accent", majuscule: "Majuscules bien placées", ponctuation: "Ponctuation respectée", accord: "Aucune faute d'accord", conjugaison: "Aucune faute de conjugaison"}[k]))].slice(0, 3);
     const conseilNat = {accent: "Vérifie les accents : é, è, ê… change le son du mot.", majuscule: "Majuscule au début de chaque phrase et aux noms propres.", conjugaison: "Cherche le sujet de chaque verbe pour choisir la bonne terminaison.", accord: "Accorde chaque adjectif et chaque participe avec le nom.", orthographe: "Apprends l'orthographe des mots ratés : relis-les dans le texte.", ponctuation: "Écoute bien : la voix dit chaque signe de ponctuation.", oubli: "Écoute chaque groupe en entier avant d'écrire, pour ne rien oublier.", ajout: "Relis ta copie : certains mots n'étaient pas dans le texte."};
     const aTrav = [...parTheme.filter(x => x.rates.length).slice(0, 2).map(x => `${x.t.nom} : ${x.n - x.rates.length} / ${x.n} justes`), ...Object.entries(parNat).sort((a, b) => b[1] - a[1]).map(([k]) => conseilNat[k]).filter(Boolean)].slice(0, 3);
@@ -16879,7 +16889,7 @@ function lancerDictee(opts = choixDictee, deja = null){
           <div class="dcx-chips"><span>${c.fautes.length} faute${c.fautes.length > 1 ? "s" : ""}</span><span>${nbRef ? Math.round(justes / nbRef * 100) : 0} % de mots justes</span><span>Niveau ${({facile: "facile", moyen: "moyen", difficile: "difficile"}[niveau])}</span>${gain ? `<span class="dtc-gain">+${gain} points</span>` : ""}</div>
           <p class="dtc-bareme">1 point par faute, ½ point pour une majuscule ou une ponctuation.</p></div>
         <div class="dcx-bilan2">
-          <div class="dcx-col ok"><span class="dcx-col-t">Points forts</span>${fortsD.map(t => `<p>${ic(true)}<span>${esc(t)}</span></p>`).join("") || `<p class="doux">Continue, ça va venir !</p>`}</div>
+          <div class="dcx-col ok"><span class="dcx-col-t">Points forts</span>${fortsD.map(t => `<p>${ic(true)}<span>${esc(t)}</span></p>`).join("") || `<p class="doux">${ecrite ? "Continue, ça va venir !" : "Écris toute la dictée pour voir tes points forts."}</p>`}</div>
           <div class="dcx-col ko"><span class="dcx-col-t">À travailler en priorité</span>${aTrav.map(t => `<p>${ic(false)}<span>${esc(t)}</span></p>`).join("") || `<p>${ic(true)}<span>Rien à signaler : bravo !</span></p>`}</div>
         </div>
       </div>
@@ -17403,6 +17413,7 @@ const REGLES_PP = `<details class="dx-regles-pp"><summary><span aria-hidden="tru
   <div><b>Employé seul</b><p>Comme un adjectif : il s'accorde avec le nom.</p><i>Des feuilles tomb<u>ées</u>, une ville détruit<u>e</u>.</i></div>
   <div><b>L'astuce</b><p>Remplace par un verbe du 3e groupe pour entendre la fin : <i>pris / prise</i>, <i>fait / faite</i>.</p><i>Il est fini → il est pris.</i></div></div></details>`;
 function sectionDictees(){
+  if (estTelephone()) return "";
   const th = themeDictee(choixDictee.cible), cible = th.idx, faites = (prog && prog.dicteesFaites) || {};
   const ls = cible ? dicteesVisibles().map(d => ({...d, _n: th.idx(String(d.texte).split(/\s+/)).length})).filter(d => d._n >= th.seuil).sort((a, b) => (b.cible === th.id) - (a.cible === th.id) || b._n - a._n) : dicteesVisibles();
   const ligne = d => {
@@ -17418,18 +17429,18 @@ function sectionDictees(){
   const reussie = d => faites[d.id] >= 8, ico = petiteIcone(iconeDictee());
   // rangées en cartes, comme les autres exercices : par thème ciblé, ou par sorte de texte
   const groupes = cible ? [["Dictées pour travailler : " + th.nom.toLowerCase(), ls]]
-    : [["Textes d'écrivains", ls.filter(d => d.auteur)], ["Textes écrits pour Helper", ls.filter(d => !d.auteur && d.helper)], ["Dictées de la classe", ls.filter(d => !d.auteur && !d.helper)]].filter(([, l]) => l.length);
+    : [["Toutes les dictées", ls]];
   return `<div class="exos-section dictees-section dx${estTelephone() ? " dt-tel" : ""}">
     <h3>${iconeDictee().replace('width="36" height="44"', 'width="20" height="25"')} Dictées</h3>
     <p class="doux">Lue à voix haute, groupe par groupe : tu écris sur une feuille, puis la correction souligne chaque faute et réécrit chaque ligne juste en dessous.</p>
     ${estTelephone() ? MSG_DICTEE_TEL : ""}
     <div class="dx-bloc">
-      <div class="dx-reglage"><span class="mono">Niveau</span><div class="dx-niveaux" id="dt-niv" role="group" aria-label="Niveau">${NIVEAUX_DICTEE.map(([v, t], k) => `<button type="button" data-v="${v}" aria-pressed="${choixDictee.niveau === v}">${barres(k + 1)}${t}</button>`).join("")}</div><small>${niv[2]}</small></div>
+      <div class="dx-reglage"><span class="mono">Niveau</span><div class="dx-niveaux" id="dt-niv" role="group" aria-label="Niveau" title="${esc(niv[2])}">${NIVEAUX_DICTEE.map(([v, t], k) => `<button type="button" data-v="${v}" aria-pressed="${choixDictee.niveau === v}">${barres(k + 1)}${t}</button>`).join("")}</div>
+        <div class="dx-cherche" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input type="search" id="dx-q" placeholder="Rechercher une dictée…" value="${esc(rechercheDictee)}" autocomplete="off" spellcheck="false" aria-label="Rechercher une dictée"></div></div>
       <div class="dx-reglage"><span class="mono">Travailler</span><div class="dx-themes" id="dt-cible" role="group" aria-label="Thème ciblé">${THEMES_DICTEE.map(t => `<button type="button" data-v="${t.id}" aria-pressed="${th.id === t.id}"><i aria-hidden="true">${t.ic}</i>${t.nom}</button>`).join("")}</div></div>
       ${th.regles ? th.regles() : ""}
-      <div class="dx-cherche" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input type="search" id="dx-q" placeholder="Rechercher une dictée : titre, auteur, mot du texte…" value="${esc(rechercheDictee)}" autocomplete="off" spellcheck="false" aria-label="Rechercher une dictée"></div>
     </div>
-    ${ls.length ? `<div class="exos-cats" id="dx-cats">${groupes.map(([t, l]) => casierExos("francais|dictees|" + (cible ? th.id : t), esc(t), {n: l.length, faits: l.filter(reussie).length, mot: "dictée", c: "#b06bff", ico}, `<div class="dx-liste">${l.map(ligne).join("")}</div>`, !!cible)).join("")}</div>
+    ${ls.length ? `<div class="exos-cats" id="dx-cats">${groupes.map(([t, l]) => casierExos("francais|dictees|" + (cible ? th.id : "toutes"), esc(t), {n: l.length, faits: l.filter(reussie).length, mot: "dictée", c: "#b06bff", ico}, `<div class="dx-liste">${l.map(ligne).join("")}</div>`, true)).join("")}</div>
       <div class="vide" id="dx-vide" hidden>Aucune dictée ne correspond à ta recherche.</div>` : `<div class="vide">Aucune dictée pour le moment.</div>`}
     <button type="button" class="dc-vers-methode dx-vers-dnb2" data-vers-dnb><span class="dc-vm-ic">${iconeDicteeDnb(22, 27)}</span><span><b>Dictées du brevet</b><small>Les vraies dictées des sujets officiels du DNB, lues comme le jour de l'examen.</small></span><svg class="dc-vm-fl" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
   </div>`;
@@ -17492,6 +17503,7 @@ const referenceDnb = d => `${d.dapres ? "D’après" : "Extrait de"} « ${d.oeuv
 let dicteeDnbChoisie = "";
 let ddOuvert = false;   // menu déroulant des dictées du brevet ouvert ?
 function blocDicteesDnb(){
+  if (estTelephone()) return "";
   const faites = (prog && prog.dicteesFaites) || {};
   const mots = x => x.texte.split(/\s+/).filter(w => /\w/.test(w)).length;
   const barres = k => `<span class="dx-barres" aria-hidden="true">${[1, 2, 3].map(i => `<i class="${i <= k ? "on" : ""}"></i>`).join("")}</span>`;
@@ -17503,13 +17515,13 @@ function blocDicteesDnb(){
       <span class="dx-go">${n === undefined ? "Commencer" : "Refaire"}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span></button>`; };
   const ls = DICTEES_DNB.slice().sort((a, b) => b.an - a.an || String(a.session).localeCompare(String(b.session)));
   // une carte par période, comme les autres exercices
-  const periodes = [[2023, 9999, "Sujets de 2023 à aujourd'hui"], [2020, 2022, "Sujets de 2020 à 2022"], [0, 2019, "Sujets jusqu'à 2019"]].map(([a, b, t]) => [t, ls.filter(x => x.an >= a && x.an <= b)]).filter(([, l]) => l.length);
+  const periodes = [["Toutes les dictées du brevet", ls]];
   return `<div class="dx bleu exos-section${estTelephone() ? " dt-tel" : ""}" id="bloc-dictees-dnb">
     <h3>${iconeDicteeDnb(20, 25)} Dictées du brevet</h3>
     <p class="doux">Les vraies dictées des sujets de français du DNB, lues à voix haute comme le jour de l'examen, avec les mots écrits au tableau.</p>
     ${estTelephone() ? MSG_DICTEE_TEL : ""}
     <div class="dx-bloc"><div class="dx-reglage"><span class="mono">Niveau</span><div class="dx-niveaux" id="dd-niv" role="group" aria-label="Niveau">${NIVEAUX_DICTEE.map(([v, t], k) => `<button type="button" data-v="${v}" aria-pressed="${choixDictee.niveau === v}">${barres(k + 1)}${t}</button>`).join("")}</div><small>${niv[2]}</small></div></div>
-    <div class="exos-cats">${periodes.map(([t, l], i) => casierExos("brevet|dictees|" + t, esc(t), {n: l.length, faits: l.filter(x => faites[x.id] >= 8).length, mot: "dictée", c: "#3d7bff", ico: iconeDicteeDnb(21, 26)}, `<div class="dx-liste">${l.map(ligne).join("")}</div>`, i === 0)).join("")}</div>
+    <div class="exos-cats">${periodes.map(([t, l], i) => casierExos("brevet|dictees|" + t, esc(t), {n: l.length, faits: l.filter(x => faites[x.id] >= 8).length, mot: "dictée", c: "#3d7bff", ico: iconeDicteeDnb(21, 26)}, `<div class="dx-liste">${l.map(ligne).join("")}</div>`, true)).join("")}</div>
   </div>`;
 }
 function brancherDicteesDnb(redessiner){
@@ -18612,7 +18624,7 @@ const ANIMS_METHODE = [
     sc.innerHTML = `<div class="mt-brouillon"><span class="mt-mono">Brouillon</span></div><div class="mt-cols">${cols.map(([c, ls]) => `<div class="mt-col"><b>${c}</b>${ls.map(w => `<span class="mt-place" data-w="${w}">${w}</span>`).join("")}</div>`).join("")}</div>`;
     const br = sc.querySelector(".mt-brouillon"), rs = sc.getBoundingClientRect(), rb = br.getBoundingClientRect(), mots = cols.flatMap(([, ls]) => ls).sort(() => Math.random() - .5);
     const ets = mots.map((w, i) => { const e = document.createElement("span"); e.className = "mt-etiq"; e.textContent = w;
-      e.style.left = (rb.left - rs.left + 14 + (i % 3) * ((rb.width - 110) / 2) + Math.random() * 20) + "px"; e.style.top = (rb.top - rs.top + 34 + Math.floor(i / 3) * 34 + Math.random() * 8) + "px";
+      e.style.left = (rb.left - rs.left + 12 + (i % 4) * ((rb.width - 104) / 3) + Math.random() * 8) + "px"; e.style.top = (rb.top - rs.top + 30 + Math.floor(i / 4) * 36 + Math.random() * 6) + "px";
       e.style.setProperty("--r", (Math.random() * 14 - 7).toFixed(1) + "deg"); sc.appendChild(e); return e; });
     for (const e of ets){ if (!vivant()) return; e.classList.add("vue"); await pauseMt(170); }
     await pauseMt(700);
@@ -18623,7 +18635,7 @@ const ANIMS_METHODE = [
     sc.innerHTML = `<div class="mt-tas"><span class="mt-mono">Mes idées</span></div><div class="mt-parties">${parts.map(([n, t, ls]) => `<div class="mt-partie"><b><i>${n}</i>${t}</b><div>${ls.map(w => `<span class="mt-place" data-w="${w}">${w}</span>`).join("")}</div></div>`).join("")}</div>`;
     const tas = sc.querySelector(".mt-tas"), rs = sc.getBoundingClientRect(), rt = tas.getBoundingClientRect(), ids = parts.flatMap(([, , ls]) => ls).sort(() => Math.random() - .5);
     const ets = ids.map((w, i) => { const e = document.createElement("span"); e.className = "mt-etiq vue idee"; e.textContent = w;
-      e.style.left = (rt.left - rs.left + 12 + (i % 3) * ((rt.width - 120) / 2)) + "px"; e.style.top = (rt.top - rs.top + 30 + Math.floor(i / 3) * 30) + "px"; e.style.setProperty("--r", (Math.random() * 10 - 5).toFixed(1) + "deg"); sc.appendChild(e); return e; });
+      e.style.left = (rt.left - rs.left + 12 + (i % 2) * (rt.width / 2 - 4)) + "px"; e.style.top = (rt.top - rs.top + 28 + Math.floor(i / 2) * 26) + "px"; e.style.setProperty("--r", (Math.random() * 10 - 5).toFixed(1) + "deg"); sc.appendChild(e); return e; });
     await pauseMt(900);
     for (const e of ets){ if (!vivant()) return; const pl = sc.querySelector(`.mt-place[data-w="${e.textContent}"]`); volerVers(sc, e, pl); pl.closest(".mt-partie").classList.add("vise"); await pauseMt(420); pl.closest(".mt-partie").classList.remove("vise"); }
     await pauseMt(400); sc.querySelectorAll(".mt-partie").forEach((p, i) => setTimeout(() => p.classList.add("ok"), i * 250)); }},
