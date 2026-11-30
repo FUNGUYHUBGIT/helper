@@ -3715,6 +3715,25 @@ main.contenu:has(.mt-page){max-width:1480px}
 .dx-vers-dnb2 .dc-vm-ic{background:color-mix(in srgb,#3d7bff 18%,transparent)}.dx-vers-dnb2 .dc-vm-fl{stroke:#6aa4ff}
 #bloc-dictees-dnb>h3{display:flex;align-items:center;gap:10px;margin:0 0 2px;font-size:1.12rem}
 #bloc-dictees-dnb>p.doux{margin:0 0 10px;font-size:.86rem}
+
+/* ===== 2.73 : correction des dictées, comme celle du développement construit ===== */
+.dtc{margin-top:6px}
+.dtc .dcx-hero{--acc:var(--accent)}
+.dtc-bareme{margin:8px 0 0;font-size:.78rem;color:var(--doux)}
+.dtc-gain{border-color:color-mix(in srgb,#4ccb66 50%,var(--ligne))!important;color:#4ccb66}
+.dtc-copie{display:flex;flex-direction:column;gap:2px;padding:6px 0}
+.dtc-l{position:relative;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:8px 12px;border-radius:10px}
+.dtc-l:nth-child(odd){background:color-mix(in srgb,var(--texte) 3%,transparent)}
+.dtc-n{font:600 .72rem var(--f-mono);color:var(--doux);padding-top:5px;text-align:right}
+.dtc-txt p{margin:0;line-height:1.8}
+.dtc-ecrit{font-size:1.02rem}
+.dtc-juste{font-size:.92rem;color:var(--doux)}.dtc-juste .dt-bon{font-weight:600}
+.dtc-f{font:inherit;color:inherit;background:none;border:0;padding:0 1px;cursor:pointer;border-radius:4px}
+.dtc-f:hover,.dtc-f.actif{background:color-mix(in srgb,#ff6b6b 18%,transparent)}
+.dtc-bulle{position:absolute;z-index:8;max-width:320px;padding:7px 11px;border-radius:10px;background:var(--surface-2);border:1px solid color-mix(in srgb,var(--accent) 50%,var(--ligne));box-shadow:0 10px 26px rgba(0,0,0,.45);font-size:.85rem;animation:mt-pop2 .18s ease}
+.dtc-texte{padding:16px 18px;border-radius:12px;border:1px solid var(--ligne);background:var(--surface);font-family:var(--f-texte,inherit);font-size:1.02rem;line-height:1.9;color:var(--texte);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.dtc-bas{margin-top:14px}
+.dtc .dcx-legende .dt-err,.dtc .dcx-legende .dt-bon{padding:0 4px}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -8162,7 +8181,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.72";
+const VERSION_SITE = "2.73";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -16835,16 +16854,54 @@ function lancerDictee(opts = choixDictee, deja = null){
     if (prog && !opts.essai){ prog.dictees = prog.dictees || {}; const avant = prog.dictees[cle];
       if (avant === undefined || note > avant){ gain = Math.round((note - (avant || 0)) * 2); prog.dictees[cle] = note; prog.points += gain; sauver(); } }
     $("#dt-corriger").disabled = true;
-    $("#dt-bilan").innerHTML = `<div class="bloc accent"><div class="score">${c.fautes.length}<small> faute${c.fautes.length > 1 ? "s" : ""}</small></div>
-      <p>${c.fautes.length ? Object.entries(parNat).map(([k, n]) => `<span class="dt-pastille dt-${k}">${NOMS_FAUTES[k]} : ${n}</span>`).join(" ") : "Aucune faute, bravo !"}</p>
-      <p>Note : <b>${note % 1 ? String(note).replace(".", ",") : note} / 10</b> (1 point par faute, ½ point pour une majuscule ou une ponctuation). ${gain ? `<strong>+${gain} points.</strong>` : ""}</p>
-      ${parTheme.length ? `<div class="dx-themes-bilan"><span class="mono">Bilan par thème</span>${parTheme.map(({t, n, rates}) => { const q = (n - rates.length) / n;
-        return `<div class="dx-tb${t.id === idCible ? " cible" : ""} ${q >= .9 ? "bon" : q >= .7 ? "moyen" : "faible"}"><span class="dx-tb-n"><i aria-hidden="true">${t.ic}</i>${esc(t.nom)}${t.id === idCible ? " <small>thème ciblé</small>" : ""}</span><span class="dx-tb-barre"><i style="width:${Math.round(q * 100)}%"></i></span><b>${n - rates.length} / ${n}</b>
-          ${rates.length ? `<span class="dx-tb-rates">À revoir : ${[...new Set(rates)].slice(0, 10).map(x => `<span class="dt-bon">${esc(x)}</span>`).join(", ")}</span>` : ""}</div>`; }).join("")}</div>` : ""}
-      <p class="doux">Sur ta copie : les fautes sont soulignées (survole un mot pour voir la bonne forme), les accents manquants sont ajoutés en couleur et chaque ligne est réécrite juste en dessous.</p>
-      ${ref ? `<p class="dt-ref">📖 ${esc(ref)}</p>` : ""}
-      <details ${ref ? "open" : ""}><summary>Le texte de la dictée</summary><p class="cp-ecrit dt-texte">${esc(d.texte).replace(/\n/g, "<br>")}</p></details>
-      <div class="rangee">${opts.essai ? "" : `<button class="btn" type="button" id="dt-encore">↻ Choisir une autre dictée</button>`}</div></div>`;
+    // ----- correction présentée comme celle du développement construit : note, points forts, onglets
+    zone().querySelector(".dt-ruban-ancre")?.remove();   // la dictée est finie : plus besoin du ruban de commandes
+    const fr10 = n => String(n).replace(".", ","), q = note / 10, teinte = q >= .8 ? "bon" : q >= .5 ? "moyen" : "faible";
+    const mention = note >= 9 ? "Excellente dictée" : note >= 7 ? "Bonne dictée" : note >= 5 ? "Dictée correcte, à consolider" : note >= 3 ? "Dictée fragile" : "À retravailler";
+    const nbRef = motsRef.length, justes = motsRef.filter(x => !x.faute).length, R = 46, PER = 2 * Math.PI * R;
+    const fortsD = [...parTheme.filter(x => x.rates.length === 0).map(x => `${x.t.nom} : tout est juste (${x.n} / ${x.n})`),
+      ...["accent", "majuscule", "ponctuation", "accord", "conjugaison"].filter(k => !parNat[k]).map(k => ({accent: "Aucune faute d'accent", majuscule: "Majuscules bien placées", ponctuation: "Ponctuation respectée", accord: "Aucune faute d'accord", conjugaison: "Aucune faute de conjugaison"}[k]))].slice(0, 3);
+    const conseilNat = {accent: "Vérifie les accents : é, è, ê… change le son du mot.", majuscule: "Majuscule au début de chaque phrase et aux noms propres.", conjugaison: "Cherche le sujet de chaque verbe pour choisir la bonne terminaison.", accord: "Accorde chaque adjectif et chaque participe avec le nom.", orthographe: "Apprends l'orthographe des mots ratés : relis-les dans le texte.", ponctuation: "Écoute bien : la voix dit chaque signe de ponctuation.", oubli: "Écoute chaque groupe en entier avant d'écrire, pour ne rien oublier.", ajout: "Relis ta copie : certains mots n'étaient pas dans le texte."};
+    const aTrav = [...parTheme.filter(x => x.rates.length).slice(0, 2).map(x => `${x.t.nom} : ${x.n - x.rates.length} / ${x.n} justes`), ...Object.entries(parNat).sort((a, b) => b[1] - a[1]).map(([k]) => conseilNat[k]).filter(Boolean)].slice(0, 3);
+    const ic = ok => ok ? `<span class="dcx-i ok"><svg viewBox="0 0 16 16"><path d="M4 8.5l2.6 2.5L12 5.5"/></svg></span>` : `<span class="dcx-i ko"><svg viewBox="0 0 16 16"><path d="M5 5l6 6M11 5l-6 6"/></svg></span>`;
+    // ma copie corrigée : chaque faute est un bouton ; un clic montre ce qu'il fallait écrire
+    const infoF = m => m.nat === "oubli" ? `Mot oublié : « ${m.r} »` : `${NOMS_FAUTES[m.nat] || "Faute"} : tu as écrit « ${m.t} »${m.r ? `, il fallait « ${m.r} »` : ""}`;
+    const lignesCorr = c.parLigne.map((L, k) => L.mots.length ? `<div class="dtc-l"><span class="dtc-n">${k + 1}</span><div class="dtc-txt">
+      <p class="dtc-ecrit">${collerPonct(L.mots.map(m => m.nat === "oubli" ? `<button type="button" class="dtc-f dt-err dt-oubli" data-info="${esc(infoF(m))}">‸</button>`
+        : m.nat ? `<button type="button" class="dtc-f dt-err dt-${m.nat}" data-info="${esc(infoF(m))}">${m.nat === "accent" ? motCorrige(m.t, m.r) : esc(m.t)}</button>` : `<span>${esc(m.t)}</span>`).join(" "))}</p>
+      <p class="dtc-juste">${collerPonct(L.corr.map(x => x.faute ? `<span class="dt-bon">${esc(x.t)}</span>` : `<span>${esc(x.t)}</span>`).join(" "))}</p></div></div>` : "").join("");
+    const listeFautes = Object.entries(parNat).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<p class="dc-ortho-t">${NOMS_FAUTES[k] || k} · ${n}</p><div class="dcx-fautes">${c.fautes.filter(f => f.nat === k).slice(0, 60).map(f => `<div class="dcx-faute">${f.e ? `<s>${esc(f.e)}</s>` : `<span class="doux">oublié</span>`}<span class="dcx-fl">→</span><span class="dcx-sugg">${f.r ? esc(f.r) : `<span class="doux">à enlever</span>`}</span></div>`).join("")}</div>`).join("");
+    const ongletD = "copie";
+    $("#dt-bilan").innerHTML = `<div class="dcx dtc">
+      <div class="dcx-hero ${teinte}">
+        <div class="dcx-anneau"><svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="${R}" class="fond"/><circle cx="55" cy="55" r="${R}" class="val" stroke-dasharray="${(PER * q).toFixed(1)} ${PER.toFixed(1)}"/></svg><div class="dcx-note${fr10(note).length > 2 ? " long" : ""}"><b>${fr10(note)}</b><small>sur 10</small></div></div>
+        <div class="dcx-hero-txt"><span class="mono">Correction de ta dictée</span><h3>${mention}</h3>
+          <div class="dcx-chips"><span>${c.fautes.length} faute${c.fautes.length > 1 ? "s" : ""}</span><span>${nbRef ? Math.round(justes / nbRef * 100) : 0} % de mots justes</span><span>Niveau ${({facile: "facile", moyen: "moyen", difficile: "difficile"}[niveau])}</span>${gain ? `<span class="dtc-gain">+${gain} points</span>` : ""}</div>
+          <p class="dtc-bareme">1 point par faute, ½ point pour une majuscule ou une ponctuation.</p></div>
+        <div class="dcx-bilan2">
+          <div class="dcx-col ok"><span class="dcx-col-t">Points forts</span>${fortsD.map(t => `<p>${ic(true)}<span>${esc(t)}</span></p>`).join("") || `<p class="doux">Continue, ça va venir !</p>`}</div>
+          <div class="dcx-col ko"><span class="dcx-col-t">À travailler en priorité</span>${aTrav.map(t => `<p>${ic(false)}<span>${esc(t)}</span></p>`).join("") || `<p>${ic(true)}<span>Rien à signaler : bravo !</span></p>`}</div>
+        </div>
+      </div>
+      <div class="dcx-onglets" role="tablist">${[["copie", "Ma copie corrigée"], ["fautes", `Fautes${c.fautes.length ? ` <span class="dcx-nb">${c.fautes.length}</span>` : ""}`], ...(parTheme.length ? [["themes", "Bilan par thème"]] : []), ["texte", "Le texte de la dictée"]].map(([k, t]) => `<button type="button" role="tab" data-dtc="${k}" aria-selected="${k === ongletD}">${t}</button>`).join("")}</div>
+      <div class="dcx-pan" data-dpan="copie">
+        <div class="dcx-legende"><span class="dt-err dt-orthographe">faute</span><span class="dt-bon">correction</span><small class="doux">Clique sur une faute pour voir ce qu'il fallait écrire. Sous chaque ligne : la ligne corrigée.</small></div>
+        ${lignesCorr ? `<div class="dtc-copie">${lignesCorr}</div>` : `<div class="dcx-vide">Ta copie est vide.</div>`}
+      </div>
+      <div class="dcx-pan" data-dpan="fautes" hidden>${c.fautes.length ? listeFautes : `<div class="dcx-vide">${ic(true)} Aucune faute, bravo !</div>`}</div>
+      ${parTheme.length ? `<div class="dcx-pan" data-dpan="themes" hidden><div class="dx-themes-bilan">${parTheme.map(({t, n, rates}) => { const qq = (n - rates.length) / n;
+        return `<div class="dx-tb${t.id === idCible ? " cible" : ""} ${qq >= .9 ? "bon" : qq >= .7 ? "moyen" : "faible"}"><span class="dx-tb-n"><i aria-hidden="true">${t.ic}</i>${esc(t.nom)}${t.id === idCible ? " <small>thème ciblé</small>" : ""}</span><span class="dx-tb-barre"><i style="width:${Math.round(qq * 100)}%"></i></span><b>${n - rates.length} / ${n}</b>
+          ${rates.length ? `<span class="dx-tb-rates">À revoir : ${[...new Set(rates)].slice(0, 12).map(x => `<span class="dt-bon">${esc(x)}</span>`).join(", ")}</span>` : ""}</div>`; }).join("")}</div></div>` : ""}
+      <div class="dcx-pan" data-dpan="texte" hidden><div class="dtc-texte">${esc(d.texte).replace(/\n/g, "<br>")}</div>${ref ? `<p class="dt-ref">📖 ${esc(ref)}</p>` : ""}</div>
+      <div class="rangee dtc-bas">${opts.essai ? "" : `<button class="btn" type="button" id="dt-encore">↻ Une autre dictée</button>`}<button class="btn sec" type="button" id="dt-fin-retour">Autres exercices</button></div>
+    </div>`;
+    const bz = $("#dt-bilan");
+    bz.querySelectorAll("[data-dtc]").forEach(b => b.onclick = () => { bz.querySelectorAll("[data-dtc]").forEach(x => x.setAttribute("aria-selected", x === b)); bz.querySelectorAll("[data-dpan]").forEach(p => p.hidden = p.dataset.dpan !== b.dataset.dtc); bz.querySelector(".dtc-bulle")?.remove(); });
+    bz.querySelectorAll(".dtc-f").forEach(f => f.onclick = () => { bz.querySelector(".dtc-bulle")?.remove(); bz.querySelectorAll(".dtc-f.actif").forEach(x => x.classList.remove("actif"));
+      const bu = document.createElement("div"); bu.className = "dtc-bulle"; bu.textContent = f.dataset.info; f.classList.add("actif");
+      const l = f.closest(".dtc-l"); l.appendChild(bu); const rl = l.getBoundingClientRect(), rf = f.getBoundingClientRect();
+      bu.style.left = Math.max(0, Math.min(rl.width - bu.offsetWidth, rf.left - rl.left + rf.width / 2 - bu.offsetWidth / 2)) + "px"; bu.style.top = (rf.bottom - rl.top + 6) + "px"; });
+    $("#dt-fin-retour").onclick = () => $("#dt-retour").disabled ? (d.dnb ? (choixBrevet.ex = "dnb", changerVue("brevet")) : changerVue("exos")) : $("#dt-retour").click();
     if ($("#dt-encore")) $("#dt-encore").onclick = suivante;
     const pageDt = zone().querySelector(".dictee-page");
     verrouillerExo(pageDt, $("#dt-bilan"), {titre: "Dictée terminée", texte: `Ta dictée a été corrigée : ${c.fautes.length} faute${c.fautes.length > 1 ? "s" : ""}, ${String(note).replace(".", ",")}/10. Ta copie ne peut plus être modifiée.`,
