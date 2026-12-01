@@ -3946,6 +3946,77 @@ html[data-theme="clair"] .cb-meth-go{color:#23864a}
 @keyframes mc-ecrit{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
 @media (prefers-reduced-motion:reduce){.mc-l.vu{animation:none}}
 /* @@CSS-CIBLES-FIN */
+/* ===== Actualité · Monde (2.89) ===== */
+.mo-page{display:flex;flex-direction:column;gap:18px;max-width:1100px}
+.mo-robot{display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:14px;border:1px solid var(--ligne);background:var(--surface)}
+.mo-point{flex:none;width:10px;height:10px;border-radius:50%;background:#3fb36b;box-shadow:0 0 0 0 rgba(63,179,107,.6);animation:mo-pouls 2.2s infinite}
+@keyframes mo-pouls{0%{box-shadow:0 0 0 0 rgba(63,179,107,.55)}70%{box-shadow:0 0 0 9px rgba(63,179,107,0)}100%{box-shadow:0 0 0 0 rgba(63,179,107,0)}}
+.mo-robot-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;font-size:.9rem}.mo-robot-txt small{color:var(--doux);font-size:.8rem}
+.mo-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:-8px}
+.mo-info p{margin:0;padding:12px 14px;border-radius:12px;background:var(--surface);border:1px solid var(--ligne);font-size:.86rem;line-height:1.5}
+.mo-rubs{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:2px;margin:0 -2px;-webkit-overflow-scrolling:touch}.mo-rubs::-webkit-scrollbar{display:none}
+.mo-rubs button{--c:var(--accent);flex:none;display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;border:1px solid var(--ligne);background:var(--surface);color:var(--texte);font:inherit;font-size:.86rem;cursor:pointer;white-space:nowrap}
+.mo-rubs button .nb{font-size:.72rem;color:var(--doux);font-family:var(--f-mono)}
+.mo-rubs button[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 18%,var(--surface));box-shadow:inset 0 0 0 1px var(--c)}
+/* carte */
+.mo-carte{--c:var(--accent);display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:18px;padding:14px;border-radius:18px;border:1px solid var(--ligne);background:var(--surface);transition:border-color .2s,box-shadow .2s}
+.mo-carte:hover{border-color:color-mix(in srgb,var(--c) 50%,var(--ligne));box-shadow:0 10px 28px rgba(0,0,0,.22)}
+.mo-vis,.mo-titre-l{color:inherit;text-decoration:none;display:block;min-width:0}
+.mo-vis:focus-visible,.mo-titre-l:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:12px}
+.mo-apercu{display:flex;flex-direction:column;border-radius:12px;overflow:hidden;border:1px solid color-mix(in srgb,var(--texte) 16%,transparent);background:#0f0f13;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.mo-barre{display:flex;align-items:center;gap:8px;padding:6px 9px;background:color-mix(in srgb,var(--texte) 9%,#16161c)}
+.mo-pts{display:flex;gap:4px}.mo-pts i{width:7px;height:7px;border-radius:50%;background:#ff5f57}.mo-pts i:nth-child(2){background:#febc2e}.mo-pts i:nth-child(3){background:#28c840}
+.mo-adr{flex:1;min-width:0;display:flex;align-items:center;gap:5px;padding:3px 9px;border-radius:7px;background:rgba(0,0,0,.35);font-size:.72rem;color:#d7d7de;white-space:nowrap;overflow:hidden}
+.mo-adr b{font-weight:700;color:#fff}.mo-adr em{font-style:normal;opacity:.55;overflow:hidden;text-overflow:ellipsis}
+.mo-cad{flex:none;width:10px;height:10px;fill:#9fe0b0;stroke:#9fe0b0;stroke-width:1.6}
+.mo-ecran{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#14141a}
+.mo-ecran .monde-img,.mo-ecran .mo-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.mo-carte:hover .mo-ecran .mo-photo,.mo-carte:hover .mo-ecran.sans-photo .monde-img{transform:scale(1.04)}
+.mo-txt{display:flex;flex-direction:column;gap:8px;min-width:0}
+.mo-source{display:flex;align-items:center;gap:9px;min-width:0}
+.mo-fav{position:relative;flex:none;width:30px;height:30px;border-radius:8px;overflow:hidden;display:grid;place-items:center;background:hsl(var(--h) 45% 38%);color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
+.mo-fav b{font-size:.9rem}.mo-fav img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff}
+.mo-adr .mo-fav{width:14px;height:14px;border-radius:3px}.mo-adr .mo-fav b{font-size:.55rem}
+.mo-src-nom{display:flex;flex-direction:column;min-width:0;line-height:1.2}.mo-src-nom b{font-size:.95rem}.mo-src-nom small{color:var(--doux);font-size:.74rem;font-family:var(--f-mono);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mo-temps{margin-left:auto;flex:none;font-size:.78rem;color:var(--doux)}
+.mo-titre{margin:0;font-size:1.08rem;line-height:1.35;font-weight:700}
+.mo-titre-l:hover .mo-titre{color:var(--accent)}
+.mo-extrait{margin:0;padding-left:11px;border-left:3px solid color-mix(in srgb,var(--c) 60%,transparent);color:var(--doux);font-size:.88rem;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mo-pied{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.78rem}
+.mo-rub{padding:2px 9px;border-radius:999px;background:color-mix(in srgb,var(--c) 20%,transparent);color:color-mix(in srgb,var(--c) 70%,var(--texte));font-weight:700}
+.mo-aussi{color:var(--doux)}.mo-aussi a{color:inherit;text-decoration:underline;text-underline-offset:2px}.mo-aussi a:hover{color:var(--accent)}
+.mo-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:auto}
+.mo-lire{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:10px;background:var(--accent);color:#1b1405;font-weight:700;font-size:.85rem;text-decoration:none}
+.mo-lire:hover{filter:brightness(1.08)}
+.mo-prev{opacity:.75}
+/* à la une */
+.mo-une{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);padding:18px;gap:22px;border-color:color-mix(in srgb,var(--accent) 40%,var(--ligne));background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 9%,var(--surface)),var(--surface) 60%)}
+.mo-une .mo-titre{font-size:1.45rem;line-height:1.25}
+.mo-une .mo-extrait{-webkit-line-clamp:5;font-size:.95rem}
+.mo-badge-une{align-self:flex-start;padding:3px 10px;border-radius:999px;background:var(--accent);color:#1b1405;font:800 .68rem var(--f-mono);text-transform:uppercase;letter-spacing:.08em}
+/* jours */
+.mo-jour{display:flex;flex-direction:column;gap:12px}
+.mo-jour h3{display:flex;align-items:baseline;gap:10px;margin:6px 0 0;font-size:1.05rem}
+.mo-jour h3::after{content:"";flex:1;height:1px;background:var(--ligne)}
+.mo-jour h3 small{order:2;color:var(--doux);font-size:.78rem;font-weight:400}
+.mo-liste{display:flex;flex-direction:column;gap:12px}
+.mo-plus{display:flex;justify-content:center}
+html[data-theme="clair"] .mo-apercu{background:#fff}html[data-theme="clair"] .mo-barre{background:#ececf1}html[data-theme="clair"] .mo-adr{background:#fff;color:#555}html[data-theme="clair"] .mo-adr b{color:#111}
+/* téléphone */
+@media (max-width:700px){
+  .mo-carte,.mo-une{grid-template-columns:1fr;gap:12px;padding:12px;border-radius:16px}
+  .mo-une .mo-titre{font-size:1.22rem}.mo-titre{font-size:1.02rem}
+  .mo-carte .mo-vis{order:0}.mo-carte .mo-txt{order:1}
+  .mo-carte:not(.mo-une) .mo-ecran{aspect-ratio:2/1}
+  .mo-carte:not(.mo-une) .mo-extrait{-webkit-line-clamp:2}
+  .mo-carte{gap:10px}.mo-txt{gap:7px}
+  .mo-robot{padding:9px 12px;gap:10px}.mo-robot-txt{font-size:.84rem}.mo-robot-txt small{font-size:.74rem}.mo-liste-src{display:none}
+  .mo-robot .mini-btn{padding:5px 9px;font-size:.78rem}
+  .mo-rubs{margin:0 -16px;padding:2px 16px}
+  .mo-une .mo-lire{flex:1;justify-content:center;padding:10px 13px}
+  .mo-adr em{display:none}
+  .mo-temps{font-size:.74rem}
+}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -8499,7 +8570,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.88";
+const VERSION_SITE = "2.89";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -9371,24 +9442,82 @@ function imageMonde(a, c){
   const svg = svgSur(a.illu) ? a.illu : `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c}" stop-opacity=".55"/><stop offset="1" stop-color="#14141a"/></linearGradient></defs><rect width="400" height="200" fill="#14141a"/><rect width="400" height="200" fill="url(#g)"/>${SCENES_MONDE[rubriqueDe(a)[0]] || ""}</svg>`;
   return `<img class="monde-img" src="data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg.includes("xmlns") ? svg : svg.replace(/<svg/i, '<svg xmlns="http://www.w3.org/2000/svg"'))}" alt="" loading="lazy">`;
 }
-function carteMonde(a, gerant){
+/* ----- Présentation des actus du monde : « À la une », puis les actus jour par jour.
+   Chaque actu montre un aperçu de la page (cadre de navigateur avec l'adresse du site et l'image d'aperçu de l'article)
+   et sa source bien visible (icône du site, nom du média, adresse). ----- */
+let mondeMaj = null, mondeInfo = false, mondeNb = 24;
+const JOURS_FR = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"], MOIS_FR = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+const jourIso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+function nomJourMonde(j){
+  const auj = new Date(), hier = new Date(Date.now() - 864e5);
+  if (j === jourIso(auj)) return "Aujourd'hui"; if (j === jourIso(hier)) return "Hier";
+  const d = new Date(j + "T12:00:00"); return isNaN(d) ? dateFr(j) : `${JOURS_FR[d.getDay()].replace(/^./, c => c.toUpperCase())} ${d.getDate()} ${MOIS_FR[d.getMonth()]}`;
+}
+function ilYa(iso){
+  const t = Date.parse(iso || ""); if (!t) return "";
+  const m = Math.max(1, Math.round((Date.now() - t) / 60000));
+  return m < 60 ? `il y a ${m} min` : m < 24 * 60 ? `il y a ${Math.round(m / 60)} h` : m < 48 * 60 ? "hier" : `il y a ${Math.round(m / 1440)} jours`;
+}
+const tempsActu = a => a.heure ? ilYa(a.heure) : dateActu(a);
+// icône du site : celle trouvée par le robot, sinon /favicon.ico du site, sinon l'initiale du média
+function iconeSite(a){
+  const d = domaine(urlSure(a.url)), src = urlSure(a.icone) || (d ? `https://${d}/favicon.ico` : ""), nom = String(a.source || d || "?").trim();
+  let h = 0; for (const c of nom) h = (h * 31 + c.charCodeAt(0)) % 360;
+  return `<span class="mo-fav" style="--h:${h}" aria-hidden="true"><b>${esc(nom.charAt(0).toUpperCase())}</b>${src ? `<img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}</span>`;
+}
+// aperçu de la page : une petite fenêtre de navigateur, avec l'adresse de l'article et son image d'aperçu
+function apercuPage(a){
+  const url = urlSure(a.url), d = domaine(url), chemin = url.replace(/^https?:\/\/[^/]+/, ""), img = urlSure(a.image);
+  return `<span class="mo-apercu"><span class="mo-barre"><span class="mo-pts" aria-hidden="true"><i></i><i></i><i></i></span><span class="mo-adr">${ICONE_CADENAS}<b>${esc(d || a.source || "")}</b><em>${esc(chemin.length > 1 ? chemin : "")}</em></span></span>
+    <span class="mo-ecran${img ? "" : " sans-photo"}">${imageMonde(a, rubriqueDe(a)[3])}${img ? `<img class="mo-photo" src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('sans-photo');this.remove()">` : ""}</span></span>`;
+}
+const ICONE_CADENAS = `<svg class="mo-cad" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg>`;
+function carteMonde(a, gerant, une = false){
   const [, nom, ico, c] = rubriqueDe(a), url = urlSure(a.url), src = a.source || domaine(url) || "Source";
-  const corps = `<span class="vignette monde-vignette" style="--c:${c}">${imageMonde(a, c)}<span class="monde-rub" style="--c:${c}">${ico} ${esc(nom)}</span></span>
-      <span class="corps-fichier monde-corps"><strong class="monde-titre">${esc(a.titre)}</strong>${a.resume ? `<span class="monde-resume">${esc(a.resume)}</span>` : ""}
-        <span class="doux monde-meta">${esc(src)} · ${dateActu(a)}${url ? ` ${ICONE_EXT}` : ""}</span></span>`;
-  return `<div class="carte-fichier carte-monde">${url ? `<a class="monde-lien" href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="Lire l'article sur ${esc(src)}">${corps}</a>` : `<div class="monde-lien">${corps}</div>`}
-    <div class="actions-fichier">${url ? `<span class="monde-redir" title="Un clic sur l'actu ouvre l'article sur le site ${esc(src)}">${ICONE_EXT} Article sur ${esc(src)}</span>` : ""}<button type="button" class="mini-btn prevenir-fichier" data-prev-monde="${esc(a.id)}" title="Signaler un problème avec cette actu">⚑ Prévenir</button>${gerant ? `<button type="button" class="mini-btn" data-modif-monde="${esc(a.id)}">Modifier</button><button type="button" class="mini-btn danger" data-suppr-monde="${esc(a.id)}">Supprimer</button>` : ""}</div></div>`;
+  const lien = (cls, inner, titre = "") => url ? `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer"${titre ? ` title="${esc(titre)}"` : ""}>${inner}</a>` : `<div class="${cls}">${inner}</div>`;
+  const aussi = (a.aussi || []).filter(x => x && urlSure(x.url) && x.source).slice(0, 3);
+  return `<article class="mo-carte${une ? " mo-une" : ""}" style="--c:${c}">
+    ${lien("mo-vis", apercuPage(a), `Ouvrir l'article sur ${src}`)}
+    <div class="mo-txt">
+      ${une ? `<span class="mo-badge-une">À la une</span>` : ""}
+      <div class="mo-source">${iconeSite(a)}<span class="mo-src-nom"><b>${esc(src)}</b><small>${esc(domaine(url))}</small></span><span class="mo-temps">${tempsActu(a)}</span></div>
+      ${lien("mo-titre-l", `<h3 class="mo-titre">${esc(a.titre)}</h3>`)}
+      ${a.resume ? `<p class="mo-extrait">${esc(a.resume)}</p>` : ""}
+      <div class="mo-pied"><span class="mo-rub">${ico} ${esc(nom)}</span>${aussi.length ? `<span class="mo-aussi">Aussi dans ${aussi.map(x => `<a href="${esc(urlSure(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.source)}</a>`).join(", ")}</span>` : ""}</div>
+      <div class="mo-actions">${url ? `<a class="mo-lire" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Lire sur ${esc(src)} ${ICONE_EXT}</a>` : ""}
+        <button type="button" class="mini-btn mo-prev" data-prev-monde="${esc(a.id)}" title="Signaler un problème avec cette actu">⚑ Prévenir</button>${gerant ? `<button type="button" class="mini-btn" data-modif-monde="${esc(a.id)}">Modifier</button><button type="button" class="mini-btn danger" data-suppr-monde="${esc(a.id)}">Supprimer</button>` : ""}</div>
+    </div></article>`;
+}
+function bandeauMonde(){
+  const sources = mondeMaj && Array.isArray(mondeMaj.sources) ? mondeMaj.sources : [];
+  return `<div class="mo-robot"><span class="mo-point" aria-hidden="true"></span><span class="mo-robot-txt"><span><b>Mises à jour automatiques</b>${mondeMaj && mondeMaj.le ? ` · dernière ${ilYa(mondeMaj.le)}` : ""}</span><small>Le robot de Helper lit ${sources.length ? `${sources.length} médias<span class="mo-liste-src"> (${sources.map(esc).join(", ")})</span>` : "les grands médias"} trois fois par jour.</small></span>
+    <button type="button" class="mini-btn" id="mo-info-btn" aria-expanded="${mondeInfo}">${mondeInfo ? "Fermer" : "Comment ça marche ?"}</button></div>
+    ${mondeInfo ? `<div class="mo-info" role="note">
+      <p><b>🤖 Qui choisit les actus ?</b> Un robot, sans personne derrière. Il lit les flux des médias et garde les événements repris par plusieurs d'entre eux : plus un sujet est cité, plus il est important. Il écarte les faits divers violents et les directs.</p>
+      <p><b>📰 D'où viennent les textes ?</b> Le titre, l'image et l'extrait sont ceux de l'article d'origine. La source est toujours écrite en haut de la carte.</p>
+      <p><b>↗ Un clic ouvre l'article</b> dans un nouvel onglet, sur le site du média : tu quittes Helper. Certains articles sont réservés aux abonnés.</p>
+      <p><b>⚠️ Le robot peut se tromper</b> (mauvaise rubrique, doublon…) : utilise « ⚑ Prévenir » pour le signaler.</p></div>` : ""}`;
 }
 function grilleMonde(gerant){
-  const tri = monde.slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  const cle = a => String(a.date || "") + "|" + String(a.heure || "");
+  const tri = monde.slice().sort((a, b) => cle(b).localeCompare(cle(a)));
   const nb = Object.fromEntries(RUBRIQUES_MONDE.map(([k]) => [k, tri.filter(a => rubriqueDe(a)[0] === k).length]));
   if (rubriqueMonde !== "tous" && !nb[rubriqueMonde]) rubriqueMonde = "tous";
   const liste = tri.filter(a => rubriqueMonde === "tous" || rubriqueDe(a)[0] === rubriqueMonde);
-  return (tri.length ? `<div class="filtres onglets-types" id="rubriques-monde"><button type="button" data-r="tous" aria-pressed="${rubriqueMonde === "tous"}">Toutes <span class="nb">${tri.length}</span></button>${RUBRIQUES_MONDE.filter(([k]) => nb[k]).map(([k, n, i]) => `<button type="button" data-r="${k}" aria-pressed="${rubriqueMonde === k}">${i} ${n} <span class="nb">${nb[k]}</span></button>`).join("")}</div>` : "")
-    + (liste.length ? `<div class="cartes-fichiers cartes-monde">${liste.map(a => carteMonde(a, gerant)).join("")}</div>` : `<div class="vide">Aucune actualité du monde pour le moment. Les événements marquants s'ajoutent automatiquement chaque jour.</div>`);
+  if (!liste.length) return bandeauMonde() + `<div class="vide">Aucune actualité du monde pour le moment. Le robot en ajoute plusieurs fois par jour.</div>`;
+  // « À la une » : l'actu la plus importante du jour le plus récent
+  const jour0 = liste[0].date, une = liste.filter(a => a.date === jour0).sort((a, b) => (+b.importance || 0) - (+a.importance || 0))[0];
+  const reste = liste.filter(a => a !== une), vues = reste.slice(0, mondeNb), jours = [...new Set(vues.map(a => a.date))];
+  return bandeauMonde()
+    + `<div class="mo-rubs" id="rubriques-monde" role="tablist"><button type="button" data-r="tous" aria-pressed="${rubriqueMonde === "tous"}">Tout <span class="nb">${tri.length}</span></button>${RUBRIQUES_MONDE.filter(([k]) => nb[k]).map(([k, n, i, c]) => `<button type="button" data-r="${k}" style="--c:${c}" aria-pressed="${rubriqueMonde === k}"><span aria-hidden="true">${i}</span> ${n} <span class="nb">${nb[k]}</span></button>`).join("")}</div>`
+    + carteMonde(une, gerant, true)
+    + jours.map(j => { const l = vues.filter(a => a.date === j); return `<section class="mo-jour"><h3><span>${esc(nomJourMonde(String(j)))}</span><small>${l.length} actu${l.length > 1 ? "s" : ""}</small></h3><div class="mo-liste">${l.map(a => carteMonde(a, gerant)).join("")}</div></section>`; }).join("")
+    + (reste.length > mondeNb ? `<div class="mo-plus"><button type="button" class="btn sec" id="mo-plus">Afficher plus d'actus (${reste.length - mondeNb})</button></div>` : "");
 }
 function brancherGrilleMonde(redessiner){
-  zone().querySelectorAll("#rubriques-monde button").forEach(b => b.onclick = () => { rubriqueMonde = b.dataset.r; redessiner(); });
+  zone().querySelectorAll("#rubriques-monde button").forEach(b => b.onclick = () => { rubriqueMonde = b.dataset.r; mondeNb = 24; redessiner(); });
+  const info = zone().querySelector("#mo-info-btn"); if (info) info.onclick = () => { mondeInfo = !mondeInfo; redessiner(); };
+  const plus = zone().querySelector("#mo-plus"); if (plus) plus.onclick = () => { mondeNb += 24; redessiner(); };
   zone().querySelectorAll("[data-prev-monde]").forEach(b => b.onclick = () => fenetrePrevenirMonde(monde.find(a => a.id === b.dataset.prevMonde)));
 }
 const TYPES_SIGNAL_MONDE = [["lien", "Le lien ne mène pas au bon article"], ["ouvre-m", "La page ne s'ouvre pas"], ["affichage-m", "Bug d'affichage"], ["erreur-m", "Information fausse ou mal résumée"], ["autre-m", "Autre"]];
@@ -9430,8 +9559,8 @@ const INFO_MONDE = `<div class="monde-info" role="note">
 VUES.actu = function vueActu(){
   rafraichir = vueActu;
   const vis = actusVisibles();
-  zone().innerHTML = entete("Actualité", sousActu === "helper" ? "Helper et la classe" : "Dans le monde") + (EN_CHANTIER.includes("actu") ? BANDEAU_CHANTIER : "") + segment("sous-actu", [["helper","Helper & classe"],["monde","Monde"]], sousActu)
-    + (sousActu === "monde" ? INFO_MONDE + grilleMonde(false)
+  zone().innerHTML = entete("Actualité", sousActu === "helper" ? "Helper et la classe" : "Le monde cette semaine") + (EN_CHANTIER.includes("actu") ? BANDEAU_CHANTIER : "") + segment("sous-actu", [["helper","Helper & classe"],["monde","Monde"]], sousActu)
+    + (sousActu === "monde" ? `<div class="mo-page">${grilleMonde(false)}</div>`
       : vis.length ? vis.map(a => carteActu(a, false)).join("") : `<div class="vide">Aucune actualité pour le moment.</div>`);
   zone().querySelectorAll("#sous-actu button").forEach(b => b.onclick = () => { sousActu = b.dataset.v; vueActu(); });
   brancherGrilleMonde(vueActu);
@@ -21507,7 +21636,7 @@ VUES["a-actus"] = function vueAActus(){
   zone().innerHTML = entete("Gérant", "Actus", monde_ ? `<button class="btn" type="button" id="nouvelle-monde">Ajouter une actu du monde</button>` : `<button class="btn" type="button" id="nouvelle-actu">Nouvelle actualité</button>`)
     + segment("sous-actu-g", [["helper", "Helper & classe"], ["monde", "Monde"]], sousActuG) + `
     <p id="statut" class="statut" role="status"></p>
-    ${monde_ ? `<p class="doux" style="max-width:75ch;margin:0">Les actualités du monde (événements importants de la semaine) sont ajoutées automatiquement chaque jour, avec un dessin. Tu peux en ajouter, les corriger ou les supprimer ; une actu ajoutée ici reçoit le dessin de sa rubrique. Chaque actu renvoie vers l'article du site source.</p>${grilleMonde(true)}`
+    ${monde_ ? `<p class="doux" style="max-width:75ch;margin:0">Les actualités du monde sont ajoutées automatiquement par le robot de Helper (GitHub, trois fois par jour), avec l'image d'aperçu de l'article. Tu peux en ajouter, les corriger ou les supprimer ; une actu ajoutée ici reçoit le dessin de sa rubrique. Chaque actu renvoie vers l'article du site source.</p><div class="mo-page">${grilleMonde(true)}</div>`
       : `<div id="liste-actus" style="display:flex;flex-direction:column;gap:20px"></div>`}`;
   zone().querySelectorAll("#sous-actu-g button").forEach(b => b.onclick = () => { sousActuG = b.dataset.v; vueAActus(); });
   if (!monde_){ dessinerActusAdmin(); $("#nouvelle-actu").onclick = () => ouvrirCompo(null); return; }
@@ -22879,6 +23008,7 @@ function basculerBrouillon(q){
   let mondeAuto = [], mondeDb = [];
   const fusionMonde = () => { const m = new Map(mondeAuto.map(a => [a.id, a])); mondeDb.forEach(d => m.set(d.id, d.masque ? null : {...(m.get(d.id) || {}), ...d}));
     monde = [...m.values()].filter(Boolean).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 300); majVue(); };
+  fetch("donnees/monde-maj.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : null).then(m => { mondeMaj = m && typeof m === "object" ? m : null; majVue(); }).catch(() => {});
   fetch("donnees/monde.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : []).then(l => { mondeAuto = (Array.isArray(l) ? l : []).filter(a => a && a.id && a.titre).map(a => ({...a, auto: true})); fusionMonde(); }).catch(() => {});
   db.collection("monde").onSnapshot(s => { mondeDb = s.docs.map(d => ({...d.data(), id: d.id})); fusionMonde(); }, () => {});
   db.doc("edt/semaine").onSnapshot(s => { const d = s.exists ? s.data() : null; edt = {creneaux: d && Array.isArray(d.creneaux) ? d.creneaux : [], couleurs: d && d.couleurs && typeof d.couleurs === "object" ? d.couleurs : {}}; majVue(); }, () => {});
