@@ -38,7 +38,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;500;600&family=Playfair+Display:wght@700;800;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <script>try{if(localStorage.getItem("helper.theme")==="clair")document.documentElement.dataset.theme="clair"}catch(e){}</script>
 <style>
 /* Mise en page : ouverture plein écran, formes animées en fond de tout le site, écran d'accès partagé, puis interface à barre latérale (élève ou gérant). Sombre, un seul accent jaune orangé, blanc. Mono-thème volontaire. */
@@ -4016,6 +4016,105 @@ html[data-theme="clair"] .mo-apercu{background:#fff}html[data-theme="clair"] .mo
   .mo-une .mo-lire{flex:1;justify-content:center;padding:10px 13px}
   .mo-adr em{display:none}
   .mo-temps{font-size:.74rem}
+}
+/* ===== Journal : Planète Actu (monde) et Les Nouvelles de Helper (2.90) ===== */
+.journal{--papier:#f3eee3;--encre:#1d1a16;--encre2:#5d564b;--filet:#1d1a16;--filet2:rgba(29,26,22,.18);--f-une:"Playfair Display",Georgia,"Times New Roman",serif;--f-serif:"Source Serif 4",Georgia,serif;
+  background:var(--papier);color:var(--encre);border-radius:6px;padding:22px 28px 26px;box-shadow:0 18px 50px rgba(0,0,0,.35);max-width:1120px;font-family:var(--f-serif)}
+html:not([data-theme="clair"]) .journal{--papier:#ebe4d4}
+.journal a{color:inherit}
+.jr-mast{text-align:center;border-bottom:4px double var(--filet);padding-bottom:10px;margin-bottom:0}
+.jr-mast-haut{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font:600 .72rem var(--f-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--encre2);border-bottom:1px solid var(--filet);padding-bottom:7px}
+.jr-edition{display:inline-flex;align-items:center;gap:7px}.jr-edition .mo-point{width:8px;height:8px}
+.jr-nom{margin:12px 0 2px;font:900 clamp(2.2rem,6vw,4rem)/1 var(--f-une);letter-spacing:-.01em}
+.jr-devise{margin:4px 0 0;font:italic .95rem var(--f-serif);color:var(--encre2)}
+.jr-nav{display:flex;align-items:center;gap:2px;border-bottom:1px solid var(--filet);margin-bottom:18px;overflow-x:auto;scrollbar-width:none}.jr-nav::-webkit-scrollbar{display:none}
+.jr-nav button{--c:var(--encre);flex:none;padding:9px 11px;border:0;background:none;color:var(--encre);font:700 .74rem var(--f-mono);text-transform:uppercase;letter-spacing:.07em;cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap}
+.jr-nav button sup{font-size:.6rem;margin-left:2px;color:var(--encre2)}
+.jr-nav button[aria-pressed=true]{border-bottom-color:var(--c);color:var(--c)}
+.jr-nav button:hover{background:rgba(0,0,0,.05)}
+.jr-nav .jr-nav-info{margin-left:auto;text-transform:none;letter-spacing:0;font:italic .82rem var(--f-serif);color:var(--encre2)}
+.jr-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0;margin:-6px 0 20px;border:1px solid var(--filet2)}
+.jr-info p{margin:0;padding:12px 14px;font-size:.88rem;line-height:1.5;border-right:1px solid var(--filet2)}
+.jr-rub{display:flex;align-items:baseline;gap:10px;margin:0 0 12px;padding-top:6px;border-top:3px solid var(--filet);font:800 .8rem var(--f-mono);text-transform:uppercase;letter-spacing:.1em}
+.jr-rub small{margin-left:auto;font:italic 400 .82rem var(--f-serif);text-transform:none;letter-spacing:0;color:var(--encre2)}
+.jr-kick{--c:var(--encre);display:inline-block;font:800 .7rem var(--f-mono);text-transform:uppercase;letter-spacing:.1em;color:color-mix(in srgb,var(--c) 75%,#000)}
+.jr-t{text-decoration:none;display:block}.jr-t:hover h2,.jr-t:hover h3,.jr-t:hover h4{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.jr-h1{margin:6px 0 10px;font:800 clamp(1.6rem,3vw,2.35rem)/1.12 var(--f-une)}
+.jr-h2{margin:4px 0 6px;font:700 1.15rem/1.22 var(--f-une)}
+.jr-h3{margin:2px 0 4px;font:700 .98rem/1.25 var(--f-une)}
+.jr-chapo{margin:0 0 12px;font-size:1.05rem;line-height:1.55}
+.jr-chapo::first-letter{float:left;font:900 3.1rem/.82 var(--f-une);margin:4px 6px 0 0}
+.jr-ext{margin:0 0 8px;font-size:.92rem;line-height:1.5;color:var(--encre2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.jr-sign{display:flex;align-items:center;gap:8px;font-size:.84rem;color:var(--encre2);flex-wrap:wrap}
+.jr-sign .mo-fav{width:22px;height:22px;border-radius:5px}.jr-sign .mo-fav b{font-size:.72rem}
+.jr-par b{color:var(--encre)}
+.jr-prev{margin-left:auto;border:0;background:none;color:var(--encre2);cursor:pointer;font-size:.85rem;padding:2px 6px;border-radius:5px;opacity:.6}.jr-prev:hover{opacity:1;background:rgba(0,0,0,.07)}
+.jr-ger{display:inline-flex;gap:6px}
+.jr-aussi{margin:8px 0 0;font-size:.84rem;font-style:italic;color:var(--encre2)}.jr-aussi a{font-style:normal;font-weight:600}
+.jr-lire{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;margin-top:14px;padding:9px 16px;background:var(--encre);color:var(--papier)!important;text-decoration:none;font:700 .8rem var(--f-mono);text-transform:uppercase;letter-spacing:.06em}
+.jr-lire:hover{background:#000}
+.jr-photo{position:relative;display:block;aspect-ratio:3/2;overflow:hidden;background:#2a2a30}
+.jr-photo .monde-img,.jr-photo .jr-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.jr-leg{display:flex;align-items:center;gap:5px;margin-top:5px;font:.72rem var(--f-mono);color:var(--encre2);white-space:nowrap;overflow:hidden}.jr-leg b{color:var(--encre)}.jr-leg em{font-style:normal;opacity:.7;overflow:hidden;text-overflow:ellipsis}
+.jr-leg .mo-cad{fill:#2e7d4a;stroke:#2e7d4a}
+.jr-vis,.jr-une-vis{display:block;text-decoration:none}
+/* une + en bref */
+.jr-tete{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:0;margin-bottom:22px}
+.jr-une{display:flex;flex-direction:column;gap:12px;padding-right:22px;min-width:0}
+.jr-une-txt{display:flex;flex-direction:column;min-width:0}
+.jr-bref{padding-left:20px;border-left:1px solid var(--filet2)}
+.jr-bref ul{list-style:none;margin:0;padding:0}
+.jr-breve{display:grid;grid-template-columns:56px minmax(0,1fr);gap:8px;padding:9px 0;border-bottom:1px solid var(--filet2)}.jr-breve:last-child{border-bottom:0}
+.jr-heure{white-space:nowrap;font:700 .72rem var(--f-mono);color:var(--encre2);padding-top:2px}
+.jr-bsrc{display:flex;align-items:center;gap:6px;font-size:.78rem;color:var(--encre2)}.jr-bsrc .mo-fav{width:16px;height:16px;border-radius:4px}.jr-bsrc .mo-fav b{font-size:.55rem}
+/* à lire aussi : grille à filets verticaux */
+.jr-sec{margin-bottom:22px}
+.jr-grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.jr-grille .jr-art{display:flex;flex-direction:column;gap:8px;padding:0 16px 16px;border-left:1px solid var(--filet2)}
+.jr-grille .jr-art:nth-child(3n+1){padding-left:0;border-left:0}.jr-grille .jr-art:nth-child(3n){padding-right:0}
+.jr-grille .jr-art:nth-child(n+4){padding-top:16px;border-top:1px solid var(--filet2)}
+/* jour par jour : lignes avec photo à gauche */
+.jr-lignes .jr-art{display:grid;grid-template-columns:220px minmax(0,1fr);gap:18px;padding:14px 0;border-bottom:1px solid var(--filet2)}
+.jr-lignes .jr-art:first-child{padding-top:2px}.jr-lignes .jr-art:last-child{border-bottom:0}
+.jr-art-txt{min-width:0;display:flex;flex-direction:column}
+.jr-plus{display:flex;justify-content:center;margin:6px 0 18px}
+.jr-plus .btn{background:var(--encre);color:var(--papier);border-color:var(--encre)}
+.jr-pied{margin:0;padding-top:10px;border-top:4px double var(--filet);font:italic .8rem var(--f-serif);color:var(--encre2);text-align:center}
+/* gazette Helper & classe */
+.gazette .jr-mast{margin-bottom:20px}
+.gz-art{min-width:0}.gz-meta{display:flex;gap:10px;align-items:baseline;font:.78rem var(--f-mono);color:var(--encre2);text-transform:uppercase;letter-spacing:.05em}
+.gz-lead{padding-bottom:22px;margin-bottom:22px;border-bottom:3px solid var(--filet)}
+.gz-lead .gz-corps{column-count:2;column-gap:32px;column-rule:1px solid var(--filet2)}
+.gz-corps .txt{margin:0 0 10px;font-size:1rem;line-height:1.6;white-space:pre-wrap;text-align:justify;hyphens:auto}
+.gz-lead .gz-corps .txt:first-child::first-letter{float:left;font:900 3.2rem/.8 var(--f-une);margin:5px 7px 0 0}
+.gz-corps figure{break-inside:avoid;margin:6px 0 12px}.gz-corps figure img{width:100%;height:auto;display:block;filter:grayscale(.1)}
+.gz-corps figcaption{font:italic .8rem var(--f-serif);color:var(--encre2);margin-top:4px}
+.gz-grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.gz-grille .gz-art{padding:0 20px 20px 0}.gz-grille .gz-art:nth-child(2n){padding:0 0 20px 20px;border-left:1px solid var(--filet2)}
+.gz-grille .gz-art:nth-child(n+3){padding-top:18px;border-top:1px solid var(--filet2)}
+@media (max-width:980px){.jr-tete{grid-template-columns:1fr}.jr-une{padding-right:0}.jr-bref{padding:16px 0 0;border-left:0;border-top:1px solid var(--filet2);margin-top:18px}}
+@media (max-width:820px){.jr-grille{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .jr-grille .jr-art,.jr-grille .jr-art:nth-child(n){padding:14px 0;border:0;border-top:1px solid var(--filet2)}
+  .jr-grille .jr-art:nth-child(odd){padding-right:12px}.jr-grille .jr-art:nth-child(even){padding-left:12px;border-left:1px solid var(--filet2)}.jr-grille .jr-art:nth-child(-n+2){border-top:0;padding-top:0}}
+/* téléphone : une colonne, lignes « titre à gauche, photo carrée à droite » */
+@media (max-width:640px){
+  .journal{margin:0 -16px;border-radius:0;padding:14px 16px 18px;box-shadow:none}
+  .jr-mast-haut{font-size:.62rem;justify-content:center}.jr-mast-haut>span:first-child{display:none}
+  .jr-nom{margin-top:10px;font-size:2.3rem}.jr-devise{font-size:.82rem}
+  .jr-nav{margin:0 -16px 14px;padding:0 10px}.jr-nav button{padding:10px 9px;font-size:.7rem}.jr-nav .jr-nav-info{font-size:.78rem}
+  .jr-info{grid-template-columns:1fr}.jr-info p{border-right:0;border-bottom:1px solid var(--filet2)}
+  .jr-h1{font-size:1.65rem}.jr-chapo{font-size:.98rem}.jr-chapo::first-letter{font-size:2.6rem}
+  .jr-lire{align-self:stretch;justify-content:center;padding:12px}
+  .jr-grille{display:block}
+  .jr-grille .jr-art,.jr-lignes .jr-art,.jr-grille .jr-art:nth-child(n){display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:12px;padding:13px 0!important;border:0!important;border-top:1px solid var(--filet2)!important}
+  .jr-grille .jr-art:first-child,.jr-lignes .jr-art:first-child{border-top:0!important;padding-top:2px!important}
+  .jr-grille .jr-vis,.jr-lignes .jr-vis{order:2}.jr-grille .jr-art-txt,.jr-lignes .jr-art-txt{order:1}
+  .jr-grille .jr-photo,.jr-lignes .jr-photo{aspect-ratio:1;border-radius:4px}
+  .jr-h2{font-size:1.02rem;margin:3px 0 5px}.jr-ext{display:none}
+  .jr-sign{font-size:.76rem;gap:6px}.jr-sign .mo-fav{width:18px;height:18px}
+  .jr-breve{grid-template-columns:52px minmax(0,1fr)}.jr-heure{font-size:.68rem}
+  .gz-lead .gz-corps{column-count:1}.gz-grille{display:block}.gz-grille .gz-art,.gz-grille .gz-art:nth-child(n){padding:16px 0;border:0;border-top:1px solid var(--filet2)}
+  .gz-corps .txt{text-align:left}
 }
 </style>
 
@@ -8570,7 +8669,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.89";
+const VERSION_SITE = "2.90";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -9415,6 +9514,13 @@ const carteActu = (a, gerant) => `<article class="bloc">
   <h3 class="titre-actu">${esc(a.titre)}</h3>
   <div class="corps-actu">${rendreBlocs(blocsDe(a))}</div></article>`;
 const actusVisibles = () => actus.filter(a => a.categorie !== "classe" || est3C());
+// « Les Nouvelles de Helper » : les actus de Helper et de la classe présentées comme une gazette
+function gazetteHelper(vis){
+  const art = (a, lead) => `<article class="gz-art${lead ? " gz-lead" : ""}"><div class="gz-meta"><span class="jr-kick" style="--c:${a.categorie === "classe" ? "#e0569b" : "#d9a400"}">${libCategorie(a)}</span><span>${esc(dateJournal(new Date(String(a.date || "").slice(0, 10) + "T12:00:00")))}</span></div>
+    <h3 class="${lead ? "jr-h1" : "jr-h2"}">${esc(a.titre)}</h3><div class="gz-corps">${rendreBlocs(blocsDe(a))}</div></article>`;
+  return `<div class="journal gazette">${enteteJournal("Les Nouvelles de Helper", "Le journal du site et de la classe 3C", `<span class="jr-edition">${vis.length} article${vis.length > 1 ? "s" : ""}</span>`)}
+    ${vis.length ? art(vis[0], true) + (vis.length > 1 ? `<div class="gz-grille">${vis.slice(1).map(a => art(a, false)).join("")}</div>` : "") : `<div class="vide">Aucun article pour le moment.</div>`}</div>`;
+}
 /* ----- Actualités du monde : collection monde/<id> = {titre, resume, categorie, source, url, date}.
    Ajoutées chaque jour automatiquement (tâche planifiée) et modifiables par le gérant. ----- */
 let monde = [], rubriqueMonde = "tous";
@@ -9465,38 +9571,39 @@ function iconeSite(a){
   let h = 0; for (const c of nom) h = (h * 31 + c.charCodeAt(0)) % 360;
   return `<span class="mo-fav" style="--h:${h}" aria-hidden="true"><b>${esc(nom.charAt(0).toUpperCase())}</b>${src ? `<img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}</span>`;
 }
-// aperçu de la page : une petite fenêtre de navigateur, avec l'adresse de l'article et son image d'aperçu
-function apercuPage(a){
-  const url = urlSure(a.url), d = domaine(url), chemin = url.replace(/^https?:\/\/[^/]+/, ""), img = urlSure(a.image);
-  return `<span class="mo-apercu"><span class="mo-barre"><span class="mo-pts" aria-hidden="true"><i></i><i></i><i></i></span><span class="mo-adr">${ICONE_CADENAS}<b>${esc(d || a.source || "")}</b><em>${esc(chemin.length > 1 ? chemin : "")}</em></span></span>
-    <span class="mo-ecran${img ? "" : " sans-photo"}">${imageMonde(a, rubriqueDe(a)[3])}${img ? `<img class="mo-photo" src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('sans-photo');this.remove()">` : ""}</span></span>`;
-}
+/* ----- « Planète Actu » : la page Monde présentée comme un journal (une, à lire aussi, en bref, puis jour par jour).
+   La source est toujours écrite (« Par franceinfo », icône du site, adresse sous la photo). ----- */
 const ICONE_CADENAS = `<svg class="mo-cad" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg>`;
-function carteMonde(a, gerant, une = false){
-  const [, nom, ico, c] = rubriqueDe(a), url = urlSure(a.url), src = a.source || domaine(url) || "Source";
-  const lien = (cls, inner, titre = "") => url ? `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer"${titre ? ` title="${esc(titre)}"` : ""}>${inner}</a>` : `<div class="${cls}">${inner}</div>`;
-  const aussi = (a.aussi || []).filter(x => x && urlSure(x.url) && x.source).slice(0, 3);
-  return `<article class="mo-carte${une ? " mo-une" : ""}" style="--c:${c}">
-    ${lien("mo-vis", apercuPage(a), `Ouvrir l'article sur ${src}`)}
-    <div class="mo-txt">
-      ${une ? `<span class="mo-badge-une">À la une</span>` : ""}
-      <div class="mo-source">${iconeSite(a)}<span class="mo-src-nom"><b>${esc(src)}</b><small>${esc(domaine(url))}</small></span><span class="mo-temps">${tempsActu(a)}</span></div>
-      ${lien("mo-titre-l", `<h3 class="mo-titre">${esc(a.titre)}</h3>`)}
-      ${a.resume ? `<p class="mo-extrait">${esc(a.resume)}</p>` : ""}
-      <div class="mo-pied"><span class="mo-rub">${ico} ${esc(nom)}</span>${aussi.length ? `<span class="mo-aussi">Aussi dans ${aussi.map(x => `<a href="${esc(urlSure(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.source)}</a>`).join(", ")}</span>` : ""}</div>
-      <div class="mo-actions">${url ? `<a class="mo-lire" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Lire sur ${esc(src)} ${ICONE_EXT}</a>` : ""}
-        <button type="button" class="mini-btn mo-prev" data-prev-monde="${esc(a.id)}" title="Signaler un problème avec cette actu">⚑ Prévenir</button>${gerant ? `<button type="button" class="mini-btn" data-modif-monde="${esc(a.id)}">Modifier</button><button type="button" class="mini-btn danger" data-suppr-monde="${esc(a.id)}">Supprimer</button>` : ""}</div>
-    </div></article>`;
+const srcDe = a => a.source || domaine(urlSure(a.url)) || "Source";
+const lienA = (a, cls, inner, titre = "") => { const url = urlSure(a.url); return url ? `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer"${titre ? ` title="${esc(titre)}"` : ""}>${inner}</a>` : `<div class="${cls}">${inner}</div>`; };
+// la photo : l'image d'aperçu de l'article ; si elle manque, le dessin de la rubrique
+function photoMonde(a){
+  const img = urlSure(a.image);
+  return `<span class="jr-photo${img ? "" : " sans-photo"}">${imageMonde(a, rubriqueDe(a)[3])}${img ? `<img class="jr-img" src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('sans-photo');this.remove()">` : ""}</span>`;
+}
+const legendePhoto = a => { const url = urlSure(a.url), d = domaine(url), ch = url.replace(/^https?:\/\/[^/]+/, ""); return url ? `<span class="jr-leg">${ICONE_CADENAS}<b>${esc(d)}</b><em>${esc(ch)}</em></span>` : ""; };
+const kicker = a => { const [, nom, , c] = rubriqueDe(a); return `<span class="jr-kick" style="--c:${c}">${esc(nom)}</span>`; };
+const heureCourte = a => { const t = new Date(a.heure || ""); return isNaN(t) ? "" : `${t.getHours()} h ${String(t.getMinutes()).padStart(2, "0")}`; };
+const actionsGerant = (a, gerant) => gerant ? `<span class="jr-ger"><button type="button" class="mini-btn" data-modif-monde="${esc(a.id)}">Modifier</button><button type="button" class="mini-btn danger" data-suppr-monde="${esc(a.id)}">Supprimer</button></span>` : "";
+const signature = (a, gerant) => `<div class="jr-sign">${iconeSite(a)}<span class="jr-par">Par <b>${esc(srcDe(a))}</b><span class="jr-quand"> · ${tempsActu(a)}</span></span><button type="button" class="jr-prev" data-prev-monde="${esc(a.id)}" title="Signaler un problème avec cette actu" aria-label="Signaler un problème">⚑</button>${actionsGerant(a, gerant)}</div>`;
+const aussiDe = a => { const l = (a.aussi || []).filter(x => x && urlSure(x.url) && x.source).slice(0, 3); return l.length ? `<p class="jr-aussi">Aussi dans ${l.map(x => `<a href="${esc(urlSure(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.source)}</a>`).join(", ")}</p>` : ""; };
+const uneMonde = (a, g) => `<article class="jr-une">${lienA(a, "jr-une-vis", photoMonde(a) + legendePhoto(a), `Ouvrir l'article sur ${srcDe(a)}`)}
+  <div class="jr-une-txt">${kicker(a)}${lienA(a, "jr-t", `<h2 class="jr-h1">${esc(a.titre)}</h2>`)}${a.resume ? `<p class="jr-chapo">${esc(a.resume)}</p>` : ""}${signature(a, g)}${aussiDe(a)}
+    ${urlSure(a.url) ? `<a class="jr-lire" href="${esc(urlSure(a.url))}" target="_blank" rel="noopener noreferrer">Lire l'article sur ${esc(srcDe(a))} ${ICONE_EXT}</a>` : ""}</div></article>`;
+const artMonde = (a, g) => `<article class="jr-art">${lienA(a, "jr-vis", photoMonde(a), `Ouvrir l'article sur ${srcDe(a)}`)}<div class="jr-art-txt">${kicker(a)}${lienA(a, "jr-t", `<h3 class="jr-h2">${esc(a.titre)}</h3>`)}${a.resume ? `<p class="jr-ext">${esc(a.resume)}</p>` : ""}${signature(a, g)}</div></article>`;
+const breveMonde = (a, g) => `<li class="jr-breve"><span class="jr-heure">${heureCourte(a) || "·"}</span><div>${kicker(a)}${lienA(a, "jr-t", `<h4 class="jr-h3">${esc(a.titre)}</h4>`)}<span class="jr-bsrc">${iconeSite(a)}${esc(srcDe(a))}<button type="button" class="jr-prev" data-prev-monde="${esc(a.id)}" aria-label="Signaler un problème">⚑</button>${actionsGerant(a, g)}</span></div></li>`;
+const dateJournal = d => isNaN(d) ? "" : `${JOURS_FR[d.getDay()]} ${d.getDate()} ${MOIS_FR[d.getMonth()]} ${d.getFullYear()}`.replace(/^./, c => c.toUpperCase());
+function enteteJournal(nom, sous, droite = ""){
+  return `<header class="jr-mast"><div class="jr-mast-haut"><span>${dateJournal(new Date())}</span>${droite}</div>
+    <h2 class="jr-nom">${nom}</h2><p class="jr-devise">${sous}</p></header>`;
 }
 function bandeauMonde(){
   const sources = mondeMaj && Array.isArray(mondeMaj.sources) ? mondeMaj.sources : [];
-  return `<div class="mo-robot"><span class="mo-point" aria-hidden="true"></span><span class="mo-robot-txt"><span><b>Mises à jour automatiques</b>${mondeMaj && mondeMaj.le ? ` · dernière ${ilYa(mondeMaj.le)}` : ""}</span><small>Le robot de Helper lit ${sources.length ? `${sources.length} médias<span class="mo-liste-src"> (${sources.map(esc).join(", ")})</span>` : "les grands médias"} trois fois par jour.</small></span>
-    <button type="button" class="mini-btn" id="mo-info-btn" aria-expanded="${mondeInfo}">${mondeInfo ? "Fermer" : "Comment ça marche ?"}</button></div>
-    ${mondeInfo ? `<div class="mo-info" role="note">
-      <p><b>🤖 Qui choisit les actus ?</b> Un robot, sans personne derrière. Il lit les flux des médias et garde les événements repris par plusieurs d'entre eux : plus un sujet est cité, plus il est important. Il écarte les faits divers violents et les directs.</p>
-      <p><b>📰 D'où viennent les textes ?</b> Le titre, l'image et l'extrait sont ceux de l'article d'origine. La source est toujours écrite en haut de la carte.</p>
-      <p><b>↗ Un clic ouvre l'article</b> dans un nouvel onglet, sur le site du média : tu quittes Helper. Certains articles sont réservés aux abonnés.</p>
-      <p><b>⚠️ Le robot peut se tromper</b> (mauvaise rubrique, doublon…) : utilise « ⚑ Prévenir » pour le signaler.</p></div>` : ""}`;
+  return mondeInfo ? `<div class="jr-info" role="note">
+      <p><b>Qui choisit les actus ?</b> Un robot, sans personne derrière. Trois fois par jour, il lit ${sources.length ? sources.length + " médias (" + sources.map(esc).join(", ") + ")" : "les grands médias"} et garde surtout les événements repris par plusieurs d'entre eux, plus quelques sujets plus légers. Il écarte les faits divers violents et les directs.</p>
+      <p><b>D'où viennent les textes ?</b> Le titre, la photo et l'extrait sont ceux de l'article d'origine. Le nom du média est toujours écrit (« Par … ») et l'adresse de la page est sous la photo.</p>
+      <p><b>Un clic ouvre l'article</b> sur le site du média, dans un nouvel onglet : tu quittes Helper. Certains articles sont réservés aux abonnés.</p>
+      <p><b>Le robot peut se tromper</b> (rubrique, doublon…) : touche ⚑ pour le signaler.</p></div>` : "";
 }
 function grilleMonde(gerant){
   const cle = a => String(a.date || "") + "|" + String(a.heure || "");
@@ -9504,15 +9611,24 @@ function grilleMonde(gerant){
   const nb = Object.fromEntries(RUBRIQUES_MONDE.map(([k]) => [k, tri.filter(a => rubriqueDe(a)[0] === k).length]));
   if (rubriqueMonde !== "tous" && !nb[rubriqueMonde]) rubriqueMonde = "tous";
   const liste = tri.filter(a => rubriqueMonde === "tous" || rubriqueDe(a)[0] === rubriqueMonde);
-  if (!liste.length) return bandeauMonde() + `<div class="vide">Aucune actualité du monde pour le moment. Le robot en ajoute plusieurs fois par jour.</div>`;
-  // « À la une » : l'actu la plus importante du jour le plus récent
-  const jour0 = liste[0].date, une = liste.filter(a => a.date === jour0).sort((a, b) => (+b.importance || 0) - (+a.importance || 0))[0];
-  const reste = liste.filter(a => a !== une), vues = reste.slice(0, mondeNb), jours = [...new Set(vues.map(a => a.date))];
-  return bandeauMonde()
-    + `<div class="mo-rubs" id="rubriques-monde" role="tablist"><button type="button" data-r="tous" aria-pressed="${rubriqueMonde === "tous"}">Tout <span class="nb">${tri.length}</span></button>${RUBRIQUES_MONDE.filter(([k]) => nb[k]).map(([k, n, i, c]) => `<button type="button" data-r="${k}" style="--c:${c}" aria-pressed="${rubriqueMonde === k}"><span aria-hidden="true">${i}</span> ${n} <span class="nb">${nb[k]}</span></button>`).join("")}</div>`
-    + carteMonde(une, gerant, true)
-    + jours.map(j => { const l = vues.filter(a => a.date === j); return `<section class="mo-jour"><h3><span>${esc(nomJourMonde(String(j)))}</span><small>${l.length} actu${l.length > 1 ? "s" : ""}</small></h3><div class="mo-liste">${l.map(a => carteMonde(a, gerant)).join("")}</div></section>`; }).join("")
-    + (reste.length > mondeNb ? `<div class="mo-plus"><button type="button" class="btn sec" id="mo-plus">Afficher plus d'actus (${reste.length - mondeNb})</button></div>` : "");
+  const maj = mondeMaj && mondeMaj.le ? new Date(mondeMaj.le) : null, h = maj ? maj.getHours() : -1;
+  const edition = maj ? `<span class="jr-edition"><i class="mo-point"></i>${h < 11 ? "Édition du matin" : h < 16 ? "Édition de midi" : "Édition du soir"} · mise à jour ${ilYa(mondeMaj.le)}</span>` : "";
+  const nav = `<nav class="jr-nav" id="rubriques-monde" aria-label="Rubriques"><button type="button" data-r="tous" aria-pressed="${rubriqueMonde === "tous"}">À la une</button>${RUBRIQUES_MONDE.filter(([k]) => nb[k]).map(([k, n, , c]) => `<button type="button" data-r="${k}" style="--c:${c}" aria-pressed="${rubriqueMonde === k}">${n}<sup>${nb[k]}</sup></button>`).join("")}
+    <button type="button" class="jr-nav-info" id="mo-info-btn" aria-expanded="${mondeInfo}">${mondeInfo ? "✕ Fermer" : "ⓘ Comment ça marche ?"}</button></nav>`;
+  const tete = enteteJournal("Planète Actu", "Les nouvelles du monde, choisies chaque jour par le robot de Helper dans les grands médias", edition) + nav + bandeauMonde();
+  if (!liste.length) return `<div class="journal">${tete}<div class="vide">Aucune actualité pour le moment. Le robot en ajoute plusieurs fois par jour.</div></div>`;
+  // la une : l'actu la plus importante des deux derniers jours ; « à lire aussi » : les suivantes ; « en bref » : les plus récentes des autres
+  const d0 = new Date(liste[0].date + "T12:00:00"), limite = isNaN(d0) ? "" : jourIso(new Date(d0 - 2 * 864e5));
+  const recents = liste.filter(a => String(a.date) >= limite).sort((a, b) => (+b.importance || 0) - (+a.importance || 0) || cle(b).localeCompare(cle(a)));
+  const une = recents[0], aussi = recents.slice(1, 7), pris = new Set([une, ...aussi]);
+  const bref = liste.filter(a => !pris.has(a)).slice(0, 7); bref.forEach(a => pris.add(a));
+  const reste = liste.filter(a => !pris.has(a)), vues = reste.slice(0, mondeNb), jours = [...new Set(vues.map(a => a.date))];
+  return `<div class="journal">${tete}
+    <div class="jr-tete">${uneMonde(une, gerant)}${bref.length ? `<aside class="jr-bref"><h3 class="jr-rub">En bref</h3><ul>${bref.map(a => breveMonde(a, gerant)).join("")}</ul></aside>` : ""}</div>
+    ${aussi.length ? `<section class="jr-sec"><h3 class="jr-rub">À lire aussi</h3><div class="jr-grille">${aussi.map(a => artMonde(a, gerant)).join("")}</div></section>` : ""}
+    ${jours.map(j => { const l = vues.filter(a => a.date === j); return `<section class="jr-sec"><h3 class="jr-rub">${esc(nomJourMonde(String(j)))}<small>${l.length} article${l.length > 1 ? "s" : ""}</small></h3><div class="jr-lignes">${l.map(a => artMonde(a, gerant)).join("")}</div></section>`; }).join("")}
+    ${reste.length > mondeNb ? `<div class="jr-plus"><button type="button" class="btn sec" id="mo-plus">Plus d'articles (${reste.length - mondeNb})</button></div>` : ""}
+    <p class="jr-pied">Planète Actu · ${tri.length} articles de ${new Set(tri.map(srcDe)).size} médias · Les articles appartiennent à leurs auteurs : un clic t'emmène sur le site du média.</p></div>`;
 }
 function brancherGrilleMonde(redessiner){
   zone().querySelectorAll("#rubriques-monde button").forEach(b => b.onclick = () => { rubriqueMonde = b.dataset.r; mondeNb = 24; redessiner(); });
@@ -9559,9 +9675,9 @@ const INFO_MONDE = `<div class="monde-info" role="note">
 VUES.actu = function vueActu(){
   rafraichir = vueActu;
   const vis = actusVisibles();
-  zone().innerHTML = entete("Actualité", sousActu === "helper" ? "Helper et la classe" : "Le monde cette semaine") + (EN_CHANTIER.includes("actu") ? BANDEAU_CHANTIER : "") + segment("sous-actu", [["helper","Helper & classe"],["monde","Monde"]], sousActu)
-    + (sousActu === "monde" ? `<div class="mo-page">${grilleMonde(false)}</div>`
-      : vis.length ? vis.map(a => carteActu(a, false)).join("") : `<div class="vide">Aucune actualité pour le moment.</div>`);
+  zone().innerHTML = entete("Actualité", sousActu === "helper" ? "Helper et la classe" : "Le monde") + (EN_CHANTIER.includes("actu") ? BANDEAU_CHANTIER : "") + segment("sous-actu", [["helper","Helper & classe"],["monde","Monde"]], sousActu)
+    + (sousActu === "monde" ? grilleMonde(false)
+      : gazetteHelper(vis));
   zone().querySelectorAll("#sous-actu button").forEach(b => b.onclick = () => { sousActu = b.dataset.v; vueActu(); });
   brancherGrilleMonde(vueActu);
   chargerImages();
@@ -18834,7 +18950,7 @@ function lancerExoType(s, vals){
       <div class="et-feuille">${htmlCopie({titre: "Ma copie", lignes: Math.max(18, qs.length * 4 + 4)})}</div></div>`
       : `<aside class="et-brouillon">${rendreModule(feuille)}</aside></div>`}
       <p class="statut" id="et-msg" role="status"></p>
-      <div class="rangee"><button class="btn" type="button" id="et-verifier">Vérifier mes réponses</button><button class="btn sec" type="button" id="et-retour">Autres exercices</button>${s.cible && notionCible(s.cible) ? `<button class="btn sec" type="button" id="et-meth">📘 Revoir la méthode</button>` : ""}</div>
+      <div class="rangee"><button class="btn" type="button" id="et-verifier">Vérifier mes réponses</button><button class="btn sec" type="button" id="et-retour">Autres exercices</button></div>
       <div id="et-bilan"></div>
     </div>`;
   afficherDocs(zone()); brancherSavoir(zone());
@@ -20605,13 +20721,14 @@ const carteMethodeCible = no => `<button type="button" class="cb-meth" data-meth
   <span class="cb-meth-txt"><b>Méthode : ${esc(no.nom)}</b><small>${no.etapes.length} étapes animées · ${esc(no.resume || "")}</small></span><span class="cb-meth-go">Voir la méthode →</span></button>`;
 // la section verte de la page Exercices : un menu par notion, dans l'ordre du programme
 function sectionCibles(ls, tel){
+  if (tel) return "";   // les exos ciblés (brouillon + calculatrice) se font sur ordinateur ou tablette
   const notions = NOTIONS_CIBLEES.filter(no => no.matiere === matiereActive && ls.some(l => l.cible === no.id));
   if (!notions.length) return "";
   return `<div class="exos-section cb-section"><h3>${petiteIcone(iconeExoCible()).replace('width="21" height="26"', 'width="16" height="20"')} Exercices ciblés</h3>
-    <p class="doux">Une notion à la fois : sa méthode animée, puis des exercices qui la travaillent sous toutes ses formes et dans des situations différentes.</p>
+    <p class="doux">Une notion à la fois : des exercices qui la travaillent sous toutes ses formes et dans des situations différentes.</p>
     <div class="exos-cats">${notions.map(no => { const lg = ls.filter(l => l.cible === no.id).sort((a, b) => (a.num || 0) - (b.num || 0)), faits = lg.filter(l => prog.exos[l.id] === (l.questions || []).length).length;
       return casierExos(matiereActive + "|cible|" + no.id, esc(no.nom), {n: lg.length, faits, mot: "exercice", c: COUL_CIBLE, ico: petiteIcone(iconeExoCible())},
-        carteMethodeCible(no) + (tel ? `<p class="cb-tel">Les ${lg.length} exercices ciblés de cette notion se font sur ordinateur ou tablette (il faut de la place pour le brouillon et la calculatrice).</p>` : `<div class="liste">${lg.map(carteCibleExos).join("")}</div>`), notions.length === 1); }).join("")}</div></div>`;
+        `<div class="liste">${lg.map(carteCibleExos).join("")}</div>`, notions.length === 1); }).join("")}</div></div>`;
 }
 // ouvre le menu d'une notion dans la page Exercices
 function allerNotionCible(no){
@@ -21636,7 +21753,7 @@ VUES["a-actus"] = function vueAActus(){
   zone().innerHTML = entete("Gérant", "Actus", monde_ ? `<button class="btn" type="button" id="nouvelle-monde">Ajouter une actu du monde</button>` : `<button class="btn" type="button" id="nouvelle-actu">Nouvelle actualité</button>`)
     + segment("sous-actu-g", [["helper", "Helper & classe"], ["monde", "Monde"]], sousActuG) + `
     <p id="statut" class="statut" role="status"></p>
-    ${monde_ ? `<p class="doux" style="max-width:75ch;margin:0">Les actualités du monde sont ajoutées automatiquement par le robot de Helper (GitHub, trois fois par jour), avec l'image d'aperçu de l'article. Tu peux en ajouter, les corriger ou les supprimer ; une actu ajoutée ici reçoit le dessin de sa rubrique. Chaque actu renvoie vers l'article du site source.</p><div class="mo-page">${grilleMonde(true)}</div>`
+    ${monde_ ? `<p class="doux" style="max-width:75ch;margin:0">Les actualités du monde sont ajoutées automatiquement par le robot de Helper (GitHub, trois fois par jour), avec l'image d'aperçu de l'article. Tu peux en ajouter, les corriger ou les supprimer ; une actu ajoutée ici reçoit le dessin de sa rubrique. Chaque actu renvoie vers l'article du site source.</p>${grilleMonde(true)}`
       : `<div id="liste-actus" style="display:flex;flex-direction:column;gap:20px"></div>`}`;
   zone().querySelectorAll("#sous-actu-g button").forEach(b => b.onclick = () => { sousActuG = b.dataset.v; vueAActus(); });
   if (!monde_){ dessinerActusAdmin(); $("#nouvelle-actu").onclick = () => ouvrirCompo(null); return; }

@@ -46,6 +46,11 @@ FLUX = [
     ("https://www.lemonde.fr/sport/rss_full.xml", "Le Monde", "sport", False),
     ("https://www.france24.com/fr/rss", "France 24", None, True),
     ("https://www.rfi.fr/fr/rss", "RFI", None, True),
+    ("https://www.20minutes.fr/feeds/rss-une.xml", "20 Minutes", None, True),
+    ("https://www.ouest-france.fr/rss/une", "Ouest-France", None, True),
+    ("https://www.rfi.fr/fr/afrique/rss", "RFI", "international", False),
+    ("https://www.rfi.fr/fr/science/rss", "RFI", "sciences", False),
+    ("https://www.rfi.fr/fr/environnement/rss", "RFI", "environnement", False),
     ("https://www.1jour1actu.com/feed", "1jour1actu", None, False),
     ("https://www.futura-sciences.com/rss/actualites.xml", "Futura", "sciences", False),
     ("https://www.numerama.com/feed/", "Numerama", "techno", False),
@@ -228,11 +233,15 @@ def main():
 
     candidats.sort(key=lambda c: c["score"], reverse=True)
     choisis, par_rub = [], {}
+    # d'abord les grands événements (repris par plusieurs médias ou à la une), puis quelques sujets plus légers
+    # (un seul média) pour que chaque rubrique soit vivante, sans en mettre trop
+    seuls = {}
     for c in candidats:
-        if len(choisis) >= 14: break
-        if par_rub.get(c["rub"], 0) >= 4: continue
-        # un événement repris par un seul média n'entre que s'il vient d'un flux « à la une » ou que sa rubrique est vide
-        if c["nb"] < 2 and not c["p"]["une"] and par_rub.get(c["rub"], 0) >= 1: continue
+        if len(choisis) >= 26: break
+        if par_rub.get(c["rub"], 0) >= 6: continue
+        if c["nb"] < 2 and not c["p"]["une"]:
+            if seuls.get(c["rub"], 0) >= 2 or not c["p"]["resume"]: continue
+            seuls[c["rub"]] = seuls.get(c["rub"], 0) + 1
         choisis.append(c); par_rub[c["rub"]] = par_rub.get(c["rub"], 0) + 1
 
     print(f"\n{len(recents)} articles récents, {len(groupes)} événements, {len(choisis)} retenus :")
@@ -254,7 +263,7 @@ def main():
     toutes = nouvelles + existantes
     for a in toutes: a.pop("_mots", None)
     toutes.sort(key=lambda a: (str(a.get("date", "")), str(a.get("heure", ""))), reverse=True)
-    toutes = toutes[:150]
+    toutes = toutes[:220]
     FICHIER.write_text(json.dumps(toutes, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     sources = sorted({s for _, s, _, _ in FLUX})
     FICHIER_MAJ.write_text(json.dumps({"le": maintenant.isoformat(timespec="minutes"), "ajoutees": len(nouvelles), "total": len(toutes), "sources": sources}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
