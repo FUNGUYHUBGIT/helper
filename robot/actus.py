@@ -253,7 +253,7 @@ def main():
         base = f"m-{jour}-{slug(p['titre'])}"; ident, k = base, 2
         while ident in ids: ident = f"{base}-{k}"; k += 1
         ids.add(ident)
-        nouvelles.append({"id": ident, "titre": p["titre"][:160], "resume": resume_court(p["resume"], p["titre"]), "categorie": c["rub"],
+        nouvelles.append({"id": ident, "titre": p["titre"][:400], "resume": resume_court(p["resume"], p["titre"]), "categorie": c["rub"],
                           "source": p["source"], "url": p["url"], "date": jour, "heure": p["date"].astimezone(timezone.utc).isoformat(timespec="minutes"),
                           "image": image or p["image"] if (image or p["image"] or "").startswith("https://") else "", "icone": icone, "aussi": c["aussi"],
                           "importance": round(c["score"], 1), "ajoutePar": "robot"})
