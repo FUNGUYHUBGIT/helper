@@ -47,7 +47,6 @@ FLUX = [
     ("https://www.france24.com/fr/rss", "France 24", None, True),
     ("https://www.rfi.fr/fr/rss", "RFI", None, True),
     ("https://www.20minutes.fr/feeds/rss-une.xml", "20 Minutes", None, True),
-    ("https://www.ouest-france.fr/rss/une", "Ouest-France", None, True),
     ("https://www.rfi.fr/fr/afrique/rss", "RFI", "international", False),
     ("https://www.rfi.fr/fr/science/rss", "RFI", "sciences", False),
     ("https://www.rfi.fr/fr/environnement/rss", "RFI", "environnement", False),
@@ -72,7 +71,7 @@ INDICES = {
 ECARTES = ["viol ", "violee", "violees", "viols", "pedocrim", "pedophil", "sexuel", "inceste", "proxenet", "porno", "suicid", "decapit", "tortur", "egorg", "feminicide",
            "meurtre", "meurtri", "assassin", "poignard", "fait divers", "faits divers", "horoscope", "jeu concours", "bon plan", "code promo", " promo ", " soldes",
            "en direct", "direct.", "direct -", " live ", "replay", "podcast", "revue de presse", "quiz", "mots croises", "programme tv", "abonnez", "newsletter",
-           "cadavre", "corps sans vie", " pendu", " noye", "enlevement", "kidnapp", " otage"]
+           "revivez", "cadavre", "corps sans vie", " pendu", " noye", "enlevement", "kidnapp", " otage"]
 MOTS_VIDES = set("""le la les un une des du de d l a au aux et ou en dans sur pour par avec sans sous ce cet cette ces son sa ses leur leurs qui que quoi dont ne pas plus moins
 est sont ete etre fait faire apres avant entre contre vers chez comme mais aussi tres tout tous toute toutes selon face pourquoi comment quand alors deja encore
 il elle ils elles on nous vous je se s y n qu c ans an jour jours an nouvelle nouveau nouveaux nouvelles premier premiere deux trois video info infos direct""".split())
@@ -238,7 +237,7 @@ def main():
     seuls = {}
     for c in candidats:
         if len(choisis) >= 26: break
-        if par_rub.get(c["rub"], 0) >= 6: continue
+        if par_rub.get(c["rub"], 0) >= (3 if c["rub"] in ("sport", "culture") else 6): continue
         if c["nb"] < 2 and not c["p"]["une"]:
             if seuls.get(c["rub"], 0) >= 2 or not c["p"]["resume"]: continue
             seuls[c["rub"]] = seuls.get(c["rub"], 0) + 1
