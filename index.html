@@ -3898,6 +3898,54 @@ select:disabled{cursor:default}
 /* pastille de classe sur l'icône */
 .ico-classe{position:relative;display:inline-flex;flex:none}
 .ico-classe>b{position:absolute;right:-7px;bottom:-5px;min-width:20px;padding:1px 4px;border-radius:7px;background:var(--cc);color:#fff;font:800 .62rem/1.25 var(--f-mono);text-align:center;box-shadow:0 0 0 2px var(--surface);letter-spacing:0}
+/* ===== Exercices ciblés (vert) ===== */
+.cb-section>h3 svg{vertical-align:-3px}
+.carte-cible .cb-num{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;width:44px;height:46px;border-radius:12px;background:linear-gradient(160deg,#4cc47c,#2a8f53);color:#fff;font:800 1.05rem/1 var(--f-mono);box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.carte-cible .cb-num small{font:700 .5rem/1 var(--f-mono);text-transform:uppercase;letter-spacing:.08em;opacity:.85;margin-bottom:3px}
+.carte-cible .cb-pre{color:#3fb36b;font-weight:700}
+html[data-theme="clair"] .carte-cible .cb-pre{color:#23864a}
+.carte-cible:hover{border-color:color-mix(in srgb,#3fb36b 55%,var(--ligne))}
+.cb-meth{display:flex;align-items:center;gap:12px;width:100%;margin:2px 0 10px;padding:11px 14px;border-radius:14px;border:1px solid color-mix(in srgb,#3fb36b 45%,var(--ligne));background:linear-gradient(100deg,color-mix(in srgb,#3fb36b 16%,var(--surface)),var(--surface) 70%);color:var(--texte);font:inherit;text-align:left;cursor:pointer;transition:transform .15s,box-shadow .2s}
+.cb-meth:hover{transform:translateY(-1px);box-shadow:0 6px 18px color-mix(in srgb,#3fb36b 22%,transparent)}
+.cb-meth-ic{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#3fb36b;box-shadow:0 0 0 5px color-mix(in srgb,#3fb36b 20%,transparent)}
+.cb-meth-ic svg{width:18px;height:18px;fill:#fff;margin-left:2px}
+.cb-meth-txt{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}.cb-meth-txt small{color:var(--doux);font-size:.82rem}
+.cb-meth-go{flex:none;font-size:.85rem;font-weight:700;color:#3fb36b}
+html[data-theme="clair"] .cb-meth-go{color:#23864a}
+@media (max-width:640px){.cb-meth-go{display:none}}
+.cb-tel{margin:4px 2px 2px;font-size:.88rem;color:var(--doux)}
+.mt-page.cible{--mc:#3fb36b}
+.mt-page.cible .mt-anim-tete .mono{color:#6fd39a}
+.mc-formule{margin:12px 0;padding:12px 16px;border-radius:12px;background:color-mix(in srgb,#3fb36b 10%,var(--surface));border:1px solid color-mix(in srgb,#3fb36b 40%,transparent);font:700 1.25rem var(--f-mono);text-align:center;letter-spacing:.02em}
+.mc-formule .v,.mc-l .v,.mc-fig .lab.v{color:#3fb36b;fill:#3fb36b}.mc-formule .o,.mc-l .o,.mc-fig .lab.o{color:#e8a33a;fill:#e8a33a}.mc-formule .r,.mc-l .r,.mc-fig .lab.r{color:#e86f9a;fill:#e86f9a}
+.mc-papier .v{color:#1d8a4a}.mc-papier .o{color:#b5700f}.mc-papier .r{color:#c2185b}
+/* figures des méthodes animées */
+.mc-scene{min-height:400px}
+.mc-fig{display:flex;justify-content:center;margin:0 0 12px}
+.mc-fig svg{width:100%;max-width:340px;height:auto;overflow:visible}
+.mc-fig .fg{fill:none;stroke:var(--texte);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+.mc-fig .fin{fill:none;stroke:var(--doux);stroke-width:1.4}
+.mc-fig .pt{fill:var(--texte)}
+.mc-fig text{fill:var(--texte);font:700 14px var(--f-mono)}
+.mc-fig .lab{font-size:13px}
+.mc-fig [data-k]{transition:opacity .45s,stroke .35s,fill .35s,stroke-width .35s,stroke-dashoffset 1.1s ease}
+.mc-fig .cache{opacity:0}.mc-fig .cache.on{opacity:1}
+.mc-fig .hl,.mc-fig .hl2,.mc-fig .hl3{fill:none;stroke:transparent;stroke-width:5;stroke-linecap:round}
+.mc-fig .hl.on{stroke:#3fb36b}.mc-fig .hl2.on{stroke:#e8a33a}.mc-fig .hl3.on{stroke:#e86f9a}
+.mc-fig .zone{fill:transparent;stroke:none}.mc-fig .zone.on{fill:color-mix(in srgb,#3fb36b 26%,transparent)}.mc-fig .zone2.on{fill:color-mix(in srgb,#e8a33a 28%,transparent)}
+.mc-fig .trace{stroke-dasharray:var(--L,800);stroke-dashoffset:var(--L,800)}.mc-fig .trace.on{stroke-dashoffset:0}
+.mc-fig .bouge{transition:transform .9s cubic-bezier(.4,0,.2,1),opacity .45s}
+.mc-papier{font-size:14px;line-height:1.6;background-image:none;padding:12px 16px}
+.mc-papier .mt-mono{display:block;margin-bottom:4px}
+.mc-l{visibility:hidden;padding:1px 0;font-family:var(--f-mono);font-size:13.5px}
+.mc-l:empty{display:none}
+.mc-l.vu{visibility:visible;animation:mc-ecrit .75s steps(28,end) both}
+.mc-l.note{font-family:inherit;font-style:italic;color:#6b6152;font-size:13px}
+.mc-l.res{width:fit-content;max-width:100%;margin:4px 0;padding:3px 10px;border:2px solid #3fb36b;border-radius:8px;background:rgba(63,179,107,.1)}
+.mc-l [data-k]{transition:background .3s;border-radius:4px}.mc-l [data-k].on{background:rgba(63,179,107,.25)}
+@keyframes mc-ecrit{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@media (prefers-reduced-motion:reduce){.mc-l.vu{animation:none}}
+/* @@CSS-CIBLES-FIN */
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -8451,7 +8499,7 @@ const brancherFiltres = r => { zone().querySelectorAll(".filtres-pc button").for
 const verrou = quoi => `<div class="verrou"><h3>Réservé à la 3C</h3><p class="doux">${quoi} n'est disponible que pour les élèves de la classe de 3C. Si tu en fais partie, demande au gérant de vérifier ton code d'accès.</p></div>`;
 // onglets pas encore terminés
 const EN_CHANTIER = ["defi"];
-const VERSION_SITE = "2.81";
+const VERSION_SITE = "2.82";
 document.querySelectorAll("[data-num-version]").forEach(e => e.textContent = VERSION_SITE + (APPLI_NATIVE ? " · appli " + APPLI_NATIVE : VIEILLE_APPLI ? " · ancienne appli" : ""));
 const BANDEAU_CHANTIER = `<div class="bandeau-chantier" role="note"><span class="bandeau-chantier-ico" aria-hidden="true">🚧</span><span><b>Onglet en construction.</b> Il n'est pas terminé : son contenu peut changer, être incomplet ou contenir des erreurs.</span></div>`;
 const enConstruction = (titre, texte) => `<div class="construction"><span class="badge accent">En construction</span><h3>${titre}</h3><p class="doux" style="max-width:62ch">${texte}</p></div>`;
@@ -8955,7 +9003,8 @@ VUES.exos = function vueExos(){
   const autreClasse = filtreClasse !== 3, toutesM = toutesMat.filter(l => classeSerie(l) === filtreClasse);
   const toutes = toutesM.filter(l => (!filtreNiveau || niveauSerie(l) === filtreNiveau) && !(tel && estPrecis(l)));
   const tri = (a, b) => niveauSerie(a) - niveauSerie(b) || String(a.titre).localeCompare(String(b.titre), "fr", {numeric: true});
-  const ch = toutes.filter(l => !estPrecis(l)).sort(tri), ty = toutes.filter(estPrecis).sort(tri), nbTypesCaches = tel ? toutesM.filter(estPrecis).length : 0;
+  const ch = toutes.filter(l => !estPrecis(l)).sort(tri), ty = toutes.filter(l => estPrecis(l) && !estCible(l)).sort(tri), nbTypesCaches = tel ? toutesM.filter(l => estPrecis(l) && !estCible(l)).length : 0;
+  const cbs = toutesM.filter(l => estCible(l) && (!filtreNiveau || niveauSerie(l) === filtreNiveau));
   const carteChaine = carteChaineExos, carteType = carteTypeExos;
   // chaque section est rangée par groupes (thèmes du programme), dans l'ordre alphabétique
   // chaque section est rangée en menus déroulants (un par thème), comme les sujets du DNB
@@ -8973,17 +9022,19 @@ VUES.exos = function vueExos(){
       <span class="ec-num">${c}<sup>e</sup></span>
       <span class="ec-txt"><b>${NOMS_CLASSE[c]}${c === 3 ? ` <em>Brevet</em>` : ""}</b><small>${ls.length} série${ls.length > 1 ? "s" : ""}${f ? ` · ${f} terminée${f > 1 ? "s" : ""}` : ""}</small><i class="ec-barre"><i style="width:${pct}%"></i></i></span></button>`; }).join("")}</div>` : "";
   zone().innerHTML = entete("Exercices", "S'entraîner") + filtres() + `<div class="exos-wrap">` + barreRechercheExos() + `<div id="exos-res"></div><div id="exos-corps">` + ongletsClasse + (tel && !autreClasse ? notePcExos(nbTypesCaches, nbDcCaches) : "") + dictees + dcs + (toutesM.length ? `
-    <div class="exos-filtres">${tel ? "" : segment("filtre-exos", [["tous", "Tous"], ["chaine", `Exercices en chaîne (${ch.length})`], ["type", `Problèmes (${ty.length})`]], filtreExos)}
+    <div class="exos-filtres">${tel ? "" : segment("filtre-exos", [["tous", "Tous"], ...(cbs.length ? [["cible", `Exercices ciblés (${cbs.length})`]] : []), ["chaine", `Exercices en chaîne (${ch.length})`], ["type", `Problèmes (${ty.length})`]], filtreExos)}
     ${segment("filtre-niveau", [["0", "Tous niveaux"], ...NIVEAUX_SERIE.map(([k, t]) => [String(k), t])], String(filtreNiveau))}</div>
-    ${!ch.length && !ty.length ? `<div class="vide">Aucune série de ce niveau en ${nomMatiere(matiereActive)}.</div>` : ""}
-    ${filtreExos !== "type" || tel ? section(`${iconeExoChaine().replace('width="36" height="44"', 'width="16" height="20"')} Exercices en chaîne`, "Plusieurs questions différentes qui s'enchaînent, une à la fois.", ch, carteChaine, "chaine") : ""}
-    ${filtreExos !== "chaine" && !tel ? section(`${iconeExoType().replace('width="36" height="44"', 'width="16" height="20"')} Problèmes`, "Comme au brevet : un grand énoncé, des documents et des questions numérotées. Les valeurs changent à chaque essai.", ty, carteType, "type") : ""}`
+    ${!ch.length && !ty.length && !cbs.length ? `<div class="vide">Aucune série de ce niveau en ${nomMatiere(matiereActive)}.</div>` : ""}
+    ${filtreExos === "tous" || filtreExos === "cible" || tel ? sectionCibles(cbs, tel) : ""}
+    ${filtreExos === "tous" || filtreExos === "chaine" || tel ? section(`${iconeExoChaine().replace('width="36" height="44"', 'width="16" height="20"')} Exercices en chaîne`, "Plusieurs questions différentes qui s'enchaînent, une à la fois.", ch, carteChaine, "chaine") : ""}
+    ${(filtreExos === "tous" || filtreExos === "type") && !tel ? section(`${iconeExoType().replace('width="36" height="44"', 'width="16" height="20"')} Problèmes`, "Comme au brevet : un grand énoncé, des documents et des questions numérotées. Les valeurs changent à chaque essai.", ty, carteType, "type") : ""}`
     : dictees || dcs || nbDcCaches ? "" : `<div class="vide">Aucun exercice en ${nomMatiere(matiereActive)} pour le moment.</div>`) + `</div></div>`;
   brancherFiltres(vueExos); brancherCasiersExos(zone()); brancherRechercheExos(vueExos);
   zone().querySelectorAll("[data-pc-meth]").forEach(b => b.onclick = () => b.dataset.pcMeth === "dc" ? ouvrirMethodeDc() : ouvrirMethodeDictee());
   zone().querySelectorAll("#filtre-exos button").forEach(b => b.onclick = () => { filtreExos = b.dataset.v; vueExos(); });
   zone().querySelectorAll("#filtre-niveau button").forEach(b => b.onclick = () => { filtreNiveau = +b.dataset.v; vueExos(); });
   zone().querySelectorAll("[data-classe]").forEach(b => b.onclick = () => { filtreClasse = +b.dataset.classe; vueExos(); });
+  zone().querySelectorAll("[data-meth-cible]").forEach(b => b.onclick = () => ouvrirMethodeCible(b.dataset.methCible));
   if (dictees) brancherDictees(vueExos);
   brancherCartesExos(zone().querySelector("#exos-corps"));
   if (rechercheExos.trim()) majRechercheExos();
@@ -9050,7 +9101,7 @@ function majRechercheExos(){
   toutesSeries().forEach(l => { const pre = estPrecis(l); if (pre ? !(l.questions || []).length : !l.exos.length) return; if (pre && tel) return;
     const sc = noter(pre ? nomExoType(l) : l.titre, [groupeSerie(l), l.theme, nomMatiere(l.matiere), pre ? "probleme" : "exercice en chaine"].join(" "),
       savoirDe(l).join(" ") + " " + (pre ? (l.enonce || "") + " " + l.questions.map(x => x.q).join(" ") : l.exos.map(x => x.q).join(" ")));
-    if (sc) items.push({sc, m: l.matiere, html: pre ? carteTypeExos(l) : carteChaineExos(l)}); });
+    if (sc) items.push({sc, m: l.matiere, html: pre ? (estCible(l) ? carteCibleExos(l) : carteTypeExos(l)) : carteChaineExos(l)}); });
   if (!tel){
     SUJETS_DC.forEach(d => { const sc = noter(d.problematique + " " + d.sujet, d.theme + " histoire developpement construit dc", d.parties.map(p => p.titre).join(" ") + " " + d.acteurs.join(" "));
       if (sc) items.push({sc, m: "histoire", html: carteDc(d)}); });
@@ -10054,7 +10105,7 @@ function toutesSeries(){
   const parId = Object.fromEntries(serDb.map(x => [x.id, x]));
   const valide = x => x && typeof x.titre === "string" && (Array.isArray(x.exos) || (estPrecis(x) && Array.isArray(x.questions))) && MATIERES.some(m => m.id === x.matiere);
   const s = LECONS_INTEGREES.filter(l => !(parId[l.id] && parId[l.id].supprime)).map(l => valide(parId[l.id]) ? {...parId[l.id], integree: true, modifiee: true} : {id: l.id, matiere: l.matiere, titre: l.titre, exos: l.exos, integree: true});
-  EXOS_TYPES_INTEGRES.filter(t => !(parId[t.id] && parId[t.id].supprime)).forEach(t => s.push(valide(parId[t.id]) ? {...parId[t.id], integree: true, modifiee: true} : {...t, exos: [], integree: true}));
+  EXOS_TYPES_INTEGRES.filter(t => !(parId[t.id] && parId[t.id].supprime)).forEach(t => s.push(valide(parId[t.id]) ? {...(t.cible ? {cible: t.cible, num: t.num, forme: t.forme} : {}), ...parId[t.id], integree: true, modifiee: true} : {...t, exos: [], integree: true}));
   SERIES_INTEGREES.filter(t => !(parId[t.id] && parId[t.id].supprime)).forEach(t => s.push(valide(parId[t.id]) ? {...parId[t.id], integree: true, modifiee: true} : {...t, integree: true}));
   const integre = id => LECONS_INTEGREES.some(l => l.id === id) || EXOS_TYPES_INTEGRES.some(t => t.id === id) || SERIES_INTEGREES.some(t => t.id === id);
   serDb.filter(x => !x.supprime && valide(x) && !integre(x.id)).forEach(x => s.push({...x, exos: Array.isArray(x.exos) ? x.exos : []}));
@@ -18425,7 +18476,7 @@ function brancherDm(f){
    - réponse : « =formule » pour un nombre (ex. =a*b+c), sinon le ou les textes acceptés séparés par « / ». */
 const estPrecis = s => !!s && s.type === "precis";
 // Nom affiché d'un exercice type : « Thème : nom de l'exercice »
-const nomExoType = s => s.theme ? `${s.theme} : ${s.titre}` : s.titre;
+const nomExoType = s => s.cible ? `Exo ciblé ${String(s.num || 0).padStart(2, "0")} : ${s.titre}` : s.theme ? `${s.theme} : ${s.titre}` : s.titre;
 const THEMES_TYPES = {
   maths: ["Calcul numérique", "Calcul littéral", "Développement", "Factorisation", "Équations", "Inéquations", "Fonctions", "Proportionnalité", "Pourcentages", "Pythagore", "Thalès", "Trigonométrie", "Aires et volumes", "Statistiques", "Probabilités", "Arithmétique", "Grandeurs et mesures"],
   francais: ["Compréhension de texte", "Réécriture", "Grammaire", "Conjugaison", "Vocabulaire", "Figures de style", "Rédaction"],
@@ -18616,10 +18667,10 @@ function lancerExoType(s, vals){
   const lignes = feuilleDe(s) === "lignes";
   const att = qs.map(q => lignes ? null : attenduDe(q, vals));
   const feuille = {kind: "module", type: "fiche-maths", titre: "Brouillon et calculatrice", consigne: "", lignes: "", vides: 6, outils: true, calcul: true};
-  zone().innerHTML = entete(esc(nomMatiere(s.matiere) + " · Problème"), esc(nomExoType(s))) + `
+  zone().innerHTML = entete(esc(nomMatiere(s.matiere) + (s.cible ? " · Exo ciblé · " + ((notionCible(s.cible) || {}).nom || s.theme) : " · Problème")), esc(nomExoType(s))) + `
     <div class="exo-type-page${lignes ? "" : " et-calc"}${s.matiere === "maths" ? " et-maths" : ""}">
       ${htmlSavoir(s)}
-      <div class="et-dispo"><div class="et-enonce${s.matiere === "maths" ? " papier-maths" : ""}"><div class="rangee" style="justify-content:space-between"><span class="et-etiquette">${iconeExoType()}<span><b>Exercice</b><span class="doux"> · ${qs.length} question${qs.length > 1 ? "s" : ""}</span></span></span>
+      <div class="et-dispo"><div class="et-enonce${s.matiere === "maths" ? " papier-maths" : ""}"><div class="rangee" style="justify-content:space-between"><span class="et-etiquette">${s.cible ? iconeExoCible() : iconeExoType()}<span><b>Exercice</b><span class="doux"> · ${qs.length} question${qs.length > 1 ? "s" : ""}</span></span></span>
         <button type="button" class="mini-btn" id="et-autres" title="Le même exercice avec d'autres valeurs (la feuille est effacée)">↻ Autres valeurs</button></div>
         <div class="et-texte">${esc(remplirTexte(s.enonce, vals)).replace(/\n/g, "<br>")}</div>
         ${htmlDocs(s.docs, vals)}
@@ -18628,7 +18679,7 @@ function lancerExoType(s, vals){
       <div class="et-feuille">${htmlCopie({titre: "Ma copie", lignes: Math.max(18, qs.length * 4 + 4)})}</div></div>`
       : `<aside class="et-brouillon">${rendreModule(feuille)}</aside></div>`}
       <p class="statut" id="et-msg" role="status"></p>
-      <div class="rangee"><button class="btn" type="button" id="et-verifier">Vérifier mes réponses</button><button class="btn sec" type="button" id="et-retour">Autres exercices</button></div>
+      <div class="rangee"><button class="btn" type="button" id="et-verifier">Vérifier mes réponses</button><button class="btn sec" type="button" id="et-retour">Autres exercices</button>${s.cible && notionCible(s.cible) ? `<button class="btn sec" type="button" id="et-meth">📘 Revoir la méthode</button>` : ""}</div>
       <div id="et-bilan"></div>
     </div>`;
   afficherDocs(zone()); brancherSavoir(zone());
@@ -18639,7 +18690,8 @@ function lancerExoType(s, vals){
   zone().addEventListener("fm-reponses", () => { const r = lireReponsesFiche(fiche()); msg(`Réponses sélectionnées : ${Object.keys(r).sort().join(", ") || "aucune"} sur ${qs.length}.`, true); });
   let deja = false;
   deuxClics($("#et-autres"), () => lancerExoType(s));
-  $("#et-retour").onclick = () => changerVue("exos");
+  $("#et-retour").onclick = () => { const no = s.cible && notionCible(s.cible); if (no) allerNotionCible(no); else changerVue("exos"); };
+  if ($("#et-meth")) $("#et-meth").onclick = () => ouvrirMethodeCible(s.cible, s.id);
   $("#et-verifier").onclick = () => {
     const reps = lignes ? {} : lireReponsesFiche(fiche()), copie = lignes ? lireCopie(zone()) : []; let score = 0;
     zone().querySelectorAll(".fm-bloc[data-rep]").forEach(b => b.classList.remove("rep-juste", "rep-faux"));
@@ -19500,7 +19552,7 @@ function numeroLibre(theme, matiere, id){
 }
 function ouvrirExoType(s){
   rafraichir = null;
-  et = s ? {id: s.id, integree: !!s.integree, matiere: s.matiere, feuille: feuilleDe(s), theme: s.theme || "", docs: structuredClone(s.docs || []), titre: s.titre || "", enonce: s.enonce || "", variables: s.variables || "", questions: (s.questions || []).map(q => ({...nouvelleQuestionType(), ...q, arrondi: q.arrondi ?? ""})), savoir: savoirDe(s).join("\n"), groupe: s.groupe || "", niveau: s.niveau || 0}
+  et = s ? {id: s.id, integree: !!s.integree, matiere: s.matiere, feuille: feuilleDe(s), theme: s.theme || "", docs: structuredClone(s.docs || []), titre: s.titre || "", enonce: s.enonce || "", variables: s.variables || "", questions: (s.questions || []).map(q => ({...nouvelleQuestionType(), ...q, arrondi: q.arrondi ?? ""})), savoir: savoirDe(s).join("\n"), groupe: s.groupe || "", niveau: s.niveau || 0, cible: s.cible || "", num: s.num || 0, forme: s.forme || ""}
     : {id: null, matiere: matiereActive, feuille: feuilleDe({matiere: matiereActive}), theme: "", docs: [], titre: "", enonce: "", variables: "", savoir: "", questions: [nouvelleQuestionType(), nouvelleQuestionType()]};
   if (!et.questions.length) et.questions.push(nouvelleQuestionType());
   dessinerExoType();
@@ -19768,7 +19820,7 @@ function brancherExoType(){
     const savoir = String(et.savoir || "").split("\n").map(l => l.trim()).filter(Boolean);
     try {
       await db.doc("series/" + id).set({type: "precis", feuille: et.feuille, matiere: et.matiere, theme: et.theme.trim(), docs: et.docs.filter(d => d.fig && (d.fig.type !== "image" || d.fig.id || d.fig.ref || d.fig.url)), titre: et.titre.trim(), enonce: et.enonce.trim(), variables: et.variables.trim(), questions, savoir,
-        ...(et.groupe ? {groupe: et.groupe} : {}), ...(et.niveau ? {niveau: et.niveau} : {}), exos: [], majLe: new Date().toISOString()});
+        ...(et.groupe ? {groupe: et.groupe} : {}), ...(et.niveau ? {niveau: et.niveau} : {}), ...(et.cible ? {cible: et.cible, num: et.num, forme: et.forme} : {}), exos: [], majLe: new Date().toISOString()});
       matiereActive = et.matiere; et = null; Formes.succes(); changerVue("g-exos"); statut("Problème enregistré.", true);
     } catch (e){ btn.disabled = false; statut("Enregistrement impossible : " + (e.message || e), false); }
   };
@@ -19933,6 +19985,138 @@ const EXOS_TYPES_INTEGRES = [
   {"id": "t5-billes", "type": "precis", "matiere": "maths", "theme": "Statistiques et probabilités", "titre": "Le sac de billes", "niveau": 2, "variables": "r = 3..8\nv = 2..6\nj = 1..5\n? r > j", "enonce": "Un sac opaque contient {r} billes rouges, {v} billes vertes et {j} billes jaunes, indiscernables au toucher (document 1). On tire une bille au hasard.", "docs": [{"titre": "Le contenu du sac", "fig": {"type": "tableau", "entete": true, "lignes": [["Couleur", "Rouge", "Verte", "Jaune"], ["Nombre de billes", "{r}", "{v}", "{j}"]], "legende": ""}}], "questions": [{"q": "Combien y a-t-il de billes dans le sac ?", "rep": "=r+v+j", "arrondi": "", "unite": "billes", "exp": "{r} + {v} + {j} = {=r+v+j} billes."}, {"q": "Quelle est la probabilité de tirer une bille rouge ? Donne un nombre décimal arrondi au centième.", "rep": "=r/(r+v+j)", "arrondi": 2, "unite": "", "exp": "{r} ÷ {=r+v+j} ≈ {=r/(r+v+j)}."}, {"q": "Quelle est la probabilité de ne pas tirer une bille verte ? Arrondis au centième.", "rep": "=1-v/(r+v+j)", "arrondi": 2, "unite": "", "exp": "1 − {v}/{=r+v+j} = {=r+j}/{=r+v+j} ≈ {=1-v/(r+v+j)}."}, {"q": "Combien de billes jaunes faut-il ajouter pour que la probabilité de tirer une jaune soit égale à celle de tirer une rouge ?", "rep": "=r-j", "arrondi": "", "unite": "billes", "exp": "Il faut autant de jaunes que de rouges : {r} − {j} = {=r-j} billes à ajouter."}, {"q": "On remet la bille et on tire deux fois de suite. Quelle est la probabilité d'obtenir deux billes rouges ? Arrondis au centième.", "rep": "=(r/(r+v+j))^2", "arrondi": 2, "unite": "", "exp": "Avec remise : ({r}/{=r+v+j})² ≈ {=(r/(r+v+j))^2}."}], "savoir": ["Savoir calculer une probabilité", "Connaître l'événement contraire", "Savoir étudier deux tirages avec remise", "Connaître les valeurs possibles d'une probabilité"]},
   {"id": "t5-conserve", "type": "precis", "matiere": "maths", "theme": "Grandeurs et mesures", "titre": "La boîte de conserve", "niveau": 2, "variables": "r = 3..6\nh = 8..14", "enonce": "Une usine fabrique des boîtes de conserve cylindriques de rayon {r} cm et de hauteur {h} cm (document 1). On prendra π ≈ 3,14.", "docs": [{"titre": "Fiche technique de la boîte", "fig": {"type": "tableau", "entete": true, "lignes": [["Forme", "Rayon", "Hauteur"], ["Cylindre", "{r} cm", "{h} cm"]], "legende": "Volume d'un cylindre : V = π × r² × h."}}], "questions": [{"q": "Quelle est l'aire du disque de base, en cm² ? Arrondis au dixième.", "rep": "=3.14*r^2", "arrondi": 1, "unite": "cm²", "exp": "3,14 × {r}² ≈ {=3.14*r^2;1} cm²."}, {"q": "Quel est le volume de la boîte, en cm³ ? Arrondis à l'unité.", "rep": "=3.14*r^2*h", "arrondi": 0, "unite": "cm³", "exp": "{=3.14*r^2;1} × {h} ≈ {=3.14*r^2*h;0} cm³."}, {"q": "Convertis ce volume en litres, arrondi au centième (1 L = 1 000 cm³).", "rep": "=3.14*r^2*h/1000", "arrondi": 2, "unite": "L", "exp": "{=3.14*r^2*h;0} ÷ 1 000 ≈ {=3.14*r^2*h/1000} L."}, {"q": "Quelle surface de métal faut-il pour fabriquer l'étiquette qui fait le tour de la boîte (la surface latérale), en cm² ? Arrondis à l'unité.", "rep": "=2*3.14*r*h", "arrondi": 0, "unite": "cm²", "exp": "Périmètre × hauteur = 2 × 3,14 × {r} × {h} ≈ {=2*3.14*r*h;0} cm²."}, {"q": "Si on double le rayon, par combien le volume est-il multiplié ?", "rep": "=4", "arrondi": "", "unite": "", "phrase": false, "exp": "Le rayon est au carré dans la formule : 2² = 4."}], "savoir": ["Savoir calculer l'aire d'un disque", "Savoir calculer le volume d'un cylindre", "Savoir calculer le périmètre d'un cercle", "Savoir convertir des volumes en litres"]}
 ];
+// @@CIBLES-DEBUT
+// petites aides pour dessiner les figures des méthodes animées
+// étiquette : [x, y, texte, clé (cachée jusqu'à « on »), ancre, classe de couleur]
+const mcLab = (labs = []) => labs.map(([x, y, t, k, an, c]) => `<text class="lab${c ? " " + c : ""}${k ? " cache" : ""}"${k ? ` data-k="${k}"` : ""} x="${x}" y="${y}"${an ? ` text-anchor="${an}"` : ""}>${t}</text>`).join("");
+// triangle rectangle en A (en bas à gauche), B en haut, C à droite
+const mcTriR = (o = {}) => { const [a, b, c] = o.n || ["A", "B", "C"]; return `<svg viewBox="0 0 340 215">
+  <path class="fg${o.trace ? " trace" : ""}" data-k="tri" style="--L:960" d="M60 180 L60 40 L290 180 Z"/>
+  <path class="fg${o.droitCache ? " cache" : ""}" data-k="droit" d="M60 163 h17 v17"/>
+  <line class="hl" data-k="hyp" x1="60" y1="40" x2="290" y2="180"/><line class="hl2" data-k="c1" x1="60" y1="40" x2="60" y2="180"/><line class="hl3" data-k="c2" x1="60" y1="180" x2="290" y2="180"/>
+  <text x="46" y="200">${a}</text><text x="46" y="36">${b}</text><text x="296" y="200">${c}</text>${mcLab(o.lab)}</svg>`; };
+
+const NOTIONS_CIBLEES = [
+  {id: "pythagore", matiere: "maths", nom: "Théorème de Pythagore", resume: "calculer une longueur, prouver qu'un triangle est rectangle ou non",
+    etapes: [
+      {t: "Repérer le triangle rectangle", ic: "📐", leg: "On repère l'angle droit, puis le côté qui lui fait face : l'hypoténuse.",
+        html: `<p>Le théorème de Pythagore ne s'utilise <b>que dans un triangle rectangle</b>. Avant tout calcul, on cherche :</p>
+          <ul class="mt-check"><li><b>L'angle droit</b> : le petit carré sur la figure, ou une phrase de l'énoncé (« rectangle en A », « perpendiculaire », « le mur est vertical et le sol horizontal »).</li><li><b>L'hypoténuse</b> : le côté <b>en face</b> de l'angle droit. C'est toujours le plus long des trois côtés.</li></ul>
+          <p class="mt-astuce">Dans une situation concrète (échelle, rampe, écran…), dessine un petit triangle à main levée et code l'angle droit : on voit tout de suite l'hypoténuse.</p>`,
+        anim: {fig: mcTriR({trace: true, droitCache: true, lab: [[180, 98, "hypoténuse", "hyp", "start", "v"]]}), titre: "Je repère",
+          lignes: [{t: "", on: "tri", p: 1300}, {t: "Le triangle ABC est rectangle en A.", on: "droit"}, {t: "Le côté en face de l'angle droit est [BC].", on: "hyp"}, {t: "[BC] est l'<b class='v'>hypoténuse</b> : c'est le plus long côté.", c: "res"}]}},
+      {t: "Écrire l'égalité", ic: "✎", leg: "Le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés.",
+        html: `<p>Si le triangle ABC est rectangle en A, alors :</p>
+          <div class="mc-formule"><span class="v">BC²</span> = <span class="o">AB²</span> + <span class="r">AC²</span></div>
+          <p>En mots : <b>le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés</b>.</p>
+          <ul class="mt-check"><li>L'hypoténuse est <b>seule</b> d'un côté du signe =.</li><li>Les deux autres côtés sont <b>additionnés</b> de l'autre côté.</li><li>« ² » veut dire « au carré » : 6² = 6 × 6 = 36 (et pas 6 × 2).</li></ul>`,
+        anim: {fig: mcTriR({lab: [[180, 98, "BC", "hyp", "start", "v"], [48, 114, "AB", "c1", "end", "o"], [175, 202, "AC", "c2", "middle", "r"]]}), titre: "L'égalité de Pythagore",
+          lignes: [{t: "L'hypoténuse au carré…", on: "hyp"}, {t: "<span class='v'>BC²</span> = …", p: 900}, {t: "… est égale à la somme des carrés des deux autres côtés :", on: "c1 c2"}, {t: "<span class='v'>BC²</span> = <span class='o'>AB²</span> + <span class='r'>AC²</span>", c: "res"}]}},
+      {t: "Calculer l'hypoténuse", ic: "＋", leg: "On remplace par les longueurs, on additionne, puis on prend la racine carrée.",
+        html: `<p>On connaît les deux côtés de l'angle droit : on <b>additionne</b> leurs carrés, puis on prend la <b>racine carrée</b> (touche √ de la calculatrice).</p>
+          <ol class="mt-plan"><li><b>Phrase d'introduction</b><span>« Dans le triangle ABC rectangle en A, d'après le théorème de Pythagore : »</span></li><li><b>L'égalité</b><span>BC² = AB² + AC²</span></li><li><b>On remplace et on calcule</b><span>BC² = 6² + 8² = 36 + 64 = 100</span></li><li><b>La racine carrée</b><span>BC = √100 = 10 cm (si ça ne tombe pas juste : BC ≈ … arrondi comme demandé)</span></li></ol>
+          <p class="mt-astuce">Vérifie toujours : l'hypoténuse trouvée doit être plus longue que les deux autres côtés.</p>`,
+        anim: {fig: mcTriR({lab: [[48, 114, "6 cm", "", "end", "o"], [175, 202, "8 cm", "", "middle", "r"], [180, 98, "? → 10 cm", "res", "start", "v"]]}), titre: "Ma rédaction",
+          lignes: [{t: "Dans le triangle ABC rectangle en A, d'après le théorème de Pythagore :", on: "droit", c: "note"}, {t: "BC² = AB² + AC²"}, {t: "BC² = <span class='o'>6²</span> + <span class='r'>8²</span>", on: "c1 c2"}, {t: "BC² = 36 + 64 = 100"}, {t: "BC = √100", on: "hyp"}, {t: "BC = <b class='v'>10 cm</b>", on: "res", c: "res"}]}},
+      {t: "Calculer un côté de l'angle droit", ic: "−", leg: "On connaît l'hypoténuse : on soustrait au lieu d'additionner.",
+        html: `<p>Quand on connaît l'<b>hypoténuse</b> et un autre côté, on écrit la même égalité, puis on <b>soustrait</b> :</p>
+          <div class="mc-formule"><span class="o">AB²</span> = <span class="v">BC²</span> − <span class="r">AC²</span></div>
+          <p>Exemple : BC = 13 cm et AC = 12 cm. AB² = 13² − 12² = 169 − 144 = 25, donc AB = √25 = 5 cm.</p>
+          <p class="mt-astuce">Erreur classique : additionner 13² + 12². Le résultat serait plus long que l'hypoténuse : impossible !</p>`,
+        anim: {fig: mcTriR({lab: [[180, 98, "13 cm", "", "start", "v"], [175, 202, "12 cm", "", "middle", "r"], [48, 114, "? → 5 cm", "res", "end", "o"]]}), titre: "Ma rédaction",
+          lignes: [{t: "Dans le triangle ABC rectangle en A, d'après le théorème de Pythagore :", c: "note"}, {t: "BC² = AB² + AC²", on: "hyp"}, {t: "<span class='v'>13²</span> = AB² + <span class='r'>12²</span>"}, {t: "169 = AB² + 144"}, {t: "AB² = 169 − 144 = 25", on: "c1"}, {t: "AB = √25 = <b class='o'>5 cm</b>", on: "res", c: "res"}]}},
+      {t: "Le triangle est-il rectangle ?", ic: "?", leg: "On compare le carré du plus grand côté avec la somme des deux autres carrés.",
+        html: `<p>On connaît les <b>trois côtés</b> et on se demande si le triangle est rectangle. On calcule <b>séparément</b> :</p>
+          <div class="mt-recette"><span><b>D'un côté</b>le carré du plus grand côté</span><i>et</i><span><b>De l'autre</b>la somme des carrés des deux autres</span></div>
+          <div class="mt-tableau"><div><b>Égaux</b><span>D'après la <b>réciproque</b> du théorème de Pythagore, le triangle est rectangle (l'angle droit est en face du plus grand côté).</span></div><div><b>Différents</b><span>D'après la <b>contraposée</b> du théorème de Pythagore, le triangle n'est pas rectangle.</span></div></div>
+          <p class="mt-astuce">Ne commence jamais par écrire « EF² = ED² + DF² » : c'est justement ce qu'on cherche à savoir. On calcule chaque côté à part, puis on conclut.</p>`,
+        anim: {fig: mcTriR({n: ["D", "E", "F"], lab: [[48, 114, "7", "", "end", "o"], [175, 202, "24", "", "middle", "r"], [180, 98, "25", "", "start", "v"]]}), titre: "Ma rédaction",
+          lignes: [{t: "Le plus grand côté est [EF].", on: "hyp", c: "note"}, {t: "D'une part : EF² = 25² = <b>625</b>"}, {t: "D'autre part : ED² + DF² = 7² + 24² = 49 + 576 = <b>625</b>", on: "c1 c2"}, {t: "EF² = ED² + DF², donc d'après la <b class='v'>réciproque</b> du théorème de Pythagore, DEF est rectangle en D.", c: "res"}, {t: "(Si on avait trouvé deux nombres différents : contraposée → le triangle n'est pas rectangle.)", c: "note", p: 2400}]}}
+    ]}
+];
+
+const EXOS_CIBLES = [
+  {"id": "c-pythagore-01", "type": "precis", "matiere": "maths", "theme": "Pythagore", "cible": "pythagore", "num": 1, "titre": "La diagonale de l'écran", "forme": "Calculer l'hypoténuse", "niveau": 1, "variables": "prenom = Léa | Tom | Inès | Malik | Jade | Hugo | Sami | Chloé\nl = 64 | 80 | 96 | 112 | 128 | 144\nh = l*9/16\nm = 80..170 pas 5", "enonce": "La taille d'un écran de télévision est donnée par la longueur de sa diagonale. L'écran ABCD (document 1) est un rectangle de largeur AB = {l} cm et de hauteur BC = {h} cm.", "docs": [{"titre": "L'écran vu de face", "fig": {"type": "plan", "alt": "Rectangle ABCD avec sa diagonale AC", "pts": {"A": [0, 0], "B": [16, 0], "C": [16, 9], "D": [0, 9]}, "poly": [["ABCD", "plein"]], "seg": [["A", "B", "{l} cm", "n"], ["B", "C", "{h} cm", "n"], ["A", "C", "?", "p"]], "droit": ["ABC"], "legende": "La figure n'est pas à l'échelle."}}], "questions": [{"q": "Dans quel triangle rectangle peut-on utiliser le théorème de Pythagore pour calculer AC ? Calcule AC².", "rep": "=l^2+h^2", "arrondi": "", "unite": "cm²", "exp": "Le triangle ABC est rectangle en B (coin de l'écran). AC² = AB² + BC² = {l}² + {h}² = {=l^2;0} + {=h^2;0} = {=l^2+h^2;0} cm²."}, {"q": "Calcule la diagonale AC, arrondie au dixième de centimètre.", "rep": "=sqrt(l^2+h^2)", "arrondi": 1, "unite": "cm", "exp": "AC = √{=l^2+h^2;0} ≈ {=sqrt(l^2+h^2);1} cm."}, {"q": "Les écrans sont vendus en pouces (1 pouce = 2,54 cm). Quelle est la diagonale en pouces, arrondie à l'unité ?", "rep": "=sqrt(l^2+h^2)/2.54", "arrondi": 0, "unite": "pouces", "exp": "{=sqrt(l^2+h^2);1} ÷ 2,54 ≈ {=sqrt(l^2+h^2)/2.54;0} pouces."}, {"q": "{prenom} a un meuble de {m} cm de large. L'écran est-il moins large que le meuble ? Réponds par oui ou non.", "rep": "{?m >= l|oui|non}", "arrondi": "", "unite": "", "exp": "On compare la largeur de l'écran ({l} cm) à celle du meuble ({m} cm) : {?m >= l|oui, il est moins large|non, il dépasse}. Attention, c'est la largeur qui compte ici, pas la diagonale."}], "savoir": ["Repérer un triangle rectangle dans une figure", "Calculer la longueur de l'hypoténuse", "Convertir une longueur"]},
+  {"id": "c-pythagore-02", "type": "precis", "matiere": "maths", "theme": "Pythagore", "cible": "pythagore", "num": 2, "titre": "L'échelle contre le mur", "forme": "Calculer un côté de l'angle droit", "niveau": 1, "variables": "prenom = Léa | Tom | Inès | Malik | Jade | Hugo | Sami | Chloé\ne = 3..6 pas 0,5\nd = 0,8..1,8 pas 0,1\nf = 2..5,5 pas 0,1\n? d < e/2.5\n? f < e - 0.2\n? abs(sqrt(e^2-d^2) - f) > 0.05", "enonce": "{prenom} pose une échelle de {e} m contre un mur vertical. Le sol est horizontal et le pied de l'échelle est à {d} m du mur (document 1). On note M le pied du mur, H le haut de l'échelle et P son pied.", "docs": [{"titre": "Schéma (vue de côté)", "fig": {"type": "plan", "alt": "Triangle MHP rectangle en M", "pts": {"M": [0, 0], "H": [0, 4], "P": [1.4, 0]}, "seg": [["M", "H", "mur", ""], ["M", "P", "{d} m", ""], ["P", "H", "échelle : {e} m", "c"]], "droit": ["HMP"], "legende": "La figure n'est pas à l'échelle."}}], "questions": [{"q": "Calcule la hauteur MH atteinte par le haut de l'échelle, arrondie au centième de mètre.", "rep": "=sqrt(e^2-d^2)", "arrondi": 2, "unite": "m", "exp": "Le triangle MHP est rectangle en M et [PH] est l'hypoténuse. PH² = MH² + MP², donc MH² = {e}² − {d}² = {=e^2-d^2;4} et MH ≈ {=sqrt(e^2-d^2);2} m."}, {"q": "{prenom} veut atteindre le rebord d'une fenêtre situé à {f} m de haut. L'échelle placée ainsi va-t-elle assez haut ? Réponds par oui ou non.", "rep": "{?sqrt(e^2-d^2) >= f|oui|non}", "arrondi": "", "unite": "", "exp": "L'échelle monte à environ {=sqrt(e^2-d^2);2} m et la fenêtre est à {f} m : {?sqrt(e^2-d^2) >= f|oui, elle va assez haut|non, elle ne va pas assez haut}."}, {"q": "Pour être stable, le pied d'une échelle doit être éloigné du mur du quart de sa longueur. À quelle distance du mur faut-il placer le pied ?", "rep": "=e/4", "arrondi": "", "unite": "m", "exp": "{e} ÷ 4 = {=e/4;3} m."}, {"q": "Avec ce placement, à quelle hauteur arrive l'échelle ? Arrondis au centième de mètre.", "rep": "=sqrt(e^2-(e/4)^2)", "arrondi": 2, "unite": "m", "exp": "MH² = {e}² − {=e/4;3}² ≈ {=e^2-(e/4)^2;4}, donc MH ≈ {=sqrt(e^2-(e/4)^2);2} m."}], "savoir": ["Calculer un côté de l'angle droit avec le théorème de Pythagore", "Interpréter un résultat dans une situation"]},
+  {"id": "c-pythagore-03", "type": "precis", "matiere": "maths", "theme": "Pythagore", "cible": "pythagore", "num": 3, "titre": "La tyrolienne", "forme": "Pythagore dans une situation concrète", "niveau": 2, "variables": "h1 = 12..20\nh2 = 2..5\nL = 60..150 pas 5\nv = 8..14", "enonce": "Dans un parc de loisirs, un câble de tyrolienne relie le haut d'une tour de départ, à {h1} m de hauteur, au haut d'un poteau d'arrivée de {h2} m. Les deux sont verticaux, plantés dans un sol horizontal et distants de {L} m (document 1). On suppose que le câble est bien tendu (c'est un segment).", "docs": [{"titre": "Schéma de la tyrolienne", "fig": {"type": "plan", "alt": "Deux poteaux reliés par un câble", "pts": {"O": [0, 0], "D": [0, 6], "K": [0, 2], "Q": [12, 0], "A": [12, 2]}, "seg": [["O", "D", "{h1} m", "i"], ["Q", "A", "{h2} m", ""], ["O", "Q", "{L} m", ""], ["D", "A", "câble", "c"], ["K", "A", "", "p"]], "droit": ["DKA"], "legende": "D : départ · A : arrivée · K est à la même hauteur que A. La figure n'est pas à l'échelle."}}], "questions": [{"q": "Calcule la longueur DK (la différence de hauteur entre le départ et l'arrivée).", "rep": "=h1-h2", "arrondi": "", "unite": "m", "exp": "DK = {h1} − {h2} = {=h1-h2} m."}, {"q": "Le triangle DKA est rectangle en K et KA = {L} m. Calcule la longueur du câble DA, arrondie au dixième de mètre.", "rep": "=sqrt(L^2+(h1-h2)^2)", "arrondi": 1, "unite": "m", "exp": "DA² = DK² + KA² = {=h1-h2}² + {L}² = {=(h1-h2)^2+L^2;0}, donc DA ≈ {=sqrt(L^2+(h1-h2)^2);1} m."}, {"q": "Un participant glisse le long du câble à {v} m/s en moyenne. Combien de secondes dure la descente ? Arrondis à l'unité.", "rep": "=sqrt(L^2+(h1-h2)^2)/v", "arrondi": 0, "unite": "s", "exp": "Durée = distance ÷ vitesse = {=sqrt(L^2+(h1-h2)^2);1} ÷ {v} ≈ {=sqrt(L^2+(h1-h2)^2)/v;0} s."}, {"q": "Convertis cette vitesse de {v} m/s en km/h.", "rep": "=v*3.6", "arrondi": 1, "unite": "km/h", "exp": "{v} m/s = {v} × 3 600 m/h = {=v*3.6;1} km/h (on multiplie par 3,6)."}], "savoir": ["Construire un triangle rectangle dans une situation", "Calculer une hypoténuse", "Utiliser la relation vitesse, distance, durée"]},
+  {"id": "c-pythagore-04", "type": "precis", "matiere": "maths", "theme": "Pythagore", "cible": "pythagore", "num": 4, "titre": "L'équerre du maçon", "forme": "Réciproque et contraposée", "niveau": 2, "variables": "k = 10..25\nec = 0 | 0 | 1 | 2 | -1 | 3\na = 3*k\nb = 4*k\nc = 5*k + ec", "enonce": "Pour vérifier que l'angle d'une dalle de béton est droit, un maçon mesure trois longueurs et forme le triangle ABC (document 1) : AB = {a} cm, AC = {b} cm et BC = {c} cm.", "docs": [{"titre": "Le coin de la dalle", "fig": {"type": "plan", "alt": "Triangle ABC dont on veut savoir s'il est rectangle en A", "pts": {"A": [0, 0], "B": [0, 3], "C": [4, 0]}, "poly": [["ABC", "plein"]], "seg": [["A", "B", "{a} cm", "n"], ["A", "C", "{b} cm", "n"], ["B", "C", "{c} cm", "n"]], "angle": [["BAC", "?"]], "legende": "Le triangle est-il rectangle en A ?"}}], "questions": [{"q": "Quel est le plus grand côté du triangle ABC ? Calcule le carré de sa longueur.", "rep": "=c^2", "arrondi": "", "unite": "cm²", "exp": "Le plus grand côté est [BC] : BC² = {c}² = {=c^2;0}."}, {"q": "Calcule AB² + AC².", "rep": "=a^2+b^2", "arrondi": "", "unite": "cm²", "exp": "AB² + AC² = {a}² + {b}² = {=a^2;0} + {=b^2;0} = {=a^2+b^2;0}."}, {"q": "L'angle de la dalle est-il droit ? Réponds par oui ou non, en nommant la propriété utilisée.", "rep": "{?ec = 0|oui|non}", "arrondi": "", "unite": "", "exp": "BC² = {=c^2;0} et AB² + AC² = {=a^2+b^2;0}. {?ec = 0|Ils sont égaux : d'après la réciproque du théorème de Pythagore, ABC est rectangle en A, donc l'angle est droit.|Ils ne sont pas égaux : d'après la contraposée du théorème de Pythagore, ABC n'est pas rectangle, donc l'angle n'est pas droit.}"}, {"q": "Avec AB = {a} cm et AC = {b} cm, quelle longueur BC le maçon devrait-il mesurer pour que l'angle soit droit ?", "rep": "=sqrt(a^2+b^2)", "arrondi": 1, "unite": "cm", "exp": "Il faut BC² = {=a^2+b^2;0}, donc BC = √{=a^2+b^2;0} = {=sqrt(a^2+b^2);1} cm."}], "savoir": ["Utiliser la réciproque du théorème de Pythagore", "Utiliser la contraposée du théorème de Pythagore", "Rédiger une conclusion"]},
+  {"id": "c-pythagore-05", "type": "precis", "matiere": "maths", "theme": "Pythagore", "cible": "pythagore", "num": 5, "titre": "Le raccourci dans le parc", "forme": "Comparer deux trajets", "niveau": 3, "variables": "prenom = Léa | Tom | Inès | Malik | Jade | Hugo | Sami | Chloé\nL = 120..300 pas 10\nl = 50..150 pas 10\nv = 4 | 5 | 6\n? l < L", "enonce": "Un parc a la forme d'un rectangle ABCD de longueur AB = {L} m et de largeur BC = {l} m. Pour aller de A à C, {prenom} peut longer les allées (de A à B puis de B à C) ou couper tout droit par la pelouse, en suivant [AC] (document 1).", "docs": [{"titre": "Plan du parc", "fig": {"type": "plan", "alt": "Rectangle ABCD et sa diagonale AC", "pts": {"A": [0, 0], "B": [5, 0], "C": [5, 2.2], "D": [0, 2.2]}, "poly": [["ABCD", "eau"]], "seg": [["A", "B", "{L} m", ""], ["B", "C", "{l} m", ""], ["A", "C", "raccourci", "c"]], "droit": ["ABC"], "legende": "La figure n'est pas à l'échelle."}}], "questions": [{"q": "Quelle distance parcourt-on en longeant les allées, de A à B puis de B à C ?", "rep": "=L+l", "arrondi": "", "unite": "m", "exp": "{L} + {l} = {=L+l} m."}, {"q": "Calcule la longueur du raccourci AC, arrondie au mètre.", "rep": "=sqrt(L^2+l^2)", "arrondi": 0, "unite": "m", "exp": "ABC est rectangle en B : AC² = {L}² + {l}² = {=L^2+l^2;0}, donc AC ≈ {=sqrt(L^2+l^2);0} m."}, {"q": "Combien de mètres économise-t-on avec le raccourci ? Arrondis au mètre.", "rep": "=L+l-sqrt(L^2+l^2)", "arrondi": 0, "unite": "m", "exp": "{=L+l} − {=sqrt(L^2+l^2);1} ≈ {=L+l-sqrt(L^2+l^2);0} m."}, {"q": "{prenom} marche à {v} km/h. Combien de secondes gagne-t-on en prenant le raccourci ? Arrondis à l'unité.", "rep": "=(L+l-sqrt(L^2+l^2))*3.6/v", "arrondi": 0, "unite": "s", "exp": "{v} km/h = {v} ÷ 3,6 ≈ {=v/3.6;2} m/s. Temps gagné = {=L+l-sqrt(L^2+l^2);1} ÷ {=v/3.6;3} ≈ {=(L+l-sqrt(L^2+l^2))*3.6/v;0} s."}], "savoir": ["Calculer une diagonale avec le théorème de Pythagore", "Comparer deux distances", "Utiliser la relation vitesse, distance, durée"]}
+];
+EXOS_TYPES_INTEGRES.push(...EXOS_CIBLES);
+/* ===================== EXERCICES CIBLÉS =====================
+   Une notion (Pythagore, Thalès…) = un menu déroulant vert : sa méthode animée, puis des « exos ciblés »
+   (Exo ciblé 01, 02…), chacun une situation différente autour de la même notion.
+   Un exo ciblé est un problème (type "precis") qui porte en plus : cible (id de la notion), num, forme (ce qu'il travaille). */
+const COUL_CIBLE = "#3fb36b";
+const estCible = s => estPrecis(s) && !!s.cible;
+const numCible = s => String(s.num || 0).padStart(2, "0");
+const notionCible = id => NOTIONS_CIBLEES.find(n => n.id === id);
+function iconeExoCible(){ return docBase(COUL_CIBLE, `<g fill="none" stroke="#fff" stroke-width="2.4"><circle cx="18" cy="30" r="9.5"/><circle cx="18" cy="30" r="4.6"/></g><circle cx="18" cy="30" r="1.7" fill="#fff"/><path d="M18 30l9-9M24.5 20.5h3.5v3.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`); }
+const carteCibleExos = l => { const best = prog.exos[l.id], n = l.questions.length; return `
+      <button type="button" data-l="${esc(l.id)}" class="carte-exo-type carte-cible">
+        <span class="exo-tete"><span class="cb-num" aria-hidden="true"><small>Exo</small>${numCible(l)}</span><span class="titre"><strong><span class="cb-pre">Exo ciblé ${numCible(l)} ·</span> ${esc(l.titre)}</strong><span class="doux" style="font-size:.85rem">${l.forme ? esc(l.forme) + " · " : ""}${n} question${n > 1 ? "s" : ""} · valeurs différentes à chaque essai</span>
+          <span class="exo-types">${badgeNiveau(l)}</span></span></span>
+        <span class="etat ${best === n ? "fait" : ""}">${best === undefined ? "Non commencé" : "Record " + best + "/" + n}</span>
+      </button>`; };
+const carteMethodeCible = no => `<button type="button" class="cb-meth" data-meth-cible="${esc(no.id)}"><span class="cb-meth-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
+  <span class="cb-meth-txt"><b>Méthode : ${esc(no.nom)}</b><small>${no.etapes.length} étapes animées · ${esc(no.resume || "")}</small></span><span class="cb-meth-go">Voir la méthode →</span></button>`;
+// la section verte de la page Exercices : un menu par notion, dans l'ordre du programme
+function sectionCibles(ls, tel){
+  const notions = NOTIONS_CIBLEES.filter(no => no.matiere === matiereActive && ls.some(l => l.cible === no.id));
+  if (!notions.length) return "";
+  return `<div class="exos-section cb-section"><h3>${petiteIcone(iconeExoCible()).replace('width="21" height="26"', 'width="16" height="20"')} Exercices ciblés</h3>
+    <p class="doux">Une notion à la fois : sa méthode animée, puis des exercices qui la travaillent sous toutes ses formes et dans des situations différentes.</p>
+    <div class="exos-cats">${notions.map(no => { const lg = ls.filter(l => l.cible === no.id).sort((a, b) => (a.num || 0) - (b.num || 0)), faits = lg.filter(l => prog.exos[l.id] === (l.questions || []).length).length;
+      return casierExos(matiereActive + "|cible|" + no.id, esc(no.nom), {n: lg.length, faits, mot: "exercice", c: COUL_CIBLE, ico: petiteIcone(iconeExoCible())},
+        carteMethodeCible(no) + (tel ? `<p class="cb-tel">Les ${lg.length} exercices ciblés de cette notion se font sur ordinateur ou tablette (il faut de la place pour le brouillon et la calculatrice).</p>` : `<div class="liste">${lg.map(carteCibleExos).join("")}</div>`), notions.length === 1); }).join("")}</div></div>`;
+}
+// ouvre le menu d'une notion dans la page Exercices
+function allerNotionCible(no){
+  matiereActive = no.matiere; filtreClasse = 3; const id = no.matiere + "|cible|" + no.id; exosOuverts.add(id);
+  changerVue("exos"); setTimeout(() => zone().querySelector(`[data-cat="${CSS.escape(id)}"]`)?.scrollIntoView({block: "center"}), 80);
+}
+/* ----- Méthode animée d'une notion : mêmes pages que les méthodes du français (étapes, carte, exemple animé) ----- */
+// animation déclarative : {fig: "<svg>", titre, lignes: [{t: html, on: "k1 k2", off: "k", c: "res|note", p: ms}]}
+// chaque ligne s'écrit à son tour ; « on » allume les éléments [data-k] de la figure (ou du texte), « off » les éteint
+async function animCible(sc, vivant, a){
+  const L = a.lignes || [];
+  sc.innerHTML = `${a.fig ? `<div class="mc-fig">${a.fig}</div>` : ""}<div class="mt-papier mc-papier">${a.titre ? `<span class="mt-mono">${a.titre}</span>` : ""}${L.map(l => `<div class="mc-l${l.c ? " " + l.c : ""}">${l.t || ""}</div>`).join("")}</div>`;
+  const ls = sc.querySelectorAll(".mc-l"), basculer = (ks, on) => String(ks || "").split(" ").filter(Boolean).forEach(k => sc.querySelectorAll(`[data-k~="${k}"]`).forEach(e => e.classList.toggle("on", on)));
+  await pauseMt(500);
+  for (const [i, l] of L.entries()){
+    if (!vivant()) return;
+    basculer(l.off, false); basculer(l.on, true);
+    if (l.t) ls[i].classList.add("vu");
+    await pauseMt(l.p || (l.t ? 900 + Math.min(1400, l.t.replace(/<[^>]+>/g, "").length * 22) : 1100));
+  }
+}
+const methodeCbEtape = {};
+function ouvrirMethodeCible(id, retourExo = null){
+  const no = notionCible(id); if (!no) return;
+  rafraichir = null;
+  const anims = no.etapes.map(e => ({leg: e.leg || "", f: (sc, vivant) => animCible(sc, vivant, e.anim || {})}));
+  const premier = toutesSeries().filter(s => s.cible === id).sort((a, b) => (a.num || 0) - (b.num || 0))[0];
+  const sortir = () => { const s = retourExo && toutesSeries().find(x => x.id === retourExo); if (s) lancerExoType(s); else allerNotionCible(no); };
+  const dessiner = () => {
+    const k = methodeCbEtape[id] = Math.min(methodeCbEtape[id] || 0, no.etapes.length - 1), e = no.etapes[k];
+    zone().innerHTML = `<button type="button" class="retour" id="mt-retour">← ${retourExo ? "Revenir à l'exercice" : "Exercices ciblés"}</button>` + entete(esc(nomMatiere(no.matiere)) + " · Méthode", esc(no.nom)) + `
+      <div class="mt-page violet cible">
+        <ol class="mt-etapes">${no.etapes.map((x, i) => `<li><button type="button" data-mt="${i}" class="${i === k ? "actif" : i < k ? "vu" : ""}" aria-current="${i === k ? "step" : "false"}"><span class="mt-n">${i < k ? "✓" : i + 1}</span><span class="mt-t">${x.t}</span></button></li>`).join("")}</ol>
+        <section class="mt-carte"><header><span class="mt-ic" aria-hidden="true">${e.ic || "📐"}</span><div><span class="mono">Étape ${k + 1} sur ${no.etapes.length}</span><h3>${e.t}</h3></div></header>${e.html}
+          <div class="mt-nav"><button type="button" class="btn sec" id="mt-prec"${k ? "" : " disabled"}>← Étape précédente</button>${k < no.etapes.length - 1 ? `<button type="button" class="btn" id="mt-suiv">Étape suivante →</button>` : premier && !estTelephone() && !retourExo ? `<button type="button" class="btn" id="mt-fin">M'entraîner : Exo ciblé ${numCible(premier)}</button>` : `<button type="button" class="btn" id="mt-fin">${retourExo ? "Revenir à l'exercice" : "Voir les exercices"}</button>`}</div></section>
+        <aside class="mt-anim" aria-label="Exemple animé"><div class="mt-anim-tete"><span class="mono">Exemple animé</span><button type="button" class="mini-btn" id="mt-rejouer">↻ Rejouer</button></div>
+          <div class="mt-scene mc-scene" id="mt-scene" aria-hidden="true"></div><p class="mt-anim-leg">${e.leg || ""}</p></aside>
+      </div>`;
+    lancerAnimMethode(k, anims); $("#mt-rejouer").onclick = () => lancerAnimMethode(k, anims);
+    $("#mt-retour").onclick = sortir;
+    if ($("#mt-fin")) $("#mt-fin").onclick = () => { methodeCbEtape[id] = 0; if (premier && !estTelephone() && !retourExo) lancerExoType(premier); else sortir(); };
+    $("#mt-prec").onclick = () => { methodeCbEtape[id]--; dessiner(); enHaut(); };
+    if ($("#mt-suiv")) $("#mt-suiv").onclick = () => { methodeCbEtape[id]++; dessiner(); enHaut(); };
+    zone().querySelectorAll("[data-mt]").forEach(b => b.onclick = () => { methodeCbEtape[id] = +b.dataset.mt; dessiner(); });
+  };
+  dessiner(); enHaut();
+}
+// @@CIBLES-FIN
 /* ===================== CLOUD : fichiers de la classe ===================== */
 /* Document cloud/<id> = {nom, id (stockage de la page), type, taille, dossier, le}.
    Le gérant dépose les fichiers ; les élèves de 3C les consultent et les téléchargent. */
