@@ -1,7 +1,7 @@
 {
- "le": "2026-12-01T20:48+00:00",
+ "le": "2026-12-03T05:20+00:00",
  "ajoutees": 26,
- "total": 40,
+ "total": 60,
  "sources": [
   "1jour1actu",
   "20 Minutes",
@@ -9,7 +9,6 @@
   "Futura",
   "Le Monde",
   "Numerama",
-  "Ouest-France",
   "RFI",
   "franceinfo"
  ]
