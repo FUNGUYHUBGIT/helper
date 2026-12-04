@@ -1,5 +1,482 @@
 [
  {
+  "id": "m-2026-12-04-francois-hollande-re-lui-president-regardez",
+  "titre": "\"François Hollande, (re)lui président ?\" : regardez le documentaire de franceinfo consacré à l'ex-chef de l'Etat, qui maintient le suspense sur ses ambitions pour 2027",
+  "resume": "Le député socialiste de Corrèze veut attendre février pour se prononcer sur une possible candidature. Mais l'hypothèse d'un retour à l'Elysée est-elle crédible ? Décryptage et analyse, avec les spécialistes politiques de France Télévisions.",
+  "categorie": "france",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/politique/francois-hollande/direct-francois-hollande-re-lui-president-regardez-le-documentaire-de-franceinfo-consacre-a-l-ex-chef-de-l-etat-qui-maintient-le-suspense-sur-ses-ambitions-pour-2027_8312727.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T19:50+00:00",
+  "image": "https://www.franceinfo.fr/pictures/w_xNwrBg145Hl3loCyQ3hRC-80k/0x0:1920x1080/1500x843/2026/12/03/6b11d6230a046284099251.png",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-le-groupe-lactalis-revalorise-une-partie",
+  "titre": "Le groupe Lactalis revalorise une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027",
+  "resume": "Cela représente une augmentation de 14,30 euros par 1 000 litres de lait, représentant un gain estimé entre 300 et 400 euros par mois pour les éleveurs. Cette mesure vise à soutenir les exploitations face aux conséquences de la sécheresse et à l'évolution des charges.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T19:37+00:00",
+  "image": "https://www.franceinfo.fr/pictures/3n7WxuMp4C09uE6thuYdpV62DsQ/0x254:4928x3026/1500x843/2025/04/17/000-42kr8wd-6800a77edad01870210757.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-climat-lorganisation-maritime-internationale-reporte-a",
+  "titre": "Climat: l’Organisation maritime internationale reporte à nouveau son plan mondial de décarbonation du secteur",
+  "resume": "L'Organisation maritime internationale (OMI), l'agence maritime de l'ONU, reporte d'un an l'adoption de son projet de décarbonation des navires, un accord qui vise la neutralité climatique d'ici 2050.",
+  "categorie": "environnement",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/environnement/20261204-climat-l-organisation-maritime-internationale-reporte-%C3%A0-nouveau-son-plan-mondial-de-d%C3%A9carbonation-du-secteur",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T19:23+00:00",
+  "image": "https://s.rfi.fr/media/display/f0ad585e-f017-11f1-b322-6f4f4903fd92/w:1280/p:16x9/AP26120090364848.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/04/climat-l-agence-maritime-de-l-onu-repousse-son-projet-mondial-de-decarbonation-du-secteur-maritime_6818251_3234.html"
+   }
+  ],
+  "importance": 5.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-le-canon-francais-se-heurte-aux",
+  "titre": "Le Canon français se heurte aux régionalismes assumés en organisant ses banquets au Pays basque et en Bretagne",
+  "resume": "Perturbé à Biarritz, contesté à Vannes, le banquet du Canon français est décrit comme un cheval de Troie de l’extrême droite.",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/politique/article/2026/12/04/au-pays-basque-et-en-bretagne-le-canon-francais-se-heurte-aux-regionalismes-assumes_6818298_823448.html",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T19:00+00:00",
+  "image": "https://img.lemde.fr/2026/11/28/256/0/6596/3298/644/322/60/0/36743e0_ftp-1-15bobq9jqtct-afp-d8vy9lg.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-fumer-du-cannabis-est-probablement-cancerogene",
+  "titre": "Fumer du cannabis est \"probablement cancérogène\", selon une étude de l'OMS",
+  "resume": "Le cannabis fumé n'avait jusqu'à présent jamais fait l'objet d'une évaluation de son éventuel danger par le Centre international de recherche sur le cancer.",
+  "categorie": "sante",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/sante/fumer-du-cannabis-est-probablement-cancerogene-selon-une-etude-de-l-oms_8315280.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T18:39+00:00",
+  "image": "https://www.franceinfo.fr/pictures/w7ygpZBpmbqqEHla7ME0CdZaXPo/0x293:5000x3106/1500x843/2026/12/04/6b1300ea3a530158741194.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-christine-lagarde-prend-la-tete-du",
+  "titre": "Christine Lagarde prend la tête du Forum de Davos et s’éloigne de l’Elysée",
+  "resume": "Elue à la présidence du Forum économique mondial de Davos ce vendredi, Christine Lagarde devrait prendre ses fonctions en mars 2027, en pleine campagne présidentielle française",
+  "categorie": "economie",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/economie/4267983-20261204-christine-lagarde-prend-tete-forum-davos-eloigne-elysee?at_medium=display&at_campaign=149",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T18:32+00:00",
+  "image": "https://img.20mn.fr/6h2Bz-HBQqiiRco_ZIYpLik/1444x920_03-decembre-2026-berlin-christine-lagarde-presidente-de-la-banque-centrale-europeenne-abordera-le-theme-ou-va-l-europe-sur-l-avenir-de-l-idee-europeenne-en-periode-d-incertitude-et-de-bouleversement-avec-le-president-federal-steinmeier-dans-le-cadre-de-la-serie-forum-bellevue-organisee-a-la-residence-officielle-du-spreebogen-photo-bernd-von-jutrczenka-dpa-urn-newsml-dpa-com-20090101-261203-99-466778-bernd-von-jutrczenka-dpa-sipa-2612031120",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/economie/davos/christine-lagarde-elue-presidente-du-forum-economique-mondial_8315262.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html"
+   }
+  ],
+  "importance": 10.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-aux-etats-unis-le-solde-migratoire",
+  "titre": "Aux Etats-Unis, le solde migratoire négatif contribue à la baisse du chômage",
+  "resume": "En novembre, le chômage a baissé outre-Atlantique pour s’établir à 4 %, malgré la destruction de 6 000 emplois, selon le bureau des statistiques du travail.",
+  "categorie": "international",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/04/aux-etats-unis-le-solde-migratoire-negatif-contribue-a-la-baisse-du-chomage_6818296_3234.html",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T18:30+00:00",
+  "image": "https://img.lemde.fr/2026/11/30/391/0/4690/2345/644/322/60/0/75fd0e4_ftp-1-46zbc3y3vv2c-2026-11-30t210040z-2134827376-rc2dyoa9x1x5-rtrmadp-3-holidayshopping-retail-cybermonday.JPG",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-dans-les-hautes-alpes-une-election",
+  "titre": "Dans les Hautes-Alpes, une élection annulée à cause d’un deepfake",
+  "resume": "Le Conseil d’Etat a jugé qu’une vidéo générée par l’intelligence artificielle avait fait basculer l’élection municipale dans la commune de Vars : moins en raison de sa nature que de la manière dont elle a été diffusée, à coups de SMS et de messages WhatsApp.",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/pixels/article/2026/12/04/dans-les-hautes-alpes-une-election-annulee-a-cause-d-un-deepfake_6818295_4408996.html",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T18:30+00:00",
+  "image": "https://img.lemde.fr/2024/10/10/252/0/3008/1504/644/322/60/0/7058741_1728546833264-papier-271-7.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-michel-platini-assigne-gianni-infantino-et",
+  "titre": "Michel Platini assigne Gianni Infantino et la FIFA en justice et réclame 54 millions d’euros",
+  "resume": "L’ancien président de l’UEFA et ennemi intime de Gianni Infantino, Michel Platini, attaque la FIFA et l’accuse d’avoir précipité sa chute pour ne pas le faire élire à la tête de l’instance mondiale en 2016",
+  "categorie": "sport",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/sport/football/4267982-20261204-michel-platini-assigne-gianni-infantino-fifa-justice-reclame-54-millions-euros?at_medium=display&at_campaign=149",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T18:06+00:00",
+  "image": "https://img.20mn.fr/2xgz9VSnQdOHSILwU9vLnCk/1444x920_130524-londres-24-mai-2013-xinhua-le-president-de-l-uefa-michel-platini-r-et-le-secretaire-general-de-l-uefa-gianni-infantino-assistent-au-xxxvi-ie-congres-ordinaire-de-l-uefa-2013-au-grovesnor-house-hotel-de-londres-en-grande-bretagne-le-24-mai-2013-xinhua-wang-lili-xnaphotos247274-1305241321",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/sport/article/2026/12/04/michel-platini-reclame-pres-de-55-millions-d-euros-a-la-fifa-de-gianni-infantino_6818281_3242.html"
+   }
+  ],
+  "importance": 6.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-trois-hommes-mis-en-examen-dans",
+  "titre": "Trois hommes mis en examen dans l'enquête sur Brixhub, un moteur de recherche illicite qui revend des données personnelles volées",
+  "resume": "Quatre hommes de 15 à 21 ans ont été interpellés fin novembre. Le site prétend détenir des données personnelles de plusieurs millions de personnes, généralement issues de piratages, ce qui rend son utilisation illicite.",
+  "categorie": "techno",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-franceinfo-trois-hommes-mis-en-examen-dans-l-enquete-sur-brixhub-un-moteur-de-recherche-illicite-qui-revend-des-donnees-personnelles-volees_8315079.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T18:06+00:00",
+  "image": "https://www.franceinfo.fr/pictures/TtJkcMld8Ud7CNlDokvza_oXIwc/0x0:6238x3508/1500x843/2026/12/04/6b12edff33157057347362.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-nous-ferons-le-menage-dans-le",
+  "titre": "« Nous ferons le ménage dans le corps préfectoral » : tensions entre LFI et les préfets après l’interdiction d’une conférence du député Raphaël Arnault",
+  "resume": "Des membres de la préfectorale sont sortis de leur traditionnelle réserve pour dénoncer des propos de l’élu « insoumis » de Seine-Saint-Denis Thomas Portes contre le préfet des Hauts-de-Seine, Alexandre Brugère.",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/politique/article/2026/12/04/nous-ferons-le-menage-dans-le-corps-prefectoral-tensions-entre-lfi-et-les-prefets-apres-l-interdiction-d-une-conference-du-depute-raphael-arnault_6818290_823448.html",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T18:00+00:00",
+  "image": "https://img.lemde.fr/2025/05/06/99/0/3616/1808/644/322/60/0/9b75d11_ftp-import-images-1-hgm4gvacw9lj-5818806-01-06.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/politique/la-france-insoumise/le-depute-insoumis-raphael-arnault-porte-plainte-contre-le-prefet-des-hauts-de-seine-apres-l-interdiction-de-sa-conference-a-nanterre_8314470.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "importance": 7.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-flotte-fantome-la-russie-sadapte-de",
+  "titre": "Flotte fantôme: «La Russie s’adapte de plus en plus aux sanctions mises en place par les Occidentaux»",
+  "resume": "La France et le Royaume-Uni sont à l'initiative d'une réunion vendredi 4 décembre ayant pour but de sanctionner la flotte fantôme russe, ces bateaux qui permettent d’exporter le pétrole russe en dépit des sanctions occidentales.",
+  "categorie": "international",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261204-flotte-fant%C3%B4me-la-russie-s-adapte-de-plus-en-plus-aux-sanctions-mises-en-place-par-les-occidentaux",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T17:46+00:00",
+  "image": "https://s.rfi.fr/media/display/3b55fb9a-1571-11f1-8fbf-005056a97e36/w:1280/p:16x9/AP25275547329062-1.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-europeens-vont-renforcer-les-sanctions-contre-la-flotte-fantome-russe_8314713.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "importance": 6.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-un-dispositif-de-securite-extremement-important",
+  "titre": "Un dispositif de sécurité \"extrêmement important\" déployé à Vannes pour garantir la tenue d'un banquet du Canon français et la liberté de manifester, annonce le préfet",
+  "resume": "La manifestation sera autorisée uniquement sous forme de rassemblement \"statique\", à bonne distance du lieu du banquet, mais sans défilé comme initialement demandé par les organisateurs.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/faits-divers/un-dispositif-de-securite-extremement-important-deploye-a-vannes-pour-garantir-la-tenue-d-un-banquet-du-canon-francais-et-la-liberte-de-manifester-annonce-le-prefet_8313981.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T17:44+00:00",
+  "image": "https://www.franceinfo.fr/pictures/ltlR03_bLPnqwmZv5lSj8eU_CDc/0x323:6217x3821/1500x843/2026/12/04/6b128b1dcd6b4473584499.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "20 Minutes",
+    "url": "https://www.20minutes.fr/societe/4267806-20261204-aucune-violence-toleree-banquet-canon-francais-bien-lieu-vannes?at_medium=display&at_campaign=149"
+   }
+  ],
+  "importance": 5.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-ava-duvernay-realisatrice-de-14th-ladministration",
+  "titre": "Ava DuVernay, réalisatrice de « 14th » : « L’administration Trump essaie d’installer une hiérarchie entre groupes à l’intérieur des Etats-Unis »",
+  "resume": "Au lendemain des midterms, la réalisatrice américaine raconte la naissance de son documentaire, chronique des attaques du camp MAGA contre l’égalité instituée par le 14ᵉ amendement.",
+  "categorie": "international",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/culture/article/2026/12/04/ava-duvernay-realisatrice-de-14th-l-administration-trump-essaie-d-installer-une-hierarchie-entre-groupes-a-l-interieur-des-etats-unis_6818286_3246.html",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T17:40+00:00",
+  "image": "https://img.lemde.fr/2026/11/30/75/0/6056/3028/644/322/60/0/dfeab3e_ftp-1-cwiwjpbjzkyi-0b247f92f0c74eeb8ee07f635a2f87f1-1-f1530167524c47d7b937dbd79490c8f8.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-on-a-eu-un-sous-investissement",
+  "titre": "\"On a eu un sous-investissement en cybersécurité pendant des années\", explique un spécialiste après le piratage du CHU de Bordeaux",
+  "resume": "Les données de plus de quatre millions de patients ont été piratées le 23 novembre 2026. Gérôme Billois précise que ces attaques permettent aux voleurs de gagner de l'argent de plusieurs manières. Il donne également des conseils pour se protéger des escroqueries.",
+  "categorie": "techno",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/on-a-eu-un-sous-investissement-en-cybersecurite-pendant-des-annees-explique-un-specialiste-apres-le-piratage-du-chu-de-bordeaux_8315175.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T17:00+00:00",
+  "image": "https://www.franceinfo.fr/pictures/P7tMsfyUdYWUeCH4_R2p1a8966Y/0x0:4297x2415/1500x843/2021/06/03/phpe4MfHL.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-un-apero-avec-vincent-lacoste-on",
+  "titre": "Un apéro avec Vincent Lacoste : « On ne me proposait jamais les rôles de méchant, pensant que j’étais dénué de toute violence »",
+  "resume": "Chaque semaine, « L’Epoque » paie son coup. Depuis notre dernier « Apéro », la carrière de l’acteur au jeu atypique s’est encore étoffée. Il incarne un « homme violent » dans « Mariage au goût d’orange », le dernier film de Christophe Honoré.",
+  "categorie": "culture",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/m-perso/article/2026/12/04/un-apero-avec-vincent-lacoste-on-ne-me-proposait-jamais-les-roles-de-mechant-pensant-que-j-etais-denue-de-toute-violence_6818276_4497916.html",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T17:00+00:00",
+  "image": "https://img.lemde.fr/2026/12/01/350/0/4240/2120/644/322/60/0/ae34fc4_upload-1-wdn6mzcridgm-unaperoavecvincentlacoste-3.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-en-greve-jusqu-en-fevrier-les",
+  "titre": "En grève jusqu'en février, les pompiers professionnels manifestent devant les préfectures",
+  "resume": "Ils réclament des améliorations de leurs conditions de travail et davantage de moyens, notamment un financement pérenne des services départementaux d'incendie et de secours (Sdis).",
+  "categorie": "france",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/societe/mobilisation-des-pompiers/en-greve-jusqu-en-fevrier-les-pompiers-professionnels-manifestent-devant-les-prefectures_8314833.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T15:56+00:00",
+  "image": "https://www.franceinfo.fr/pictures/RI3gUrsBPZHp__blFND49msO0wU/0x601:5780x3853/1500x843/2026/12/04/6b12dad7245a9097328759.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/04/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures_6818261_3224.html"
+   }
+  ],
+  "importance": 6.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-economie-mondiale-l-ocde-revoit-sa",
+  "titre": "Économie mondiale: l'OCDE revoit sa prévision de croissance à la hausse malgré la flambée de l'énergie",
+  "resume": "L'économie mondiale encaisse le choc énergétique consécutif à la guerre au Moyen-Orient mieux que prévu, selon l'Organisation de coopération et de développement économiques (OCDE).",
+  "categorie": "economie",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261204-%C3%A9conomie-mondiale-l-ocde-revoit-sa-pr%C3%A9vision-de-croissance-%C3%A0-la-hausse-malgr%C3%A9-la-flamb%C3%A9e-de-l-%C3%A9nergie",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T15:12+00:00",
+  "image": "https://s.rfi.fr/media/display/a7f3da3c-b87c-11ee-952b-005056bfb2b6/w:1280/p:16x9/iStock-1406705759.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/economie/croissance/l-ocde-releve-sa-prevision-de-croissance-mondiale-pour-2026-mais-l-abaisse-pour-la-france_8314209.html#xtor=RSS-3-%5Beconomie%5D"
+   }
+  ],
+  "importance": 5.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-ce-que-l-on-sait-de",
+  "titre": "Ce que l'on sait de l'incendie qui a fait cinq morts sur un site nucléaire en Russie",
+  "resume": "Volodymyr Zelensky affirme que l'armée ukrainienne a visé \"d'importantes installations dans la région de Nijni Novgorod\" au cours de la nuit, sans nommer le site touché par une explosion.",
+  "categorie": "international",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/monde/russie/ce-que-l-on-sait-de-l-incendie-qui-a-fait-cinq-morts-sur-un-site-nucleaire-en-russie_8313993.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T14:52+00:00",
+  "image": "https://www.franceinfo.fr/pictures/jjmrDL746bAU1KEBZQo1XT1fqsk/0x0:5555x3124/1500x843/2026/12/04/6b129a487d3ec841994158.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261204-russie-cinq-morts-dans-un-incendie-sur-un-site-de-recherche-nucl%C3%A9aire"
+   }
+  ],
+  "importance": 7.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-france-24-fete-ses-20-ans",
+  "titre": "France 24 fête ses 20 ans cette semaine",
+  "resume": "Journaux, débats, reportages, décryptages… Depuis 20 ans, nos rendez-vous rythment l'info internationale.",
+  "categorie": "international",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-%F0%9F%8E%89-france-24-f%C3%AAte-ses-20-ans-cette-semaine-1",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T14:48+00:00",
+  "image": "https://s.france24.com/media/display/c4328310-eff1-11f1-9cfe-6f4f4903fd92/w:1024/p:16x9/capture-828fb24b.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.3,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-apres-des-mois-de-blocage-les",
+  "titre": "Après des mois de blocage, les experts de l'ONU sur le climat arrachent un budget pour leurs travaux, mais toujours pas de calendrier pour leurs prochains rapports",
+  "resume": "Les scientifiques du Giec étaient dans le flou depuis des mois quant au budget alloué par les gouvernements pour financer leurs futurs travaux.",
+  "categorie": "environnement",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/environnement/crise-climatique/apres-des-mois-de-blocage-les-experts-de-l-onu-sur-le-climat-arrachent-un-budget-pour-leurs-travaux-mais-toujours-pas-de-calendrier-sur-leurs-prochains-rapports_8314368.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T13:52+00:00",
+  "image": "https://www.franceinfo.fr/pictures/NQnFwp0y9Wx_CKyx144Hfu438Q8/0x0:4163x2341/1500x843/2026/12/04/6b12bb2c44987366133263.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/04/au-giec-le-blocage-reste-total-sur-le-calendrier-de-publication-des-rapports-phares-sur-le-rechauffement-climatique_6818259_3244.html"
+   }
+  ],
+  "importance": 6.2,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-budget-2027-david-amiel-affirme-quune",
+  "titre": "Budget 2027 : David Amiel affirme qu’une loi spéciale serait « une catastrophe économique, sociale et financière »",
+  "resume": "Le ministre chargé des comptes publics, David Amiel, soutien de Gabriel Attal, a également appelé à une coalition allant du centre gauche à la droite pour éviter un duel RN-LFI à l’élection présidentielle.",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/politique/article/2026/12/04/budget-2027-david-amiel-affirme-qu-une-loi-speciale-serait-une-catastrophe-economique-sociale-et-financiere_6818246_823448.html",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T13:36+00:00",
+  "image": "https://img.lemde.fr/2026/12/02/532/0/6381/3190/644/322/60/0/c7765e3_ftp-1-4mjhvcvjqqwl-afp-d997988.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-vendredi-04-decembre-2026_8291138.html#xtor=RSS-3-%5Beconomie%5D"
+   }
+  ],
+  "importance": 3.7,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-cyberattaque-au-chu-de-bordeaux-les",
+  "titre": "Cyberattaque au CHU de Bordeaux : Les données de près de quatre millions de patients sur le dark web",
+  "resume": "L’établissement a déposé plainte auprès du parquet de Bordeaux, qui s’est dessaisi au profit d’une section spécialisée du parquet de Paris. Une enquête est en cours après ce vol massif de données",
+  "categorie": "techno",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/faits_divers/4267895-20261204-cyberattaque-chu-bordeaux-donnees-pres-quatre-millions-patients-dark-web?at_medium=display&at_campaign=149",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T13:34+00:00",
+  "image": "https://img.20mn.fr/VGRxhjIVR5uLub8Y-jmxTyk/1444x920_bordeaux-gironde-nouvelle-aquitaine-15-03-2024-entree-du-trepied-du-chu-pellegrin-de-bordeaux-bordeaux-gironde-nouvelle-aquitaine-le-15-03-2024-entree-du-tripode-du-chu-de-pellegrin-a-bordeaux-duprat-stephane-s3978-credit-stephane-duprat-sipa-2403151527",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/pixels/article/2026/12/04/le-chu-de-bordeaux-vise-par-une-cyberattaque-les-donnees-personnes-de-4-millions-de-patients-divulguees_6818243_4408996.html"
+   },
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-donnees-de-pres-de-quatre-millions-de-personnes-concernees-par-le-piratage-du-chu-de-bordeaux-fin-novembre_8314320.html#xtor=RSS-3-%5Bsante%5D"
+   }
+  ],
+  "importance": 10.2,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-celine-dion-annonce-de-nouvelles-dates",
+  "titre": "Céline Dion annonce de nouvelles dates de concert et sera à Londres l’été prochain",
+  "resume": "La chanteuse canadienne Céline Dion se produira à Hyde Park, à Londres, les 8 et 9 juillet prochains",
+  "categorie": "culture",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/arts-stars/culture/4267885-20261204-celine-dion-annonce-nouvelles-dates-concert-londres-prochain?at_medium=display&at_campaign=149",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T12:38+00:00",
+  "image": "https://img.20mn.fr/rEpS8CVCTEic0FUKzzbvPCk/1444x920_celine-dion-est-vu-quittant-le-palais-royal-monceau-le-17-octobre-2026-a-paris-en-france-vulaurent-rvu24918-credit-laurent-vu-sipa-2610171620",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/culture/article/2026/12/04/celine-dion-apres-une-serie-de-concerts-a-paris-la-star-se-produira-a-londres-les-8-et-9-juillet_6818242_3246.html"
+   },
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/culture/musique/la-nouvelle-surprise-de-celine-dion-a-ses-fans-elle-sera-en-concert-les-8-et-9-juillet-a-londres_8314326.html#xtor=RSS-3-%5Bculture%5D"
+   }
+  ],
+  "importance": 9.2,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-ethiopie-des-reformes-constitutionnelles-ouvrent-la",
+  "titre": "Ethiopie : des réformes constitutionnelles ouvrent la voie à un élargissement des pouvoirs du premier ministre, Abiy Ahmed",
+  "resume": "En fonctions depuis 2018, Abiy Ahmed a toutes les chances d’être élu président par le Parlement que son parti contrôle, et ainsi d’acquérir des pouvoirs encore plus étendus.",
+  "categorie": "international",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/international/article/2026/12/04/ethiopie-des-reformes-constitutionnelles-ouvrent-la-voie-a-un-elargissement-des-pouvoirs-du-premier-ministre-abiy-ahmed_6818227_3210.html",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T11:33+00:00",
+  "image": "https://img.lemde.fr/2026/11/11/180/0/2159/1079/644/322/60/0/ed76a72_ftp-1-o7imwfqvltqq-c57bdb1133d64f7f9855362cc72b6702-0-96392df5b7a346938ceb1320d4484682.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/afrique/20261204-%C3%A9thiopie-gr%C3%A2ce-%C3%A0-une-r%C3%A9forme-de-la-constitution-abiy-ahmed-cumulera-les-postes-de-premier-ministre-et-de-pr%C3%A9sident"
+   }
+  ],
+  "importance": 3.7,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-04-la-maladie-est-une-etape-difficile",
+  "titre": "« La maladie est une étape difficile », Aurélien Paret-Peintre souffre d’un lymphome",
+  "resume": "Vainqueur d’étape sur le Tour d’Italie en 2023, le coureur de Décathlon CMA-CGM souffre d’un cancer du système lymphatique",
+  "categorie": "sport",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/sport/cyclisme/4267857-20261204-maladie-etape-difficile-aurelien-paret-peintre-souffre-lymphome?at_medium=display&at_campaign=149",
+  "date": "2026-12-04",
+  "heure": "2026-12-04T10:48+00:00",
+  "image": "https://img.20mn.fr/CBq33VDuTPSlrAJ_DchB0Sk/1444x920_le-francais-aurelien-paret-peintre-de-l-equipe-decathlon-cma-cgm-sur-la-cote-du-mont-lors-de-la-quinzieme-etape-du-113e-tour-de-france-cycliste-sur-183-9-kilometres-114-2-miles-avec-un-depart-a-champagnole-et-une-arrivee-au-plateau-de-solaison-en-france-le-dimanche-19-juillet-2026-jeep-vidon-tdfs15-jeep-vidon06-credit-jeep-vidon-sipa-2607192135",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/sports/cyclisme/le-coureur-francais-aurelien-paret-peintre-annonce-etre-atteint-d-un-cancer-du-systeme-lympathique_8314104.html#xtor=RSS-3-%5Bsports%5D"
+   }
+  ],
+  "importance": 5.6,
+  "ajoutePar": "robot"
+ },
+ {
   "id": "m-2026-12-04-jordan-bardella-envisage-de-deposer-plainte",
   "titre": "Jordan Bardella envisage de déposer plainte \"pour des agressions physiques, des violences\" après le blocage de son convoi en Guadeloupe",
   "resume": "Le patron du Rassemblement national (RN) s'apprêtait jeudi à donner une interview à la chaîne Guadeloupe la Première, à Pointe-à-Pitre, quand une soixantaine de manifestants s'en sont pris à son convoi.",
