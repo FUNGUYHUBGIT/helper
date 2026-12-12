@@ -1,5 +1,401 @@
 [
  {
+  "id": "m-2026-12-12-plusieurs-fortes-explosions-dans-une-usine",
+  "titre": "Plusieurs fortes explosions dans une usine d'explosifs en Serbie font au moins 700 blessés",
+  "resume": "Les autorités serbes ont ordonné l'évacuation de la population dans la localité de Baric, près de Belgrade, où l'incident a eu lieu dans la nuit de vendredi à samedi.",
+  "categorie": "international",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/monde/de-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-font-un-tres-grand-nombre-de-blesses_8326308.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T08:38+00:00",
+  "image": "https://www.franceinfo.fr/pictures/-ruzdIr91ufCCdQQjrTvyyJYc6k/0x125:1200x800/1500x843/2026/12/12/6b1ce7b858e91409227288.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-environ-300-blesses-admis-aux-urgences-a-belgrade-apres-des-deflagrations-dans-une-usine-d-explosifs_6821137_3210.html"
+   },
+   {
+    "source": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261212-serbie-explosions-usine-explosifs-environ-300-bless%C3%A9s-belgrade"
+   },
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261212-serbie-plusieurs-fortes-explosions-entendues-pr%C3%A8s-d-une-usine-d-explosifs"
+   }
+  ],
+  "importance": 14.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-italie-les-jeunes-de-fratelli-d",
+  "titre": "Italie: les jeunes de Fratelli d'Italia rêvent d'une «Europe plus responsable»",
+  "resume": "En Italie, les législatives se tiendront entre le printemps et l’automne 2027, selon le calendrier que choisira le gouvernement Meloni. Un scrutin décisif pour les équilibres de l’Union européenne, au même titre que les élections en France et en Pologne.",
+  "categorie": "france",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/europe/20261212-italie-les-jeunes-de-fratelli-d-italia-r%C3%AAvent-d-une-europe-plus-responsable",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T08:35+00:00",
+  "image": "https://s.rfi.fr/media/display/aad4b402-f5fe-11f1-a486-250d84a13695/w:1280/p:16x9/AP26339676481890.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 2.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-startup-connect-pour-favoriser-le-passage",
+  "titre": "Startup Connect pour favoriser le passage de la deeptech du laboratoire à l’usine",
+  "resume": "Pour accompagner les objectifs du Plan Deeptech de favoriser l’émergence de 500 startups et 10 licornes par an d'ici 2030, mais surtout de les faire grandir en industriels capables de tenir leur rang international, l’écosystème bénéficie de soutiens de poids comme Dassault…",
+  "categorie": "sciences",
+  "source": "Futura",
+  "url": "https://www.futura-sciences.com/sciences/actualites/recherche-startup-connect-favoriser-passage-deeptech-laboratoire-usine-140078/#xtor%3DRSS-8",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T08:30+00:00",
+  "image": "https://cdn8.futura-sciences.com/a1920/images/3DEXPERIENCELab-Dassault-Syst%C3%A8mes-deeptech.jpg",
+  "icone": "https://www.futura-sciences.com/img/apple-touch-icon-66d99e00cb.png",
+  "aussi": [],
+  "importance": 0.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-emmanuel-macron-attendu-samedi-en-guadeloupe",
+  "titre": "Emmanuel Macron attendu samedi en Guadeloupe, pour inaugurer un centre hospitalier universitaire",
+  "resume": "Dimanche, il terminera à Saint-Martin sa tournée ultramarine commencée vendredi en Martinique. Le candidat de La France insoumise, Jean-Luc Mélenchon, est également en déplacement aux Antilles.",
+  "categorie": "france",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T08:20+00:00",
+  "image": "https://www.franceinfo.fr/pictures/6oyh1ZRI4CxdkARR_6I_G5yWhzc/132x65:1200x665/1500x843/2026/12/12/6b1d035b852fb240422237.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-la-sante-des-femmes-est-un",
+  "titre": "« La santé des femmes est un sujet transversal, qui mérite une stratégie interministérielle, pilotée au plus haut niveau de l’Etat »",
+  "resume": "Une stratégie nationale doit être définie pour prendre en compte les spécificités de sexe et de genre dans les parcours de soins et la recherche, appellent, dans une tribune au « Monde », des professionnels des secteurs de la santé, de la recherche et de l’associatif.",
+  "categorie": "sciences",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/idees/article/2026/12/12/la-sante-des-femmes-est-un-sujet-transversal-qui-merite-une-strategie-interministerielle-pilotee-au-plus-haut-niveau-de-l-etat_6821139_3232.html",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T08:00+00:00",
+  "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/ecc20e7_upload-1-dky0qbwtnaxz-frame-903.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 1.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-nous-on-sera-en-dernier-a",
+  "titre": "\"Nous, on sera en dernier\" : à Sarrebourg, résidents et soignants d'un Ehpad n'attendent pas grand-chose de l'élection présidentielle",
+  "resume": "Quelles sont les attentes des Français, à quelques semaines de l'élection présidentielle ? À l'Ehpad \"Les Jardins\" de Sarrebourg, résidents et soignants sont partagés, entre rejet et résignation.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/nous-on-sera-en-dernier-a-sarrebourg-residents-et-soignants-d-un-ehpad-n-attendent-pas-grand-chose-de-l-election-presidentielle_8303964.html#xtor=RSS-3-%5Beconomie%5D",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T07:34+00:00",
+  "image": "https://www.franceinfo.fr/pictures/K0UtOOOoEp6tAxR9yZQTFlENRag/0x52:4314x2478/1500x843/2026/12/12/6b1cf8e1603df026484592.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 1.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-l-independantiste-catalan-carles-puigdemont-doit",
+  "titre": "L'indépendantiste catalan Carles Puigdemont doit rentrer samedi en Espagne, après neuf années d'exil",
+  "resume": "La justice l'a définitivement blanchi fin novembre et a levé le mandat d'arrêt qui le visait, en application d'une loi d'amnistie soutenue par le Premier ministre socialiste sortant, Pedro Sanchez.",
+  "categorie": "international",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/monde/espagne/l-independantiste-catalan-carles-puigdemont-doit-rentrer-samedi-en-espagne-apres-neuf-annees-d-exil_8326347.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T07:23+00:00",
+  "image": "https://www.franceinfo.fr/pictures/PjVqgTpBSb_-0vKnMysJml8AmtQ/0x25:1024x601/1500x843/2026/12/12/6b1cf64703c9c238082688.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/carles-puigdemont-le-retour-en-catalogne-d-un-independantiste-en-quete-de-revanche_6821118_4500055.html"
+   },
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261212-espagne-le-retour-de-puigdemont-peut-marquer-un-changement-de-cycle-pour-l-ind%C3%A9pendantisme-catalan"
+   }
+  ],
+  "importance": 10.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-les-san-antonio-spurs-emmenes-par",
+  "titre": "Les San Antonio Spurs, emmenés par Victor Wembanyama, échouent de nouveau en finale de la NBA Cup, face aux Boston Celtics",
+  "resume": "\"C'était comme si on jouait à tour de rôle, surtout en première mi-temps (...). En toute honnêteté, on s'est un peu éloignés de notre niveau habituel\", a déclaré le pivot tricolore après le match.",
+  "categorie": "sport",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/sports/basket/nba/les-san-antonio-spurs-emmenes-par-victor-wembanyama-echouent-de-nouveau-en-finale-de-la-nba-cup-face-aux-boston-celtics_8326335.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T06:48+00:00",
+  "image": "https://www.franceinfo.fr/pictures/fmShaWqW2iKXfmWhrJbZJ3fGvOo/0x75:1200x750/1500x843/2026/12/12/6b1cee06c65b5429215565.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/sport/article/2026/12/12/boston-s-adjuge-la-nba-cup-face-aux-spurs-nouveau-revers-en-finale-pour-victor-wembanyama_6821109_3242.html"
+   }
+  ],
+  "importance": 6.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-guerre-en-ukraine-des-treves-pour",
+  "titre": "Guerre en Ukraine : des trêves pour les fêtes et un échange de prisonniers en discussion",
+  "resume": "Le président américain et le Kremlin ont indiqué que le président russe Vladimir Poutine avait accepté deux cessez-le-feu de courte durée \"sur toute la ligne de contact\" en Ukraine pendant les fêtes de fin d'année, ainsi qu'un échange de prisonniers.",
+  "categorie": "international",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-guerre-en-ukraine-des-tr%C3%AAves-pour-les-f%C3%AAtes-et-un-%C3%A9change-de-prisonniers-en-discussion",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T06:40+00:00",
+  "image": "https://s.france24.com/media/display/bf42a9ca-f5f0-11f1-a98f-f7e012e49acf/w:1024/p:16x9/NW318182-O-01-20261212-01.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "20 Minutes",
+    "url": "https://www.20minutes.fr/monde/ukraine/4269436-20261211-guerre-ukraine-russie-dechaine-feu-poutine-fait-cadeau-deux-treves-noel-trump?at_medium=display&at_campaign=149"
+   }
+  ],
+  "importance": 5.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-tir-de-laser-vert-dans-paris",
+  "titre": "Tir de laser vert dans Paris ce dimanche, SpaceX enchaîne les missions, fonds d’écran gratuits de la Nasa – le récap’ sciences de la semaine",
+  "resume": "Ce dimanche 14 décembre 2026, un laser vert sera tiré dans le ciel de Paris. SpaceX enchaîne les missions. Et la Nasa met à disposition gratuitement les images du télescope Roman en fonds d'écran pour smartphone. C'est l'heure du récap' sciences de Numerama !",
+  "categorie": "techno",
+  "source": "Numerama",
+  "url": "https://www.numerama.com/sciences/2399593-tir-de-laser-vert-dans-paris-ce-dimanche-spacex-enchaine-les-missions-fonds-decran-gratuits-de-la-nasa-le-recap-sciences-de-la-semaine.html",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T06:40+00:00",
+  "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/laser-paris-observatoire.jpg?resize=1600,900&key=1b2b0596",
+  "icone": "https://www.numerama.com/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 0.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-alaska-comment-la-plus-ancienne-radio",
+  "titre": "Alaska: comment la plus ancienne radio autochtone résiste à la guerre de Trump contre les médias",
+  "resume": "Depuis un an, ils ne sont plus deux journalistes pour couvrir près de 195 000 kilomètres carrés, dans le sud-ouest de l’Alaska.",
+  "categorie": "economie",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261212-alaska-comment-la-plus-ancienne-radio-autochtone-r%C3%A9siste-%C3%A0-la-guerre-de-trump-contre-les-m%C3%A9dias",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T06:30+00:00",
+  "image": "https://s.rfi.fr/media/display/87418b06-f576-11f1-8ba0-f11af202405b/w:1280/p:16x9/Samantha-Watson-1.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-cela-n-envoie-pas-le-bon",
+  "titre": "\"Cela n'envoie pas le bon signal aux industriels\" : le gouvernement allège la taxe sur les produits sucrés et inquiète les associations",
+  "resume": "Alors que les trois quarts des enfants de quatre à sept ans dépassent les seuils recommandés de sucre, le gouvernement a reporté et limité la taxe prévue. Un mauvais signal envoyé aux industriels selon les associations de patients.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/sante/cela-n-envoie-pas-le-bon-signal-aux-industriels-le-gouvernement-allege-la-taxe-sur-les-produits-sucres-et-inquiete-les-associations_8325894.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T06:16+00:00",
+  "image": "https://www.franceinfo.fr/pictures/iMEol9tiJ3udgTDAiBupR7QShp0/0x224:4300x2643/1500x843/2026/12/11/6b1c6196dab07611919752.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-presipaute-humour-subversif-reportages-absurdes-cinq",
+  "titre": "\"Présipauté\", humour subversif, reportages absurdes… Cinq séquences cultes de l'émission satirique \"Groland\", qui va disparaître le 12 décembre",
+  "resume": "L'émission tire sa révérence samedi après 34 ans de sketchs corrosifs et de reportages décalés. Avec son impertinence, \"Groland\" a su tendre un miroir déformé à la société française.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/economie/medias/presipaute-humour-subversif-reportages-absurdes-cinq-sequences-cultes-de-l-emission-satirique-groland-qui-va-disparaitre-le-12-decembre_8321379.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T06:02+00:00",
+  "image": "https://www.franceinfo.fr/pictures/k7CeTwMBpx6agYhFBo7B6SJhoCA/0x0:4896x2754/1500x843/2026/12/11/6b1c109076e9b666608789.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-la-tendance-ne-va-pas-s",
+  "titre": "\"La tendance ne va pas s'inverser\" : pourquoi les tarifs des assurances habitation vont continuer à flamber sous l'effet du réchauffement climatique",
+  "resume": "Des cabinets spécialisés anticipent une augmentation de 5% à 7% pour 2027. La tendance pour les prochaines années est à la hausse, s'accordent les assureurs, sans pouvoir donner de chiffres précis.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/environnement/crise-climatique/la-tendance-ne-va-pas-s-inverser-pourquoi-les-tarifs-des-assurances-habitation-vont-continuer-a-flamber-sous-l-effet-du-rechauffement-climatique_8324991.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T06:01+00:00",
+  "image": "https://www.franceinfo.fr/pictures/rChrJf0Q1vubqegF8wIonCl9i8Q/0x375:4000x2625/1500x843/2026/12/11/6b1c1e332dc49608839234.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-sur-100-euros-depenses-en-supermarche",
+  "titre": "Sur 100 euros dépensés en supermarché, reste-t-il vraiment \"deux euros\" de marge pour la grande distribution ?",
+  "resume": "Ce chiffre a été avancé par Dominique Schelcher, le patron de Coopérative U, en pleine négociation sur les prix entre distributeurs et fournisseurs. Une façon de renvoyer la balle aux industriels pour faire un effort sur la baisse des prix. Cette marge est toutefois à nuancer.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-sur-100-euros-depenses-en-supermarche-reste-t-il-vraiment-deux-euros-de-marge-pour-la-grande-distribution_8321922.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T06:01+00:00",
+  "image": "https://www.franceinfo.fr/pictures/vO35SeDS6RptUbl_CwEXwBtXK9E/0x192:1024x768/1500x843/2026/12/09/6b198bfb43b1f289873581.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-les-beaux-livres-de-cinema-selectionnes",
+  "titre": "Les beaux livres de cinéma sélectionnés par « Le Monde des livres » pour Noël : les Champs-Elysées, le kung-fu, Marilyn Monroe, David Lynch",
+  "resume": "Une histoire des salles de cinéma des Champs-Elysées, une encyclopédie du cinéma de kung-fu, deux points de vue sur Marilyn Monroe, tout sur David Lynch.",
+  "categorie": "culture",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/livres/article/2026/12/12/les-beaux-livres-de-cinema-selectionnes-par-le-monde-des-livres-pour-noel-les-champs-elysees-le-kung-fu-marilyn-monroe-david-lynch_6821130_3260.html",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T06:00+00:00",
+  "image": "https://img.lemde.fr/2026/12/09/327/0/2590/1295/644/322/60/0/99facee_upload-1-czjg3d8sdgso-lord-byron.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/culture/livres/les-quatorze-beaux-livres-2026-a-s-offrir-a-noel_8297601.html#xtor=RSS-3-%5Bculture%5D"
+   }
+  ],
+  "importance": 3.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-en-dix-ans-la-fondation-h",
+  "titre": "En dix ans, la Fondation H a mis Madagascar sur la carte de l’art contemporain",
+  "resume": "Le pays a fait émerger une scène artistique longtemps isolée et ignorée, qui se structure et rencontre désormais son public.",
+  "categorie": "culture",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/culture/article/2026/12/12/en-dix-ans-la-fondation-h-a-mis-madagascar-sur-la-carte-de-l-art-contemporain_6821129_3246.html",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T06:00+00:00",
+  "image": "https://img.lemde.fr/2026/12/11/432/0/5196/2598/644/322/60/0/23a1f84_upload-1-fttsjdpf8ftl-14.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-dans-les-ecoles-darchitecture-deux-mois",
+  "titre": "Dans les écoles d’architecture, deux mois de mobilisation inédite : « Ce que les étudiants ont perdu en connaissance du dessin, ils l’ont gagné en expérience politique »",
+  "resume": "Né d’un élan de solidarité avec les lycéens et d’un sentiment de révolte contre les violences policières, le mouvement des étudiants en architecture aura profondément bouleversé le fonctionnement des écoles, donnant lieu, dans certaines, à des expérimentations pédagogiques…",
+  "categorie": "culture",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/campus/article/2026/12/12/dans-les-ecoles-d-architecture-deux-mois-de-mobilisation-inedite-ce-que-les-etudiants-ont-perdu-en-connaissance-du-dessin-ils-l-ont-gagne-en-experience-politique_6821111_4401467.html",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T05:00+00:00",
+  "image": "https://img.lemde.fr/2026/12/11/1576/0/9520/4760/644/322/60/0/02cadb7_upload-1-3r9mig0srupe-hanslucas-hl-ebroncard-3377089.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-le-nutritionnisme-cette-obsession-pour-loptimisation",
+  "titre": "Le nutritionnisme, cette obsession pour l’optimisation alimentaire : « Le moindre écart me donnait le sentiment d’avoir échoué »",
+  "resume": "Calories comptées, protéines traquées, aliments triés et pesés… Le contrôle compulsif de l’alimentation, dont l’agroalimentaire et d’innombrables influenceurs ont su tirer profit, peut vite générer de l’anxiété, voire devenir un véritable trouble du comportement alimentaire.",
+  "categorie": "environnement",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/m-perso/article/2026/12/12/le-nutritionnisme-cette-obsession-pour-l-optimisation-alimentaire-le-moindre-ecart-me-donnait-le-sentiment-d-avoir-echoue_6821112_4497916.html",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T05:00+00:00",
+  "image": "https://img.lemde.fr/2026/12/08/802/0/8161/4080/644/322/60/0/9a8ca25_upload-1-o7bae251odyz-ftanet-lemonde-2.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 0.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-la-truite-francaise-star-des-repas",
+  "titre": "La truite française star des repas de fêtes",
+  "resume": "Et si la truite détrônait le saumon pendant les fêtes ? Moins chère d'environ 20% et produite dans l'Hexagone, elle séduit de plus en plus de consommateurs face à son concurrent souvent importé.",
+  "categorie": "sante",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/la-truite-francaise-star-des-repas-de-fetes_8325342.html#xtor=RSS-3-%5Bsante%5D",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T05:00+00:00",
+  "image": "https://www.franceinfo.fr/pictures/Sh9_fh-y-tbMfdiVdb2EtlFPm6o/0x0:1080x1920/fit-in/1500x843/filters:upscale():fill(blur)/2026/12/11/6b1c08ee9cbd4069827700.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 0.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-guerre-en-ukraine-a-zaporijia-ou",
+  "titre": "Guerre en Ukraine : A Zaporijia, où le bourdonnement mortel des drones va croissant, « on comprend à quel point les Russes veulent nous détruire »",
+  "resume": "Edile de cette ville du sud de l’Ukraine distante de 20 kilomètres du front et peuplée de 700 000 habitants, Rehina Kharchenko raconte au « Monde » comment Moscou intensifie son offensive en faisant survoler par ces engins les civils.",
+  "categorie": "international",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/international/article/2026/12/12/guerre-en-ukraine-a-zaporijia-ou-le-bourdonnement-mortel-des-drones-va-croissant-on-comprend-a-quel-point-les-russes-veulent-nous-detruire_6821106_3210.html",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T04:30+00:00",
+  "image": "https://img.lemde.fr/2026/12/12/443/0/2953/1476/644/322/60/0/338740a_upload-1-1mux2bytweaw-2026-12-10-heg-ukraine-0209.JPG",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/drones-robots-intelligence-artificielle-comment-la-technologie-transforme-la-guerre-en-ukraine_8300523.html#xtor=RSS-3-%5Binternet%5D"
+   }
+  ],
+  "importance": 3.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-le-declin-du-nombre-dinsectes-volants",
+  "titre": "Le déclin du nombre d’insectes volants se poursuit, selon le projet de sciences participatives Bug Matter",
+  "resume": "Les derniers résultats, publiés jeudi 10 décembre, montrent que depuis le début de l’enquête en 2021 le nombre d’insectes relevés sur les plaques d’immatriculation a chuté en moyenne de 18 % par an outre-Manche.",
+  "categorie": "environnement",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/planete/article/2026/12/12/le-declin-du-nombre-d-insectes-volants-se-poursuit-selon-le-projet-de-sciences-participatives-bug-matters_6821107_3244.html",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T04:30+00:00",
+  "image": "https://img.lemde.fr/2026/12/11/404/0/4855/2427/644/322/60/0/457e7b3_ftp-1-8nkbimzj5epr-2026-12-11t100101z-850722404-rc2azoahhdxr-rtrmadp-3-chile-weather-bees.JPG",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-boxe-anthony-joshua-bat-son-rival",
+  "titre": "Boxe: Anthony Joshua bat son rival Tyson Fury aux points par décision majoritaire",
+  "resume": "Le poids lourd britannique Anthony Joshua s'est imposé aux points face à son compatriote Tyson Fury, dans la nuit de vendredi 11 au samedi 12 décembre à Cardiff, à l'issue d'un combat que les fans de boxe attendaient depuis une décennie.",
+  "categorie": "sport",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/sports/20261212-boxe-anthony-joshua-bat-son-rival-tyson-fury-aux-points-par-d%C3%A9cision-majoritaire",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T04:06+00:00",
+  "image": "https://s.rfi.fr/media/display/0a4b772c-f5dc-11f1-b256-af8654021c81/w:1280/p:16x9/2026-12-12T032353Z-959167070-UP1EMCC09FSEK-RTRMADP-3-BOXING-HEAVYWEIGHT-JOSHUA-FURY.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/sports/boxe/anthony-joshua-bat-tyson-fury-aux-points-par-decision-majoritaire-et-remporte-la-ceinture-wba-des-poids-lourds_8326374.html#xtor=RSS-3-%5Bsports%5D"
+   },
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/sport/article/2026/12/12/boxe-anthony-joshua-bat-tyson-fury-aux-points-au-terme-d-une-bataille-d-angleterre-sans-etincelle_6821126_3242.html"
+   }
+  ],
+  "importance": 9.8,
+  "ajoutePar": "robot"
+ },
+ {
   "id": "m-2026-12-12-donald-trump-se-felicite-du-merveilleux",
   "titre": "Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains",
   "resume": "Après un échange téléphonique avec son homologue russe, le président américain a annoncé, vendredi, deux cessez-le-feu entre Moscou et Kiev.",
@@ -47,6 +443,38 @@
   "icone": "",
   "aussi": [],
   "importance": 3.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-12-etats-unis-une-fusillade-fait-un",
+  "titre": "Etats-Unis : Une fusillade fait un mort et un blessé dans le centre islamique de Milwaukee",
+  "resume": "Un homme de 19 ans arborant une croix gammée a tué une personne et en a blessé une autre ce vendredi devant une mosquée de Milwaukee, aux Etats-Unis, avant d’être abattu par un agent de sécurité",
+  "categorie": "international",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/monde/etats-unis/4269545-20261212-etats-unis-fusillade-fait-mort-blesse-centre-islamique-milwaukee?at_medium=display&at_campaign=149",
+  "date": "2026-12-12",
+  "heure": "2026-12-12T01:05+00:00",
+  "image": "https://img.20mn.fr/GitI-okwRwG4YE55E7uzwSk/1444x920_des-policiers-se-tiennent-devant-le-centre-islamique-dawah-le-vendredi-11-decembre-2026-a-milwaukee-ap-photo-jeffrey-phelps-photo-prise-avec-un-telephone-portable-wijp509-26345782592524-photo-prise-avec-un-telephone-portable-2612112246",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html"
+   },
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/monde/usa/fusillades-aux-etats-unis/aux-etats-unis-un-tireur-a-vise-un-centre-islamique-faisant-un-mort-et-un-blesse-a-milwaukee-avant-d-etre-abattu-par-un-temoin_8325993.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-%C3%A9tats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-%C3%A0-milwaukee"
+   },
+   {
+    "source": "France 24",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261211-aux-%C3%A9tats-unis-une-fusillade-fait-plusieurs-victimes-dans-un-centre-islamique-de-milwaukee"
+   }
+  ],
+  "importance": 17.7,
   "ajoutePar": "robot"
  },
  {
@@ -150,6 +578,41 @@
   "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
   "aussi": [],
   "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-11-plus-de-3-000-kilometres-en",
+  "titre": "Plus de 3 000 kilomètres en 80 jours, tractés par la force du vent : une incroyable expédition \"propre et durable\" à travers l'Antarctique",
+  "resume": "Une équipe d'explorateurs espagnols et polonais est actuellement au milieu de l'Antarctique pour une expérience exceptionnelle : parcourir 3 400 kilomètres pendant 80 jours, sans utiliser de combustibles fossiles pour se déplacer, mais des voiles et le vent.",
+  "categorie": "sciences",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/environnement/plus-de-3-000-kilometres-en-80-jours-tractes-par-la-force-du-vent-une-incroyable-expedition-propre-et-durable-a-travers-l-antarctique_8325972.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-11",
+  "heure": "2026-12-11T22:29+00:00",
+  "image": "https://www.franceinfo.fr/pictures/NsCDheIRx7LDSF_QCn3F-ut6H-s/19x0:1497x831/1500x843/2026/12/11/6b1c79050c8a8122049022.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.6,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-11-guinee-vincent-bollore-et-alpha-conde",
+  "titre": "Guinée: Vincent Bolloré et Alpha Condé convoqués le 22 mars par la justice",
+  "resume": "L'homme d'affaires français Vincent Bolloré et l'ex-président guinéen Alpha Condé sont convoqués le 22 mars par la justice guinéenne. Ils sont poursuivis pour « corruption et blanchiment » dans une affaire liée à l'attribution en 2011 du terminal à conteneurs du port de Conakry.",
+  "categorie": "international",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/afrique/20261211-guin%C3%A9e-vincent-bollor%C3%A9-et-alpha-cond%C3%A9-convoqu%C3%A9s-le-22-mars-par-la-justice-guin%C3%A9enne",
+  "date": "2026-12-11",
+  "heure": "2026-12-11T22:26+00:00",
+  "image": "https://s.rfi.fr/media/display/f3b22310-f5b0-11f1-af2d-f7e012e49acf/w:1280/p:16x9/bollore%CC%81-conde%CC%81.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/afrique/article/2026/12/11/vincent-bollore-et-alpha-conde-comparaitront-le-22-mars-en-guinee-pour-corruption-autour-du-port-de-conakry_6820735_3212.html"
+   }
+  ],
+  "importance": 6.1,
   "ajoutePar": "robot"
  },
  {
@@ -3368,489 +3831,6 @@
    }
   ],
   "importance": 3.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-le-cout-des-catastrophes-naturelles-en",
-  "titre": "Le coût des catastrophes naturelles en France estimé à 7,3 milliards d’euros en 2026, un « record » selon le ministre de l’économie",
-  "resume": "La sécheresse représenterait à elle seule 6 milliards d’euros, a précisé Roland Lescure, du fait du phénomène dévastateur de retrait-gonflement des argiles (RGA), qui fragilise les maisons.",
-  "categorie": "environnement",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/planete/article/2026/12/09/le-cout-des-catastrophes-naturelles-en-france-estime-a-7-3-milliards-d-euros-en-2026-un-record-selon-le-ministre-de-l-economie_6819812_3244.html",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T16:07+00:00",
-  "image": "https://img.lemde.fr/2026/07/20/498/0/7837/3918/644/322/60/0/a6ce662_ftp-1-ssx45ox2jmwy-5668879-01-06.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/environnement/crise-climatique/l-impact-des-catastrophes-naturelles-estime-a-7-3-milliards-d-euros-en-2026-un-record-annonce-le-gouvernement_8321862.html#xtor=RSS-3-[lestitres]"
-   }
-  ],
-  "importance": 6.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-wesam-hamada-la-mere-de-hind",
-  "titre": "Wesam Hamada, la mère de Hind Rajab: «Je ne veux pas qu’une autre mère éprouve la même chose que moi»",
-  "resume": "La mère de Hind Rajab, 5 ans, tuée par l’armée israélienne en 2024 dans la bande de Gaza était de passage à Paris cette semaine.",
-  "categorie": "economie",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/moyen-orient/20261209-la-m%C3%A8re-de-hind-rajab-r%C3%A9compens%C3%A9e-par-amnesty-je-ne-veux-pas-qu-une-autre-m%C3%A8re-%C3%A9prouve-la-m%C3%AAme-chose-que-moi",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T16:01+00:00",
-  "image": "https://s.rfi.fr/media/display/3c922bbe-f2bb-11f1-b861-39135063a4e7/w:1280/p:16x9/6e4694ca6ed9bbe2a86dac81fde2b79ecec6422d.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 1.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-droits-tv-avec-le-retour-probable",
-  "titre": "Droits TV : Avec le retour probable de Canal+, la LFP a-t-elle été prise à son propre piège ?",
-  "resume": "En attribuant les droits TV de la Ligue 1 à beIN Sports pour environ 300 millions d’euros par saison, la LFP a certainement permis à Canal+ de faire son grand retour dans le jeu sans avoir à débourser grand-chose",
-  "categorie": "sport",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/sport/football/ligue-1/4268899-20261209-droits-tv-retour-probable-canal-lfp-prise-propre-piege?at_medium=display&at_campaign=149",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T14:39+00:00",
-  "image": "https://img.20mn.fr/4zvkWwtLT_KWvpB2TOBZXyk/1444x920_17-mai-2026-paris-france-le-president-de-la-ligue-de-football-professionnel-lfp-vincent-labrune-lors-du-match-de-ligue-1-entre-le-paris-fc-et-le-paris-saint-germain-psg-au-stade-jean-bouin-le-17-mai-2026-a-paris-france-image-de-credit-matthieu-mirville-zuma-press-wire-20260517-zsp-m308-004-zeus-2605172359",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 1.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-leila-bekhti-face-au-deuil-dans",
-  "titre": "Leïla Bekhti face au deuil dans \"Changer l'eau des fleurs\", de Jean-Pierre Jeunet",
-  "resume": "Vingt-cinq ans après \"Le Fabuleux Destin d'Amélie Poulain\", Jean-Pierre Jeunet adapte le best-seller de Valérie Perrin. On y suit le quotidien de Violette Toussaint, interprétée par Leïla Bekhti, garde-cimetière en Bourgogne, dont la vie bascule quand un policier vient déposer…",
-  "categorie": "culture",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261209-le%C3%AFla-bekhti-face-au-deuil-dans-changer-l-eau-des-fleurs-de-jean-pierre-jeunet",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T14:30+00:00",
-  "image": "https://s.france24.com/media/display/08683980-f3d5-11f1-a4de-f7e012e49acf/w:1024/p:16x9/CINE-A-L-AFFICHE-16-9-091226.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/arts-stars/cinema/4268148-20261209-leila-bekhti-valerie-perrin-complices-changer-eau-fleurs?at_medium=display&at_campaign=149"
-   },
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/changer-l-eau-des-fleurs-jean-pierre-jeunet-signe-un-retour-en-grace-avec-l-adaptation-du-roman-a-succes-portee-par-leila-bekhti_8322156.html#xtor=RSS-3-%5Bculture%5D"
-   },
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/cinema/article/2026/12/09/les-films-a-l-affiche-viendra-la-revolution-wildwood-mariage-au-gout-d-orange-changer-l-eau-des-fleurs_6819720_3476.html"
-   }
-  ],
-  "importance": 13.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-a-l-approche-des-fetes-foodwatch",
-  "titre": "A l'approche des fêtes, Foodwatch épingle dix produits vendus en supermarchés et appelle à \"redoubler de vigilance\" face aux arnaques",
-  "resume": "L'association de défense des consommateurs dénonce des pratiques marketing abusives, des écarts de prix selon les emballages, un manque de transparence sur l'origine des produits ou encore la présence d'additifs controversés.",
-  "categorie": "economie",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/economie/commerce/a-l-approche-des-fetes-foodwatch-epingle-dix-produits-vendus-en-supermarches-et-appelle-a-redoubler-de-vigilance-face-aux-arnaques_8321778.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T14:27+00:00",
-  "image": "https://www.franceinfo.fr/pictures/UtfHmThsVh53vz0j1I3qTYqE5KY/0x192:6000x3567/1500x843/2026/12/09/6b19649943600249549643.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-l-union-europeenne-propose-un-mecanisme",
-  "titre": "L'Union européenne propose un mécanisme \"pour réagir immédiatement\" aux actes hostiles en cas de conflit commercial avec un pays tiers",
-  "resume": "Cet instrument baptisé ReadyEU permettra de \"réagir immédiatement si un pays tiers menace ou attaque l'Europe\" sur le plan économique, a détaillé Stéphane Séjourné, vice-président de la Commission européenne.",
-  "categorie": "international",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-propose-un-mecanisme-pour-reagir-immediatement-aux-actes-hostiles-en-cas-de-conflit-commercial-avec-un-pays-tiers_8321745.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T14:18+00:00",
-  "image": "https://www.franceinfo.fr/pictures/bo2BmUgGhbLsi_taTUY4ysgIISA/0x55:4432x2548/1500x843/2026/12/09/6b195bbc4bbaf754282636.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-six-seven-ca-veut-dire-quoi",
-  "titre": "« Six-seven, ça veut dire quoi ? »… Google dévoile les recherches qui ont marqué 2026 en France",
-  "resume": "Les Français se sont notamment renseignés sur le climat, les événements sportifs et les jeux vidéo",
-  "categorie": "economie",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/high-tech/by-the-web/4268883-20261209-six-seven-ca-veut-dire-quoi-google-devoile-recherches-marque-2026-france?at_medium=display&at_campaign=149",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T14:09+00:00",
-  "image": "https://img.20mn.fr/N1pTab1GTFq-U5Zc7ZlRHCk/1444x920_six-seven-oklm-ou-bismillah-c-est-les-tenebres-ont-intrigue-les-plus-ages-des-internautes",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/internet/google/quelles-recherches-ont-marque-l-annee-2026_8322204.html#xtor=RSS-3-%5Beconomie%5D"
-   },
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/politique/article/2026/12/08/nucleaire-emmanuel-macron-annonce-huit-reacteurs-epr2-supplementaires-et-devoile-les-sites-retenus_6819474_823448.html"
-   }
-  ],
-  "importance": 10.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-le-chauffage-au-bois-pollue-y",
-  "titre": "Le chauffage au bois pollue (y compris à l’intérieur des logements), selon une étude",
-  "resume": "L’association Respire met en garde contre la pollution à l’extérieur mais aussi à l’intérieur d’un logement avec le chauffage au bois",
-  "categorie": "environnement",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/planete/4268902-20261209-chauffage-bois-pollue-compris-interieur-logements-selon-etude?at_medium=display&at_campaign=149",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T14:01+00:00",
-  "image": "https://img.20mn.fr/ECYe9DBYQBmDXRVVrqFWJyk/1444x920_illustration-precarite-energetique-biauchristine-sipa-84598-credit-christine-biau-sipa-2501081300",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/planete/article/2026/12/09/le-chauffage-au-bois-pollue-aussi-l-air-a-l-interieur-des-logements_6819730_3244.html"
-   }
-  ],
-  "importance": 5.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-le-footballeur-christian-eriksen-victime-de",
-  "titre": "Le footballeur Christian Eriksen, victime de deux arrêts cardiaques en jouant, annonce sa retraite",
-  "resume": "Le milieu de terrain danois Christian Eriksen, qui porte un stimulateur cardiaque depuis un malaise survenu en plein match à l'Euro de football en 2021 et qui s'était à nouveau effondré sur le terrain en juin, a annoncé mercredi arrêter sa carrière.",
-  "categorie": "international",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/sports/foot/le-footballeur-christian-eriksen-victime-de-deux-arrets-cardiaques-en-plein-matchs-annonce-sa-retraite_8321694.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T13:43+00:00",
-  "image": "https://www.franceinfo.fr/pictures/lKpK2sGxcCVbUJ5jwXBQnNTmAJ8/0x155:2526x1576/1500x843/2022/05/30/phpW00dRk.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/sport/article/2026/12/09/le-footballeur-danois-christian-eriksen-victime-d-un-arret-cardiaque-en-plein-match-en-2021-annonce-sa-retraite_6819805_3242.html"
-   },
-   {
-    "source": "RFI",
-    "url": "https://www.rfi.fr/fr/afrique-foot/20261209-rdc-un-deuxi%C3%A8me-footballeur-meurt-en-plein-match-en-moins-d-une-semaine"
-   }
-  ],
-  "importance": 10.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-spotify-supprime-environ-400-postes-d",
-  "titre": "Spotify supprime environ 400 postes, d'autres réductions d'effectifs possibles en 2027",
-  "resume": "\"Notre secteur connaît sa plus grande transformation depuis l'apparition du piratage et le passage au mobile\", a déclaré le groupe suédois.",
-  "categorie": "techno",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/internet/streaming/spotify/spotify-supprime-environ-400-postes-d-autres-reductions-d-effectifs-possibles-en-2027_8321676.html#xtor=RSS-3-%5Binternet%5D",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T12:56+00:00",
-  "image": "https://www.franceinfo.fr/pictures/qP7-3scPUSBqMtiRfBaH0bwGZMc/0x53:1024x629/1500x843/2026/12/09/6b194f3c3e45c877243664.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/economie/article/2026/12/09/spotify-supprime-400-postes-et-envisage-d-autres-reductions-d-effectifs-en-2027_6819766_3234.html"
-   }
-  ],
-  "importance": 4.2,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-trafic-de-puces-electroniques-comment-la",
-  "titre": "Trafic de puces électroniques: comment la Chine contourne les restrictions américaines",
-  "resume": "Les puces électroniques les plus performantes de Nvidia sont au cœur de la rivalité technologique entre les États-Unis et la Chine.",
-  "categorie": "economie",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261209-trafic-puces-nvidia-chine-contourne-restrictions-americaines",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T09:13+00:00",
-  "image": "https://s.rfi.fr/media/display/66963438-125c-11ea-915a-005056a99247/w:1280/p:16x9/85757306_0.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/economie/article/2026/12/09/affaire-nvidia-l-inculpation-aux-etats-unis-d-un-chinois-lie-a-megaspeed-precise-les-contours-du-trafic-de-puces-vers-la-chine_6819586_3234.html"
-   }
-  ],
-  "importance": 6.6,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-a-la-une-lunion-europeenne-va",
-  "titre": "À la Une: l’Union européenne va-t-elle renouer avec l’AES?",
-  "resume": "",
-  "categorie": "international",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-afrique/20261209-%C3%A0-la-une-l-union-europ%C3%A9enne-va-t-elle-renouer-avec-l-aes",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T09:08+00:00",
-  "image": "https://s.rfi.fr/media/display/e4ec3814-5fd2-11ef-a623-005056a90284/w:1280/p:16x9/Tiani%20Goita%20Traore-1.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/economie/article/2026/12/09/stephane-sejourne-vice-president-de-la-commission-face-aux-menaces-commerciales-l-union-europeenne-veut-pouvoir-parler-le-langage-de-la-force_6819797_3234.html"
-   }
-  ],
-  "importance": 6.6,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-apres-le-boom-de-lia-vient",
-  "titre": "Après le « boom » de l’IA vient la « bulle » : retour sur une métaphore financière qui annonce le pire",
-  "resume": "Si le monde économique s’inquiète d’une crise imminente liée à l’intelligence artificielle, l’image de la sphère gonflée d’air pour qualifier des actifs fragiles suscitant l’emballement est apparue à Londres au début du XVIIIᵉ siècle.",
-  "categorie": "economie",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/idees/article/2026/12/09/apres-le-boom-de-l-ia-vient-la-bulle-retour-sur-une-metaphore-financiere-qui-annonce-le-pire_6819759_3232.html",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T09:00+00:00",
-  "image": "https://img.lemde.fr/2026/11/25/500/0/6000/3000/644/322/60/0/5a4eb19_ftp-1-av4kxhr1glfl-2026-11-25t145015z-1213604475-rc21voazxhzm-rtrmadp-3-usa-stocks.JPG",
-  "icone": "",
-  "aussi": [],
-  "importance": 3.1,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-lutte-contre-linfertilite-la-france-est",
-  "titre": "Lutte contre l’infertilité : la France est en retard, estime le CESE, qui évoque un « problème de société global »",
-  "resume": "Difficultés à accéder à un emploi stable et à un logement, coût de la vie, manque de solution de gardes, facteurs environnementaux… Les Français « rencontrent des barrières nombreuses et diverses dans leurs projets parentaux », constate le Conseil économique, social et…",
-  "categorie": "sciences",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/sciences/article/2026/12/09/lutte-conte-l-infertilite-la-france-est-en-retard-estime-le-cese-qui-evoque-un-probleme-de-societe-global_6819747_1650684.html",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T06:49+00:00",
-  "image": "https://img.lemde.fr/2025/07/17/355/0/3000/1500/644/322/60/0/513d4a8_upload-1-ymew2sordx1r-frame-408.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/sante/la-france-est-en-retard-dans-la-lutte-conte-l-infertilite-estime-le-cese_8321115.html#xtor=RSS-3-%5Bsante%5D"
-   }
-  ],
-  "importance": 3.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-etats-unis-40-ans-apres-son",
-  "titre": "Etats-Unis : 40 ans après son entrée au Congrès, la démocrate Nancy Pelosi fait ses adieux",
-  "resume": "Après près de quarante ans au Congrès américain, Nancy Pelosi a prononcé son discours d’adieu mardi. La députée démocrate de San Francisco quittera ses fonctions début janvier",
-  "categorie": "france",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/monde/etats-unis/4268785-20261209-etats-unis-40-ans-apres-entree-congres-democrate-nancy-pelosi-fait-adieux?at_medium=display&at_campaign=149",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T02:02+00:00",
-  "image": "https://img.20mn.fr/F2xS1oNiQlyLk4wnEFPpmSk/1444x920_etats-unis-18-novembre-la-representante-nancy-pelosi-d-calif-arrive-pour-les-elections-a-la-direction-des-democrates-de-la-chambre-des-representants-dans-l-immeuble-de-bureaux-de-longworth-house-le-mercredi-18-novembre-2026-tom-williams-cq-roll-call-sipa-etats-unis-75180783-tw-2611182058",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-openai-accusee-davoir-laisse-chatgpt-aider",
-  "titre": "OpenAI accusée d’avoir laissé ChatGPT aider la suspecte de la tuerie de Tumbler Ridge, au Canada, malgré des alertes",
-  "resume": "En dépit de refus initiaux, le chatbot d’IA générative a continué d’interagir avec Jesse Van Rootselaar, selon des échanges de messages cités dans une plainte contre l’entreprise californienne.",
-  "categorie": "international",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/international/article/2026/12/09/openai-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-de-la-tuerie-de-tumbler-ridge-au-canada-malgre-des-alertes_6819654_3210.html",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T01:38+00:00",
-  "image": "https://img.lemde.fr/2026/12/07/303/0/6135/3067/644/322/60/0/85b7a05_ftp-1-yumrzry6krua-e4331a491da346c09d88a04c59a13d3d-0-560e97c89fcb4185aaaae8687e215f52.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/monde/canada/elle-preparait-une-tuerie-de-masse-avec-chatgpt-openai-accusee-d-avoir-ignore-les-signaux-d-alerte_8320431.html#xtor=RSS-3-%5Bmonde%5D"
-   }
-  ],
-  "importance": 7.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-le-maire-de-new-york-zohran",
-  "titre": "Le maire de New York, Zohran Mamdani, veut taxer les habitants les plus riches pour financer ses programmes sociaux",
-  "resume": "L’édile démocrate entend récupérer quelque 8 milliards de dollars. Une somme qui servirait notamment à mettre en place un système universel de garde d’enfants, à construire plus de « logements abordables » ou encore à développer un réseau de bus gratuits.",
-  "categorie": "international",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/international/article/2026/12/09/le-maire-de-new-york-zohran-mamdani-veut-taxer-les-habitants-les-plus-riches-pour-financer-ses-programmes-sociaux_6819619_3210.html",
-  "date": "2026-12-09",
-  "heure": "2026-12-09T00:13+00:00",
-  "image": "https://img.lemde.fr/2026/11/11/170/0/2046/1023/644/322/60/0/9d65bd8_ftp-1-gjdcxn4mjwcd-2026-11-11t175507z-2140213670-rc2tloavvywe-rtrmadp-3-usa-veteransday-new-york.JPG",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/monde/usa/le-maire-de-new-york-zohran-mamdani-propose-de-taxer-les-plus-riches-pour-permettre-a-la-ville-de-recuperer-8-milliards-de-dollars_8320857.html#xtor=RSS-3-[lestitres]"
-   }
-  ],
-  "importance": 7.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-mariage-la-fin-du-devoir-conjugal",
-  "titre": "Mariage : la fin du devoir conjugal ?",
-  "resume": "Le 26 novembre dernier, députés et sénateurs se sont accordés sur un texte de compromis en commission mixte paritaire sur le devoir conjugal. Ils doivent désormais définitivement voter le texte. L'examen à l'Assemblée nationale est prévu ce mercredi 9 décembre.",
-  "categorie": "france",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261208-mariage-la-fin-du-devoir-conjugal",
-  "date": "2026-12-09",
-  "heure": "2026-12-08T23:24+00:00",
-  "image": "https://s.france24.com/media/display/d96892a6-f35c-11f1-bfaa-dbc46eed09f8/w:1024/p:16x9/DL00026444-VOD-00064245-CS2340.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-a-nanterre-emmaus-propose-des-cours",
-  "titre": "À Nanterre, Emmaüs propose des cours gratuits pour apprendre à tenir son budget",
-  "resume": "À quatre mois quasiment de l’élection présidentielle en France, le pouvoir d’achat s’impose toujours comme l’une des priorités pour les Français qui ont du mal à boucler les fins de mois. Pour y faire face, des initiatives existent.",
-  "categorie": "france",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/podcasts/reportage-france/20261208-%C3%A0-nanterre-emma%C3%BCs-propose-des-cours-gratuits-pour-apprendre-%C3%A0-tenir-son-budget",
-  "date": "2026-12-09",
-  "heure": "2026-12-08T23:05+00:00",
-  "image": "https://s.rfi.fr/media/display/f8be57cc-f33d-11f1-97a5-6f4f4903fd92/w:1280/p:16x9/photos-reportage-1.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-au-ghana-de-nouveaux-billets-pour",
-  "titre": "Au Ghana, de nouveaux billets pour une nouvelle manière de raconter l'histoire nationale",
-  "resume": "C'est une nouvelle série de billets pour le cedi ghanéen. Dénommée « Heritage », cette série, en circulation depuis le 1ᵉʳ décembre, a fait disparaître des billets les Big Six, les pères de l'indépendance, au profit de huit nouvelles personnalités.",
-  "categorie": "international",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261208-au-ghana-de-nouveaux-billets-pour-une-nouvelle-mani%C3%A8re-de-raconter-l-histoire-nationale",
-  "date": "2026-12-09",
-  "heure": "2026-12-08T23:03+00:00",
-  "image": "https://s.rfi.fr/media/display/76480d78-f32a-11f1-8c68-7347ce762d59/w:1280/p:16x9/AFP-20261112-D7A74M7-v2-HighRes-GhanaEconomyCurrency.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-la-tunisie-tire-les-lecons-des",
-  "titre": "La Tunisie tire les leçons des coupures d'électricité de l'été et prépare 2027",
-  "resume": "En Tunisie, après un été rythmé par les coupures d'électricité, les industriels ont démarré un dialogue avec les autorités pour tenter d'anticiper au mieux l'été 2027.",
-  "categorie": "international",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261208-la-tunisie-tire-les-le%C3%A7ons-des-coupures-d-%C3%A9lectricit%C3%A9-de-l-%C3%A9t%C3%A9-et-pr%C3%A9pare-2027",
-  "date": "2026-12-09",
-  "heure": "2026-12-08T23:02+00:00",
-  "image": "https://s.rfi.fr/media/display/aaa45672-f31a-11f1-86be-dbc46eed09f8/w:1280/p:16x9/AFP-20260716-benibrahim-blackout260714-npa0A-v1-HighRes-BlackoutHitsSeveralRegi.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-09-nous-avons-toujours-ete-des-nomades",
-  "titre": "«Nous avons toujours été des nomades», souligne l'artiste anglo-nigérian Yinka Shonibare",
-  "resume": "Il est considéré comme une star en Angleterre, comme une référence au Nigeria, et il fait désormais partie des collections permanentes du musée du quai Branly.",
-  "categorie": "international",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261208-nous-avons-toujours-%C3%A9t%C3%A9-des-nomades-souligne-l-artiste-anglo-nig%C3%A9rian-yinka-shonibare",
-  "date": "2026-12-09",
-  "heure": "2026-12-08T23:01+00:00",
-  "image": "https://s.rfi.fr/media/display/23577798-f325-11f1-aeae-bb901a9e300d/w:1280/p:16x9/yinka-shonibare.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-08-la-banquise-arctique-a-atteint-son",
-  "titre": "La banquise arctique a atteint son plus bas niveau en hiver pour la deuxième année consécutive, pointe un rapport scientifique attaqué par Donald Trump",
-  "resume": "La banquise fond naturellement en été et se reforme en hiver. Mais sous l'effet du changement climatique, elle peine à se reconstituer, tandis que des régions autrefois couvertes de neiges deviennent de plus en plus vertes.",
-  "categorie": "environnement",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/environnement/crise-climatique/la-banquise-arctique-a-atteint-son-plus-bas-niveau-en-hiver-pour-la-deuxieme-annee-consecutive-pointe-un-rapport-scientifique-attaque-par-donald-trump_8320818.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-08",
-  "heure": "2026-12-08T22:54+00:00",
-  "image": "https://www.franceinfo.fr/pictures/JTu4i3KMrtdcQrN4LmjjsjFTTY8/0x618:5942x3961/1500x843/2026/12/08/6b188a5bdf940191489998.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "France 24",
-    "url": "https://www.france24.com/fr/plan%C3%A8te/20261208-la-banquise-arctique-%C3%A0-son-plus-bas-niveau-en-hiver-pointe-un-rapport-du-noaa-cibl%C3%A9-par-trump"
-   },
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/planete/article/2026/12/09/la-banquise-arctique-a-son-plus-bas-niveau-selon-un-rapport-americain_6819560_3244.html"
-   }
-  ],
-  "importance": 9.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-08-en-cote-d-ivoire-la-cheffe",
-  "titre": "En Côte d'Ivoire, la cheffe de la diplomatie européenne défend des relations «sur mesure» avec les pays de l'AES",
-  "resume": "La cheffe de la diplomatie européenne était en Côte d'Ivoire mardi 8 décembre. Kaja Kallas a été reçue par le chef de l’État, Alassane Ouattara. Un entretien pour parler coopération bilatérale et sécurité sous-régionale.",
-  "categorie": "international",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/afrique/20261208-en-c%C3%B4te-d-ivoire-la-cheffe-de-la-diplomatie-europ%C3%A9enne-d%C3%A9fend-des-relations-sur-mesure-avec-les-pays-de-l-aes",
-  "date": "2026-12-08",
-  "heure": "2026-12-08T22:37+00:00",
-  "image": "https://s.rfi.fr/media/display/046a1142-e907-11f1-b569-c131ae9bfe9c/w:1280/p:16x9/KAJA-KALLAS-UNION-EUROPEENNE-DIPLOMATIE.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-08-dune-troisieme-partie-c-est-incroyable",
-  "titre": "\"Dune, troisième partie\" : \"C'est incroyable d'avoir pu grandir dans cet univers\", se réjouit Zendaya, à l'affiche de l'épilogue de la saga",
-  "resume": "Invités du \"20 Heures\", mardi 8 décembre, les acteurs Jason Momoa et Zendaya, stars de la saga \"Dune\" au cinéma, racontent leurs souvenirs de tournage et la manière dont ils ont abordé la fin de l'adaptation de Denis Villeneuve, dont le premier volet est sorti en 2021.",
-  "categorie": "culture",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/dune-troisieme-partie-c-est-incroyable-d-avoir-pu-grandir-dans-cet-univers-se-rejouit-zendaya-a-l-affiche-de-la-conclusion-de-la-saga_8320809.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-08",
-  "heure": "2026-12-08T21:56+00:00",
-  "image": "https://www.franceinfo.fr/pictures/tEaniTKGHcLwY2DcHvQ6xKxWLVE/0x0:1091x613/1500x843/2026/12/08/6b187cf590296101146286.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-08-une-bouffee-doxygene-pour-les-clubs",
-  "titre": "« Une bouffée d’oxygène pour les clubs » : pour 300 millions d’euros par saison, BeIN Sports s’offre les droits TV de la Ligue 1",
-  "resume": "La Ligue de football professionnel a rejeté, mardi, la proposition de Disney +. Le dénouement de l’appel d’offres pour la période 2027-2032 soulage financièrement les clubs, mais le prix du championnat de France atteint son plus bas niveau depuis 2001.",
-  "categorie": "economie",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/sport/article/2026/12/08/une-bouffee-d-oxygene-pour-les-clubs-pour-300-millions-d-euros-par-saison-bein-sports-s-offre-les-droits-tv-de-la-ligue-1_6819557_3242.html",
-  "date": "2026-12-08",
-  "heure": "2026-12-08T21:55+00:00",
-  "image": "https://img.lemde.fr/2026/12/08/322/0/3861/1930/644/322/60/0/74dc59d_ftp-1-cey4nlpns1t1-afp-d9w43nr.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/sport/football/ligue-1/4268750-20261208-droits-tv-bein-sports-rafle-mise-contre-disney-offre-300-millions-euros-saison?at_medium=display&at_campaign=149"
-   },
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/sports/foot/ligue-1/bein-sports-remporte-l-appel-d-offres-pour-les-droits-tv-de-la-ligue-1-pour-la-periode-2027-2032_8315217.html#xtor=RSS-3-[lestitres]"
-   },
-   {
-    "source": "RFI",
-    "url": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261208-droits-tv-ligue-1-declassement-football-francais-bein-disney"
-   }
-  ],
-  "importance": 15.0,
   "ajoutePar": "robot"
  }
 ]
