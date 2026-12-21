@@ -1,5 +1,459 @@
 [
  {
+  "id": "m-2026-12-21-mathematiques-openai-dit-avoir-resolu-un",
+  "titre": "Mathématiques: OpenAI dit avoir résolu un nouveau «problème du millénaire»",
+  "resume": "Nouvelle annonce d'une percée en mathématiques par l'intelligence artificielle (IA). OpenAI, l'entreprise à l'origine de ChatGPT, affirme avoir résolu l'un des sept « problèmes du millénaire », en l'occurrence la conjecture de Birch et Swinnerton-Dyer.",
+  "categorie": "sciences",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/science/20261221-math%C3%A9matiques-openai-dit-avoir-r%C3%A9solu-un-nouveau-probl%C3%A8me-du-mill%C3%A9naire",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T13:17+00:00",
+  "image": "https://s.rfi.fr/media/display/af946c1e-df40-11f1-ae1f-3f371022a770/w:1280/p:16x9/2026-11-13T060006Z-1158626735-RC2B6OAFXWA4-RTRMADP-3-EU-SUMMIT.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 3.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-on-vous-explique-pourquoi-le-skieur",
+  "titre": "On vous explique pourquoi le skieur Antoine Azzolin a demandé son propre déclassement après sa deuxième place sur le slalom de Val d'Isère",
+  "resume": "Le jeune skieur français avait obtenu le meilleur résultat de sa carrière, une deuxième place le 13 décembre dernier, avant de demander à en être destitué, une requête validée dimanche par la Fédération internationale de ski.",
+  "categorie": "sport",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/coupe-du-monde/on-vous-explique-pourquoi-le-skieur-antoine-azzolin-a-demande-son-propre-declassement-apres-sa-deuxieme-place-sur-le-slalom-de-val-d-isere_8338610.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T12:52+00:00",
+  "image": "https://www.franceinfo.fr/pictures/B8pbb6kDhiHK3zBPIqF_CyjGWww/0x342:6565x4034/1500x843/2026/12/21/6b2918da0f618767580798.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-apres-une-mesure-similaire-de-rabat",
+  "titre": "Après une mesure similaire de Rabat, Israël nomme pour la première fois un ambassadeur au Maroc",
+  "resume": "Voilà une semaine, le roi Mohammed VI annonçait que Zineb Bentahila devenait la première ambassadrice du Maroc en Israël. Israël a procédé à son tour, lundi, à la nomination d'un ambassadeur.",
+  "categorie": "france",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/afrique/20261221-apr%C3%A8s-mesure-similaire-rabat-isra%C3%ABl-nomme-premi%C3%A8re-fois-ambassadeur-maroc",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T12:37+00:00",
+  "image": "https://s.france24.com/media/display/505a4d94-f57b-11f1-9824-79671445f994/w:1024/p:16x9/AP25286409988919.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-des-predateurs-feroces-et-imprevisibles-que",
+  "titre": "\"Des prédateurs féroces et imprévisibles, que nous connaissons mal\" : en Islande, deux ours polaires abattus à l'issue d'une vaste opération",
+  "resume": "L'île n'abrite aucune population d'ours polaires, mais certains arrivent parfois sur ses côtes en dérivant sur de la glace de mer.",
+  "categorie": "international",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/des-predateurs-feroces-et-imprevisibles-que-nous-connaissons-mal-en-islande-deux-ours-polaires-abattus-a-l-issue-d-une-vaste-operation_8338589.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T12:35+00:00",
+  "image": "https://www.franceinfo.fr/pictures/2RGbYTuDPbqbrvZC7LKyqz8vjvA/0x179:2491x1581/1500x843/2026/12/21/6b2918c911543223234101.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/environnement/20261221-islande-deux-ours-polaires-abattus-%C3%A0-l-issue-d-une-vaste-op%C3%A9ration-dans-le-nord-du-pays"
+   }
+  ],
+  "importance": 7.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-gabon-bras-de-fer-entre-les",
+  "titre": "Gabon : bras de fer entre les syndicats et le gouvernement autour du droit de grève",
+  "resume": "Au Gabon, le droit de grève est au cœur d'un bras de fer entre les syndicats et le gouvernement. Un projet de réforme prévoit notamment de limiter les grèves à trois jours par mois, d'imposer un service minimum de 70 % des effectifs et de durcir les sanctions.",
+  "categorie": "france",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-gabon-bras-de-fer-entre-les-syndicats-et-le-gouvernement-autour-du-droit-de-gr%C3%A8ve",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T12:01+00:00",
+  "image": "https://s.france24.com/media/display/c4fee26a-fd2b-11f1-ac92-dda51d11c6f2/w:1024/p:16x9/FR-20261220-214452-214640-CS.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-assurance-vie-les-produits-structures-une",
+  "titre": "Assurance-vie : les produits structurés, une martingale coûteuse",
+  "resume": "Profitant d’un contexte financier qui leur est particulièrement favorable, les produits structurés font miroiter d’alléchantes promesses de gains tout en limitant la prise de risque. Leurs formules n’ayant rien de magique, un décryptage s’impose avant souscription.",
+  "categorie": "economie",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/argent/article/2026/12/21/assurance-vie-les-produits-structures-une-martingale-couteuse_6824076_1657007.html",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T12:00+00:00",
+  "image": "https://img.lemde.fr/2025/09/19/125/0/1500/750/644/322/60/0/43f778f_upload-1-r35juo0ljcq4-mei-dia-1.png",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-la-compagnie-ferroviaire-eurostar-a-ete",
+  "titre": "La compagnie ferroviaire Eurostar a été ciblée par une cyberattaque via l'application d'un fournisseur",
+  "resume": "\"Aucune donnée de paiement, information de passeport ou mot de passe de nos client.es n'a été compromis\", précise la compagnie.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-eurostar-a-ete-ciblee-par-une-cyberattaque-via-l-application-d-un-fournisseurs_8338371.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T11:26+00:00",
+  "image": "https://www.franceinfo.fr/pictures/f3-otPkl63UhLL2zi9nnk8ZfDWY/0x368:3538x2359/1500x843/2026/12/21/6b28f485abfcd737214887.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-mali-10-civils-dont-des-enfants",
+  "titre": "Mali : 10 civils, dont des enfants, tués dans le nord du pays",
+  "resume": "Dix civils, dont au moins quatre enfants, ont été tués dans une frappe de drone. Dans le même temps, les autorités militaires suspendent 22 associations, pour la plupart critiques envers le pouvoir. Le décryptage de notre correspondant régional Serge Daniel.",
+  "categorie": "international",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-10-civils-dont-des-enfants-tu%C3%A9s-dans-le-nord-du-pays",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T11:25+00:00",
+  "image": "https://s.france24.com/media/display/c2183a8e-fd2a-11f1-8fc6-dda51d11c6f2/w:1024/p:16x9/FR-20261220-214054-214449-CS.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause"
+   }
+  ],
+  "importance": 5.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-le-chanteur-frankie-valli-connu-pour",
+  "titre": "Le chanteur Frankie Valli, connu pour le tube \"Can't Take My Eyes Off You\", est mort à l'âge de 92 ans",
+  "resume": "Il se trouvait \"chez lui, entouré de l'amour de sa famille et de ses amis les plus proches\".",
+  "categorie": "culture",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/culture/musique/le-chanteur-frankie-valli-connu-pour-le-tube-can-t-take-my-eyes-off-you-est-mort-a-l-age-de-92-ans_8338155.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T11:17+00:00",
+  "image": "https://www.franceinfo.fr/pictures/S9JuoiW11-7T5YCeAQDhOjsIKnI/0x154:3144x1923/1500x843/2026/12/21/6b290590488b2665327477.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "France 24",
+    "url": "https://www.france24.com/fr/culture/20261221-frankie-valli-crooner-l%C3%A9gendaire-four-seasons-mort-%C3%A0-92-ans"
+   },
+   {
+    "source": "20 Minutes",
+    "url": "https://www.20minutes.fr/arts-stars/culture/musique/4271342-20261221-frankie-valli-crooner-four-seasons-chanteur-can-take-my-eyes-of-you-mort-92-ans?at_medium=display&at_campaign=149"
+   },
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/frankie-valli-le-chanteur-des-four-seasons-est-mort_6824008_3382.html"
+   }
+  ],
+  "importance": 14.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-mort-de-mohamed-mounir-icone-engagee",
+  "titre": "Mort de Mohamed Mounir, icône engagée de la pop égyptienne, à l’âge de 72 ans",
+  "resume": "Devenu une légende bien au-delà de l’Egypte, « El-King » a su marier modernité et héritage nubien pour toucher plusieurs générations à travers le monde arabe.",
+  "categorie": "international",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/mort-de-mohamed-mounir-icone-engagee-de-la-pop-egyptienne-a-l-age-de-72-ans_6824072_3382.html",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T11:10+00:00",
+  "image": "https://img.lemde.fr/2026/12/21/387/0/3000/1500/644/322/60/0/f73de3f_ftp-1-5dipf2xhrbbu-afp-e34u9cr.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-l-indonesie-tente-de-declencher-des",
+  "titre": "L'Indonésie tente de déclencher des pluies artificielles en mer pour tenter de limiter les inondations en cours dans le pays",
+  "resume": "Les experts sont partagés sur l'efficacité réelle de l'ensemencement des nuages, et se demandent si le coût de ces opérations est justifié.",
+  "categorie": "international",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/l-indonesie-declenche-artificiellement-des-pluies-en-mer-pour-tenter-de-limiter-les-inondations_8338442.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T11:09+00:00",
+  "image": "https://www.franceinfo.fr/pictures/PvvMdTo2LGQzXGW9c17PAlQBDHY/0x0:6720x3780/1500x843/2026/12/21/6b2902a60ab55376699156.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html"
+   }
+  ],
+  "importance": 6.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-l-option-pour-exclure-totalement-la",
+  "titre": "L'option pour \"exclure totalement la musique générée par IA\" est désormais disponible sur l'application Deezer",
+  "resume": "Depuis lundi, les utilisateurs de Deezer peuvent retirer la musique générée par intelligence artificielle de la plateforme de streaming. Le site reçoit chaque jour près de 90 000 titres entièrement réalisés grâce à l'IA.",
+  "categorie": "culture",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-option-pour-exclure-totalement-la-musique-generee-par-ia-est-desormais-disponible-sur-l-application-deezer_8338505.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T11:03+00:00",
+  "image": "https://www.franceinfo.fr/pictures/8oCB0V5tLte4leZzi19CSxvwzeo/0x215:5568x3347/1500x843/2026/12/21/6b29062356b3c571609799.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-noel-aux-urgences-des-medecins-passent",
+  "titre": "Noël aux urgences : des médecins passent au crible quatre-vingts ans de mésaventures festives",
+  "resume": "Des chirurgiens d’Édimbourg ont analysé une série d’études parues entre 1946 et 2025 sur les problèmes de santé directement liés à Noël. Ces accidents et troubles médicaux, parfois graves, souvent insolites, font désormais l’objet d’une classification baptisée FESTIVUS.",
+  "categorie": "sciences",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/21/noel-aux-urgences-des-medecins-passent-au-crible-quatre-vingts-ans-de-mesaventures-festives_6824070_6579630.html",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T11:02+00:00",
+  "image": "https://img.lemde.fr/2026/12/12/454/0/1746/873/644/322/60/0/47863b3_upload-1-j86a6b2sx1go-acidents-incidents-blessures-de-noe-l-festivus.png",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-iran-une-adolescente-brave-l-obligation",
+  "titre": "Iran: une adolescente brave l'obligation du port du voile pour faire irruption sur un terrain de foot",
+  "resume": "L'image d'une adolescente iranienne faisant irruption sur un terrain de football pour enlacer son joueur préféré est devenue virale ce week-end des 19 et 20 décembre. Son audace lui a valu les éloges de la lauréate du prix Nobel de la paix 2023, Narges Mohammadi.",
+  "categorie": "sport",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/moyen-orient/20261221-iran-une-adolescente-brave-l-obligation-du-port-du-voile-pour-faire-irruption-sur-un-terrain-de-foot",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T10:41+00:00",
+  "image": "https://s.rfi.fr/media/display/003e1780-fd2a-11f1-a612-93f4f5b28d02/w:1280/p:16x9/AFP-20240726-nikoubazl-familyra240725-npPEQ-v1-MidRes-FamilyRallyToSupportManda.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [
+   {
+    "source": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-il-faut-beaucoup-de-courage-en-iran-une-adolescente-p%C3%A9n%C3%A8tre-dans-un-stade-sans-voile"
+   },
+   {
+    "source": "20 Minutes",
+    "url": "https://www.20minutes.fr/monde/4271344-20261221-iran-adolescente-incruste-terrain-voile-enlacer-joueur-stade-acclame?at_medium=display&at_campaign=149"
+   },
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/une-adolescente-iranienne-entre-sans-voile-sur-un-terrain-de-foot-en-plein-match_8319888.html#xtor=RSS-3-%5Bsports%5D"
+   }
+  ],
+  "importance": 12.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-lemerveillement-ou-quand-nous-sommes-face",
+  "titre": "L’émerveillement… ou quand nous sommes face à quelque chose que notre cerveau considère comme bien plus grand que nous",
+  "resume": "Cet état, qui peut tout à la fois être provoqué par quelque chose de magnifique ou d’inquiétant, nous replace dans un monde plus vaste. Et aurait ainsi le pouvoir de relativiser nos tracas, observe dans sa Carte blanche au « Monde » Sylvie Chokron.",
+  "categorie": "sciences",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/sciences/article/2026/12/21/l-emerveillement-ou-quand-nous-sommes-face-a-quelque-chose-que-notre-cerveau-considere-comme-bien-plus-grand-que-nous_6824067_1650684.html",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T10:30+00:00",
+  "image": "https://img.lemde.fr/2023/03/30/326/0/4253/2126/644/322/60/0/4903a4d_1680167844315-le-monde-carte-blanche-def-01.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-au-liban-un-partisan-du-hezbollah",
+  "titre": "Au Liban, un partisan du Hezbollah tué après une manifestation à Beyrouth",
+  "resume": "Le Hezbollah a mobilisé près de 200 000 partisans dimanche 20 décembre à Beyrouth pour dénoncer le projet de désarmement du mouvement chiite pro-iranien. Une démonstration de force suivie par la mort d'un homme, tué par balle alors qu'il rentrait du rassemblement.",
+  "categorie": "france",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-au-liban-un-partisan-du-hezbollah-tu%C3%A9-apr%C3%A8s-une-manifestation-%C3%A0-beyrouth",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T10:19+00:00",
+  "image": "https://s.france24.com/media/display/587bb28a-fc5e-11f1-a8bc-dda51d11c6f2/w:1024/p:16x9/2026-12-20T083929Z-1688839212-RC2KBPAW5PMG-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261221-%C3%A0-la-une-la-d%C3%A9monstration-de-force-du-hezbollah-%C3%A0-beyrouth-au-liban"
+   }
+  ],
+  "importance": 5.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-explosion-au-port-de-beyrouth-l",
+  "titre": "Explosion au port de Beyrouth : l'ex-chef de l'armée, des hauts gradés et trois ex-ministres arrêtés",
+  "resume": "Le juge chargé de l'enquête sur l'explosion du port de Beyrouth en 2020 a ordonné, lundi, l'arrestation de quatre hauts gradés, dont l'ancien commandant de l'armée libanaise, le général Jean Kahwaji.",
+  "categorie": "international",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/moyen-orient/20261221-explosion-port-beyrouth-ex-chef-arm%C3%A9e-plusieurs-responsables-militaires-arr%C3%AAt%C3%A9s",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T10:04+00:00",
+  "image": "https://s.france24.com/media/display/e9550a32-fd20-11f1-be83-b345180e84f4/w:1024/p:16x9/AP25216576699465.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261221-explosion-du-port-de-beyrouth-l-ancien-commandant-en-chef-de-l-arm%C3%A9e-arr%C3%AAt%C3%A9"
+   },
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/21/explosion-dans-le-port-de-beyrouth-quatre-hauts-grades-arretes-l-enquete-relancee-apres-des-annees-de-blocage_6824057_3210.html"
+   }
+  ],
+  "importance": 9.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-orange-confie-a-trois-entreprises-le",
+  "titre": "Orange confie à trois entreprises le recyclage de son impressionnante montagne de cuivre",
+  "resume": "Les dizaines de milliers de tonnes de métal récupérées du démantèlement du réseau téléphonique historique de l’opérateur télécoms seront valorisées, pendant cinq ans, principalement par le groupe Suez.",
+  "categorie": "economie",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/21/orange-confie-a-trois-entreprises-le-recyclage-de-son-impressionnante-montagne-de-cuivre_6824064_3234.html",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T10:00+00:00",
+  "image": "https://img.lemde.fr/2026/01/06/1000/0/6000/3000/644/322/60/0/5cdd537_upload-1-7ze6mjcfdytz-000-36wj4x9.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-avengers-doomsday-et-dune-3-ont",
+  "titre": "Avengers Doomsday et Dune 3 ont dépassé les 2,5 millions d’entrées en France",
+  "resume": "À l'échelle internationale, les deux films ont déjà généré depuis leur sortie 1,156 milliard de dollars, rapporte lundi Rentrak France.",
+  "categorie": "international",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/culture/cinema/avengers-doomsday-et-dune-3-ont-depasse-les-2-5-millions-d-entrees-en-france_8338412.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T09:52+00:00",
+  "image": "https://www.franceinfo.fr/pictures/gNykGCKcO7LWclZqJCET4EURjDc/0x0:6720x3780/1500x843/2026/12/21/6b28f5aa40673657809477.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 4.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-liban-quand-les-mots-deviennent-une",
+  "titre": "Liban: quand les mots deviennent une arme dans la confrontation entre le Hezbollah et le gouvernement",
+  "resume": "La tension est montée d’un cran au Liban, dimanche 20 décembre, après la mort d’un partisan du Hezbollah, tué par des tirs ayant visé des manifestants proches du parti chiite. Une quinzaine d’autres personnes ont été blessées.",
+  "categorie": "france",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/moyen-orient/20261221-liban-quand-les-mots-deviennent-une-arme-dans-la-confrontation-entre-le-hezbollah-et-le-gouvernement",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T09:22+00:00",
+  "image": "https://s.rfi.fr/media/display/51523402-fd1c-11f1-b5b7-dda51d11c6f2/w:1280/p:16x9/AFP-20261221-itani-notitle261220-nphSf-v1-MidRes-LebanonPoliticsProtestHezbolla.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-boxe-grosse-desillusion-pour-tony-yoka",
+  "titre": "Boxe : Grosse désillusion pour Tony Yoka, battu par K.-O. par Jarrell Miller",
+  "resume": "Le Français voit son objectif d’affronter pour la première fois l’un des champions de la catégorie des lourds s’éloigner (définitivement ?)",
+  "categorie": "sport",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/sport/boxe/4271359-20261221-boxe-grosse-desillusion-tony-yoka-battu-k-o-jarrell-miller?at_medium=display&at_campaign=149",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T09:18+00:00",
+  "image": "https://img.20mn.fr/jgAfCs_PSaOrIHOr6c1SXCk/1444x920_le-francais-tony-yoka-affronte-le-belge-ryad-merhy-lors-de-leur-combat-international-de-boxe-poids-lourds-au-complexe-roland-garros-dans-l-ouest-de-paris-le-9-decembre-2023-don-charles-entraineur-de-tony-yoka-spencer-john-sipa-19862-credit-john-spencer-sipa-2312111230",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/sports/boxe/tony-yoka-compromet-ses-reves-de-ceinture-mondiale-des-lourds-apres-sa-defaite-par-k-o-contre-jarrell-miller_8338320.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/sports/20261220-boxe-tony-yoka-y-a-cru-mais-a-pris-un-mur-contre-jarrell-miller"
+   }
+  ],
+  "importance": 9.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-le-secteur-du-batiment-a-perdu",
+  "titre": "Le secteur du bâtiment a perdu 20 000 postes salariés et intérimaires en 2026",
+  "resume": "La Fédération française du bâtiment tire la sonnette d'alarme dans un bilan consulté par France Inter lundi. Le secteur évoque une chute de près de 110 000 postes depuis 2022.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/economie/emploi/le-secteur-du-batiment-a-perdu-20-000-postes-salaries-et-interimaires-en-2026_8338314.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T08:41+00:00",
+  "image": "https://www.franceinfo.fr/pictures/PlqWyNZYKPy7tEmb-540WOVbNkQ/0x0:5827x3277/1500x843/2026/12/21/6b28e35fbd2e7176439946.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-c-est-cher-mais-ca-fonctionne",
+  "titre": "\"C'est cher mais ça fonctionne bien\" : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard",
+  "resume": "Entre assurance obligatoire et complémentaires, les patients néerlandais consacrent un budget important à leur santé, avec des cotisations et des franchises parfois élevées. En contrepartie, ils se disent globalement satisfaits du fonctionnement du système.",
+  "categorie": "france",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T06:08+00:00",
+  "image": "https://www.franceinfo.fr/pictures/pYG6AgsRaPpBBtrD1Bg64FuCVYE/0x44:8256x4688/1500x843/2026/12/20/6b280792c0983611890329.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.2,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-handicap-le-cumul-des-allocations-aah",
+  "titre": "Handicap : le cumul des allocations AAH et ASS maintenu jusqu'à fin 2027",
+  "resume": "Le cumul de ces allocations était censé prendre fin à la fin de l'année pour près de 8 000 bénéficiaires selon APF France handicap.",
+  "categorie": "sante",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/sante/handicap/handicap-le-cumul-des-allocations-aah-et-ass-maintenu-jusqu-a-fin-2027_8338107.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T05:18+00:00",
+  "image": "https://www.franceinfo.fr/pictures/MNslMA01bzzUHN089Qd_jun3eIo/0x26:4800x2726/1500x843/2026/12/21/6b28b3c0704b6497610866.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.7,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-le-raffinage-de-petrole-une-industrie",
+  "titre": "Le raffinage de pétrole, une industrie en sursis en France",
+  "resume": "« La France sous dépendances » (5/8). Les tumultes géopolitiques ont remis en lumière la dépendance du pays aux importations pour ses approvisionnements en carburant.",
+  "categorie": "economie",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/21/le-raffinage-de-petrole-une-industrie-en-sursis-en-france_6823979_3234.html",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T05:00+00:00",
+  "image": "https://img.lemde.fr/2026/12/20/591/0/7094/3547/644/322/60/0/90315c5_upload-1-r5piat95kax7-afp-20260423-a8r843v-v4-highres-franceenergyoil.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.2,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-21-chocolats-crustaces-mollusques-abats-quand-le",
+  "titre": "Chocolats, crustacés, mollusques, abats… Quand le cadmium s'invite sur la table du réveillon de Noël",
+  "resume": "Certains produits, particulièrement consommés au moment des fêtes de fin d'année, font partie des plus contaminés à ce métal lourd, selon une étude des autorités sanitaires françaises. Mais leur consommation modérée limite les risques pour la santé.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/sante/alimentation/cadmium/chocolats-crustaces-mollusques-abats-quand-le-cadmium-s-invite-sur-la-table-du-reveillon-de-noel_8330361.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-21",
+  "heure": "2026-12-21T04:56+00:00",
+  "image": "https://www.franceinfo.fr/pictures/vUv6ck15ymVyDDp_939g1BU2lZU/0x0:1920x1080/1500x843/2026/12/17/6b2412c940d5e910987024.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.2,
+  "ajoutePar": "robot"
+ },
+ {
   "id": "m-2026-12-20-le-bonheur-des-francaises-sacrees-championnes",
   "titre": "Le bonheur des Françaises, sacrées championnes d'Europe",
   "resume": "Victorieuses de l'Allemagne (28-18) en finale du championnat d'Europe, dimanche à Katowice (Pologne), les Bleues ont remporté pour la deuxième fois de leur histoire ce titre européen. Un bonheur total.",
@@ -3265,456 +3719,6 @@
   "icone": "",
   "aussi": [],
   "importance": 4.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-la-societe-de-gestion-de-fonds",
-  "titre": "La société de gestion de fonds Ardian visée par une cyberattaque, une enquête ouverte pour piratage et extorsion en bande organisée",
-  "resume": "Un groupe de pirates réclame une rançon de 10 millions de dollars et menace de publier les données volées si la somme n'est pas payée d'ici le 5 janvier au soir.",
-  "categorie": "techno",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-societe-de-gestion-de-fonds-ardian-visee-par-une-cyberattaque-une-enquete-ouverte-pour-piratage-et-extorsion-en-bande-organisee_8335167.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T14:54+00:00",
-  "image": "https://www.franceinfo.fr/pictures/NpmJTobl627y_wLMImXjDhRiI-o/0x106:1024x682/1500x843/2026/12/18/6b2540fa96061899880301.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/pixels/article/2026/12/17/ardian-la-societe-de-gestion-victime-d-une-cyberattaque-qualifiee-d-incident-majeur_6822552_4408996.html"
-   }
-  ],
-  "importance": 6.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-detournement-de-fonds-publics-15-mois",
-  "titre": "Détournement de fonds publics : 15 mois de prison avec sursis et trois ans de peine d'inéligibilité requis contre l'ancien maire de Toulon, Hubert Falco",
-  "resume": "Il comparaît vendredi devant le tribunal correctionnel de Toulon pour \"prise illégale d'intérêts\" et \"détournement de fonds publics\" aux côtés de son beau-fils et de la compagne de celui-ci.",
-  "categorie": "france",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/faits-divers/justice-proces/detournement-de-fonds-publics-15-mois-de-prison-avec-sursis-et-trois-ans-de-peine-d-ineligibilite-requis-contre-l-ancien-maire-de-toulon-hubert-falco_8335212.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T14:50+00:00",
-  "image": "https://www.franceinfo.fr/pictures/B_dmd8H6C62gqmJAFWVCySbtiJQ/0x0:6720x3780/1500x843/2026/12/18/6b25473a061b4613416784.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-presidentielle-2027-entre-thierry-breton-et",
-  "titre": "Présidentielle 2027 : entre Thierry Breton et le RN, un dialogue courtois qui fait fantasmer certains milieux d’affaires",
-  "resume": "Plusieurs patrons voient dans l’ancien commissaire européen un homme capable de canaliser une présidence de Marine Le Pen. Malgré plusieurs rencontres entre Thierry Breton et des cadres du Rassemblement national, toute collaboration semble pour l’heure exclue.",
-  "categorie": "france",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-entre-thierry-breton-et-le-rn-un-dialogue-courtois-qui-fait-fantasmer-certains-milieux-d-affaires_6822840_823448.html",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T14:42+00:00",
-  "image": "https://img.lemde.fr/2026/12/17/176/0/6000/3000/644/322/60/0/0576ccf_upload-1-hgfhrhyeayp7-afp-20260920-c8tq2za-v1-highres-france2027politicselectionmodem.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-le-japon-devoile-une-refonte-de",
-  "titre": "Le Japon dévoile une refonte de sa politique sécuritaire, qu’il présente comme « défensive »",
-  "resume": "Dans un contexte géopolitique troublé par la guerre en Ukraine et par la coopération renforcée entre la Chine, la Russie et la Corée du Nord, le Japon va investir massivement dans ses forces armées et dans l’adaptation aux nouvelles formes de conflit.",
-  "categorie": "international",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/international/article/2026/12/18/le-japon-devoile-une-refonte-de-sa-politique-securitaire-qu-il-presente-comme-defensive_6822838_3210.html",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T14:30+00:00",
-  "image": "https://img.lemde.fr/2026/12/16/34/0/3500/1750/644/322/60/0/92fe103_ftp-1-uskjtt0imtas-afp-e2md779.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-rapport-sur-l-attentat-de-sydney",
-  "titre": "Rapport sur l'attentat de Sydney : la défaillance du gouvernement écartée",
-  "resume": "Le Premier ministre australien Anthony Albanese s'est engagé vendredi 18 décembre à suivre \"immédiatement\" les recommandations de la commission d'enquête sur l'attentat de Sydney du 14 décembre 2025. Un rapport de trois ouvrages qui met en évidence, selon A.",
-  "categorie": "international",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-rapport-sur-l-attentat-de-sydney-la-d%C3%A9faillance-du-gouvernement-%C3%A9cart%C3%A9e",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T14:21+00:00",
-  "image": "https://s.france24.com/media/display/4d8a234c-fad9-11f1-a779-dda51d11c6f2/w:1024/p:16x9/FR-20261218-120732-120922-CS.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/monde/asie/attaque-antisemite-pres-d-une-plage-en-australie/le-rapport-sur-l-attentat-de-sydney-evoque-une-menace-antisemite-durable-en-australie_8334465.html#xtor=RSS-3-%5Bmonde%5D"
-   }
-  ],
-  "importance": 5.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-un-des-principaux-reseaux-de-trafic",
-  "titre": "Un des \"principaux réseaux\" de trafic de stupéfiants sur le dark web démantelé, quatre personnes mises en examen",
-  "resume": "Ce réseau avait été créé il y a une dizaine d'années, selon la gendarmerie, générant au fil des années \"plus de deux millions d'euros de chiffre d'affaires\".",
-  "categorie": "techno",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/societe/drogue/un-des-principaux-reseaux-de-trafic-de-stupefiants-sur-le-dark-web-demantele-quatre-personnes-mises-en-examen_8335188.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T14:15+00:00",
-  "image": "https://www.franceinfo.fr/pictures/iQ0AMVn0l7r0rZbsSm65hNMMeCA/0x444:4500x2975/1500x843/2026/12/18/6b253fd0cbe55367211866.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-apres-linauguration-dun-tunnelier-rachel-carson",
-  "titre": "Après l’inauguration d’un tunnelier « Rachel » Carson par David Lisnard à Cannes, les héritiers et l’éditeur de la pionnière de l’écologie dénoncent une « usurpation »",
-  "resume": "La maison d’édition Wildproject, qui a réédité « Printemps silencieux » en France, l’ouvrage phare de la biologiste américaine, critique un choix qui « piétine le nom de celle dont le travail a lancé le mouvement écologiste en contrant les mensonges des lobbys industriels ».",
-  "categorie": "environnement",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/planete/article/2026/12/18/apres-l-inauguration-d-un-tunnelier-rachel-carson-par-david-lisnard-a-cannes-les-heritiers-et-l-editeur-de-la-pionniere-de-l-ecologie-denoncent-une-usurpation_6822832_3244.html",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T13:40+00:00",
-  "image": "https://img.lemde.fr/2026/12/18/359/0/866/433/644/322/60/0/462aa48_upload-1-0uxq4qhmrejk-capture-d-e-cran-2026-12-18-a-14-31-43.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-tempete-diane-orages-pluie-rafales-a",
-  "titre": "Tempête Diane : Orages, pluie, rafales… À quoi faut-il s’attendre ce week-end ?",
-  "resume": "La tempête Diane arrive ce week-end. Météo-France place au moins 59 départements en vigilance pour du vent fort, avec de la pluie, des orages et de la neige en montagne",
-  "categorie": "environnement",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/planete/4270948-20261218-tempete-diane-orages-pluie-rafales-quoi-faut-attendre-week-end?at_medium=display&at_campaign=149",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T13:38+00:00",
-  "image": "https://img.20mn.fr/oBt7bW5UQ1q-WaZ7E8630yk/1444x920_des-pietons-affrontent-un-jour-de-pluie-sur-l-avenida-paulista-a-sao-paulo-ce-dimanche-6-novembre-2026-75738256-2612070420",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.2,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-serge-moati-disparition-dun-seigneur-de",
-  "titre": "Serge Moati : disparition d’un « seigneur de la prise de vue » et compagnon de route de François Mitterrand",
-  "resume": "Le réalisateur, producteur et écrivain, qui a par ailleurs présenté le magazine d’actualité politique « Ripostes » sur France 5 pendant dix ans, est mort le 17 décembre des suites d’un infarctus, à l’âge de 80 ans.",
-  "categorie": "economie",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/disparitions/article/2026/12/18/serge-moati-disparition-d-un-seigneur-de-la-prise-de-vue-et-compagnon-de-route-de-francois-mitterrand_6822823_3382.html",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T12:30+00:00",
-  "image": "https://img.lemde.fr/2026/12/18/199/0/4149/2074/644/322/60/0/c5ed469_upload-1-q8qvxmvc3gd0-afp-20110827-dv1025222-v1-highres-francepoliticspsmeeting.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/culture/tv/le-documentariste-serge-moati-est-mort-a-80-ans_8334162.html#xtor=RSS-3-%5Bpolitique%5D"
-   }
-  ],
-  "importance": 4.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-les-soutiens-gorge-adaptes-apres-un",
-  "titre": "Les soutiens-gorge adaptés après un cancer du sein bientôt remboursés par la Sécurité sociale",
-  "resume": "L'un des quatre derniers arrêtés améliorant la prise en charge de soins et de dispositifs liés au cancer du sein, précisant quels soutiens-gorge ou brassières adaptés vont être remboursés par l'Assurance maladie, est paru vendredi au Journal officiel.",
-  "categorie": "sante",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/sante/cancer/les-soutiens-gorge-adaptes-apres-un-cancer-du-sein-bientot-rembourses-par-la-securite-sociale_8335014.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T12:04+00:00",
-  "image": "https://www.franceinfo.fr/pictures/ILMVkV37YkDquMmd1e4XB3VtfT8/0x187:1800x1200/1500x843/2026/12/18/6b251ef099956064167127.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 2.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-le-congres-americain-adopte-une-loi",
-  "titre": "Le Congrès américain adopte une loi interdisant les importations de véhicules chinois",
-  "resume": "Le texte interdit pour au moins 15 ans l'importation, la fabrication et la vente de véhicules liés à la Chine, ainsi que l'utilisation de technologies automobiles chinoises.",
-  "categorie": "international",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/monde/usa/le-congres-americain-adopte-une-loi-interdisant-les-importations-de-vehicules-chinois_8334420.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T11:43+00:00",
-  "image": "https://www.franceinfo.fr/pictures/XhY3PFR-pGQRA81YaB1Sf28WERI/0x0:8256x4644/1500x843/2026/12/18/6b2511ea4e3a2740046647.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 2.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-pourquoi-les-carburants-coutent-moins-cher",
-  "titre": "Pourquoi les carburants coûtent moins cher",
-  "resume": "Les prix des carburants continuent de baisser. Le litre de gazole est repassé sous la barre symbolique des deux euros en moyenne, et celui de l'essence se situe autour d'1,90 euros. Un soulagement pour les automobilistes, à l'heure des vacances et des fêtes de Noël.",
-  "categorie": "economie",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/pourquoi-les-carburants-coutent-moins-cher_8334567.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T11:22+00:00",
-  "image": "https://www.franceinfo.fr/pictures/LZ4RuYOjzERtaHLmbKtyL_-34h4/0x53:1024x629/1500x843/2026/12/18/6b250f3bd2f96772348760.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 2.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-des-eleves-francais-participent-a-une",
-  "titre": "Des élèves français participent à une « journée de volontariat » sur une base militaire en Israël, selon « Disclose » ; le ministère de l’éducation ouvre une enquête",
-  "resume": "L’enquête portera sur la participation de quelque 150 élèves de lycées privés sous contrat à une journée de volontariat sur une base israélienne lors de voyages scolaires. Les inspecteurs généraux auront pour tâche de « discerner le vrai du faux », a annoncé le ministre.",
-  "categorie": "international",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/politique/article/2026/12/18/des-eleves-francais-participent-a-une-journee-de-volontariat-sur-une-base-militaire-en-israel-selon-disclose-le-ministere-de-l-education-ouvre-une-enquete_6822815_823448.html",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T11:13+00:00",
-  "image": "https://img.lemde.fr/2026/12/17/0/0/5863/2931/644/322/60/0/090dadc_ftp-1-hetywdrkx66z-afp-e2t67jb.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/monde/israel/video-edouard-geffray-annonce-l-ouverture-d-une-enquete-apres-des-revelations-sur-la-participation-de-lyceens-francais-a-des-activites-de-l-armee-israelienne_8334639.html#xtor=RSS-3-[lestitres]"
-   }
-  ],
-  "importance": 7.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-une-bulle-de-reconfort-et-un",
-  "titre": "\"Une bulle de réconfort et un geste de dignité\" : l'opération \"Noël pour tous\" permet d'offrir des cadeaux à des enfants placés",
-  "resume": "À l'approche des fêtes, l'opération organisée par Dons solidaires permet de n'oublier personne, comme les adolescents accueillis à la MECS, la Maison des enfants à caractère social, de Tournan-en-Brie (Seine-et-Marne), qui ont pu vivre une journée de Noël en avance.",
-  "categorie": "culture",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/decouverte/noel/reportage-une-bulle-de-reconfort-et-un-geste-de-dignite-l-operation-noel-pour-tous-permet-d-offrir-des-cadeaux-a-des-enfants-places_8333994.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T11:12+00:00",
-  "image": "https://www.franceinfo.fr/pictures/U8BmOrqLpWaIk1VPNnqziboj9sk/0x0:1920x1080/1500x843/2026/12/17/6b24216fc2d87965751566.png",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-attentat-de-la-basilique-de-nice",
-  "titre": "Attentat de la basilique de Nice : la perpétuité réelle requise en appel contre Brahim Aouissaoui",
-  "resume": "La perpétuité réelle a été requise par l'avocate générale vendredi devant la cour d'assises spéciale de Paris, au dernier jour du procès en appel de l'attentat de la basilique Notre-Dame de Nice. L'interdiction définitive du territoire français a également été requise.",
-  "categorie": "france",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-a-la-basilique-notre-dame-a-nice/attentat-de-la-basilique-de-nice-la-perpetuite-reelle-requise-en-appel-contre-brahim-aouissaoui_8334891.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T10:54+00:00",
-  "image": "https://www.franceinfo.fr/pictures/Bh4o3PAYvEQzewD78eYlQnB1SRU/0x0:5915x3327/1500x843/2026/12/18/6b250eb172e94659224158.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 2.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-presidentielle-2027-la-france-insoumise-veut",
-  "titre": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d'euros pour résoudre la crise de l'eau en Guadeloupe",
-  "resume": "En Guadeloupe, 40% des usagers ont été soumis à des coupures tournantes en 2026, notamment en raison d'un réseau défaillant marqué par 10 000 fuites par an.",
-  "categorie": "france",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/elections/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-d-euros-pour-resoudre-la-crise-de-l-eau-en-guadeloupe_8334723.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T10:46+00:00",
-  "image": "https://www.franceinfo.fr/pictures/Aq2bRLRzz59ox3n4HpNL_JQZDc0/0x0:3536x1989/1500x843/2026/12/18/6b250be09e8bf973083501.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-en-guadeloupe-jean-luc-melenchon-soigne-les-preoccupations-locales-et-s-inquiete-d-une-election-menacee-de-chaos_6822793_823448.html"
-   }
-  ],
-  "importance": 7.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-anthropic-publie-des-pistes-de-decouvertes",
-  "titre": "Anthropic publie des pistes de découvertes en biologie et offre 100 millions de dollars pour les tester",
-  "resume": "Ces propositions s'appuient sur l'analyse de données génomiques, c'est-à-dire l'information génétique d'organismes, par des chercheurs d'Anthropic, avec l'aide de modèles d'intelligence artificielle.",
-  "categorie": "techno",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/anthropic-publie-des-pistes-de-decouvertes-en-biologie-et-offre-100-millions-de-dollars-pour-les-tester_8334477.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T10:29+00:00",
-  "image": "https://www.franceinfo.fr/pictures/Gwyjr2Gk858YjzoWKf05Cbsro80/0x0:5557x3125/1500x843/2026/12/18/6b25096dde26f243171084.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html"
-   },
-   {
-    "source": "Numerama",
-    "url": "https://www.numerama.com/sciences/2403985-on-narrive-meme-plus-a-dormir-claude-a-identifie-23-millions-de-pistes-de-recherche-en-biologie-et-anthropic-propose-jusqua-100-millions-de-dollars-pour-les-verifier.html"
-   }
-  ],
-  "importance": 10.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-mort-de-william-sheller-au-dela",
-  "titre": "Mort de William Sheller : au-delà d'\"Un homme heureux\", des mots qui ont marqué des générations",
-  "resume": "Derrière le succès d'\"Un homme heureux\", William Sheller laisse une œuvre foisonnante, nourrie de poésie, de musique classique et de pop. Mort jeudi à 80 ans, le chanteur a marqué des générations d'auditeurs et inspiré de nombreux artistes.",
-  "categorie": "culture",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/culture/musique/mort-de-william-sheller-au-dela-d-un-homme-heureux-des-mots-qui-ont-marque-des-generations_8334735.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T10:26+00:00",
-  "image": "https://www.franceinfo.fr/pictures/uzg-1LzVWRuiSss4pL7TwbScXvs/0x193:3116x1946/1500x843/2026/12/18/6b25065973316421591389.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html"
-   },
-   {
-    "source": "France 24",
-    "url": "https://www.france24.com/fr/culture/20261218-le-chanteur-et-compositeur-william-sheller-est-mort-%C3%A0-80-ans"
-   },
-   {
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/faits_divers/4270876-20261218-chanteur-compositeur-william-sheller-mort-80-ans?at_medium=display&at_campaign=149"
-   },
-   {
-    "source": "RFI",
-    "url": "https://www.rfi.fr/fr/musique/20261218-le-chanteur-et-compositeur-fran%C3%A7ais-william-sheller-est-mort-%C3%A0-l-%C3%A2ge-de-80-ans"
-   }
-  ],
-  "importance": 20.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-la-dette-publique-a-atteint-a",
-  "titre": "La dette publique a atteint à 119,6% du PIB à la fin du troisième trimestre, un nouveau record",
-  "resume": "La dette de la France, qui s'est fortement creusée depuis la pandémie de Covid-19, s'établissait à 100% du PIB en 2020.",
-  "categorie": "economie",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/la-dette-publique-a-atteint-a-119-6-du-pib-a-la-fin-du-troisieme-trimestre-un-nouveau-record_8334813.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T10:20+00:00",
-  "image": "https://www.franceinfo.fr/pictures/RtGhlxC4bMbYza4ehVmegDhswmg/0x0:1024x576/1500x843/2026/12/18/6b25019dd2df8984229599.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-israel-jean-noel-barrot-va-rencontrer",
-  "titre": "Israël : Jean-Noël Barrot va rencontrer le nouveau chef de la diplomatie israélienne",
-  "resume": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, rencontrera dimanche en Israël son homologue Yaïr Lapid, a annoncé vendredi le ministère israélien. Une première visite diplomatique entre les deux pays depuis l'investiture du gouvernement de Gadi Eisenkot.",
-  "categorie": "france",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/moyen-orient/20261218-isra%C3%ABl-jean-no%C3%ABl-barrot-france-va-rencontrer-nouveau-chef-diplomatie-ya%C3%AFr-lapid-gadi-eisenkot",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T10:10+00:00",
-  "image": "https://s.france24.com/media/display/2a810bd4-facc-11f1-8d08-b345180e84f4/w:1024/p:16x9/AP26338448671500.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-les-japonaises-vont-pouvoir-retourner-a",
-  "titre": "Les Japonaises vont pouvoir retourner à la mine",
-  "resume": "Avec la chute des naissances, le Japon manque de main-d’œuvre, et le gouvernement cherche à faciliter l'embauche dans les secteurs les plus touchés. Il vient d’annoncer qu’il allait lever les dernières restrictions interdisant encore aux femmes d’exercer certains métiers.",
-  "categorie": "international",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/les-japonaises-vont-pouvoir-retourner-a-la-mine_8313516.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T10:03+00:00",
-  "image": "https://www.franceinfo.fr/pictures/Yu6qa4rEgEl_ZBaluu4ARYwEP04/0x53:1024x629/1500x843/2026/12/18/6b24fb1c972ca373200467.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.2,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-en-martinique-l-armee-francaise-forme",
-  "titre": "En Martinique, l'armée française forme des soldats haïtiens",
-  "resume": "Depuis une semaine, 25 militaires de la Brave, l'unité d'élite de l'armée haïtienne, s'entraînent avec le 33ᵉ régiment d'infanterie de marine (33ᵉ RIMa). Au programme : le combat en forêt, en ville et les premiers soins sur le terrain.",
-  "categorie": "france",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/france/20261218-en-martinique-l-arm%C3%A9e-fran%C3%A7aise-forme-des-soldats-ha%C3%AFtiens",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T09:45+00:00",
-  "image": "https://s.rfi.fr/media/display/229d4f88-fac0-11f1-bbbc-216aed18483f/w:1280/p:16x9/AFP-20261206-AA-06122026-3074675-v1-HighRes-HaitianArmedForcesRetakeNationalPri.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-la-fin-d-une-epoque-les",
-  "titre": "La fin d'une époque : les feux de l'amour ne seront plus diffusés sur TF1 après 37 ans d'antenne",
-  "resume": "Le dernier épisode de la série culte américaine est diffusé vendredi à la télévision. Les prochains seront disponibles sur la plateforme de streaming de la chaîne.",
-  "categorie": "economie",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/la-fin-d-une-epoque-les-feux-de-l-amour-ne-seront-plus-diffuses-sur-tf1-apres-37-ans-d-antenne_8319891.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T09:41+00:00",
-  "image": "https://www.franceinfo.fr/pictures/E0_rMcgBWqkwOL6vPDYSVIfLBGs/0x0:1024x576/1500x843/2026/12/18/6b24ff9c42db6094793609.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.2,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-stellantis-met-en-pause-40-de",
-  "titre": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis face à une demande anémique",
-  "resume": "Les sites français de Sochaux et Mulhouse ferment vendredi pour trois semaines. Les salariés seront placés au chômage technique. Les usines italiennes de Fiat sont aussi durement touchées.",
-  "categorie": "economie",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T09:30+00:00",
-  "image": "https://img.lemde.fr/2026/11/24/518/0/6000/3000/644/322/60/0/f245869_ftp-1-sdwobilt1tkr-afp-d8hd963.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-l-ancien-champion-du-monde-de",
-  "titre": "L'ancien champion du monde de boxe Anaclet Wamba est mort à l'âge de 66 ans",
-  "resume": "Le corps du franco-congolais, ancien roi des lourds-légers, a été retrouvé sur un chemin de Saint-Brieuc, dans les Côtes-d'Armor, rapportait, jeudi soir, le quotidien Ouest-France.",
-  "categorie": "sport",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/sports/boxe/l-ancien-champion-du-monde-de-boxe-anaclet-wamba-est-mort-a-l-age-de-66-ans_8334714.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T09:18+00:00",
-  "image": "https://www.franceinfo.fr/pictures/AI-NgX-Oh2DXFT9c9W1I7ZF0Dio/0x15:2890x1641/1500x843/2026/12/18/6b24f7481867f714191872.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "RFI",
-    "url": "https://www.rfi.fr/fr/sports/20261218-boxe-le-franco-congolais-anaclet-wamba-ancien-champion-du-monde-retrouv%C3%A9-mort-en-bretagne"
-   },
-   {
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/sport/boxe/4270853-20261218-anaclet-wamba-ancien-champion-monde-boxe-retrouve-mort-66-ans-chemin-saint-brieuc?at_medium=display&at_campaign=149"
-   }
-  ],
-  "importance": 10.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-18-la-colombie-a-expulse-plus-d",
-  "titre": "La Colombie a expulsé plus d'un millier d'étrangers en quatre mois, en majorité des Vénézuéliens",
-  "resume": "À l'occasion de la Journée internationale des migrants, ce vendredi 18 décembre, la politique migratoire du nouveau gouvernement colombien suscite l'inquiétude.",
-  "categorie": "france",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261218-la-colombie-a-expuls%C3%A9-plus-d-un-millier-d-%C3%A9trangers-en-quatre-mois-en-majorit%C3%A9-des-v%C3%A9n%C3%A9zu%C3%A9liens",
-  "date": "2026-12-18",
-  "heure": "2026-12-18T09:16+00:00",
-  "image": "https://s.rfi.fr/media/display/254e1734-fac1-11f1-9f9f-c96e65c7c051/w:1280/p:16x9/AFP-20261106-D6P42U9-v1-MidRes-ColombiaVenezuelaMigration.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.4,
   "ajoutePar": "robot"
  }
 ]
