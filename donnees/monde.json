@@ -1,5 +1,410 @@
 [
  {
+  "id": "m-2026-12-22-le-gouvernement-de-vichy-de-gauche",
+  "titre": "Le gouvernement de Vichy \"de gauche\" ? Une \"inversion du réel\" selon les historiens",
+  "resume": "Mi-décembre, un député du Rassemblement national a relayé sur Facebook un tableau censé recenser 15 membres du gouvernement de Vichy issus des rangs de la gauche française.",
+  "categorie": "france",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/france/20261222-gouvernement-vichy-gauche-inversion-r%C3%A9el-selon-historiens",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T12:45+00:00",
+  "image": "https://s.france24.com/media/display/f7e9b676-fdf0-11f1-ada9-c96e65c7c051/w:1024/p:16x9/Mod%C3%A8le-1920-x-1080-21-2.png",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-puces-electroniques-apres-le-scandale-nvidia",
+  "titre": "Puces électroniques : après le scandale Nvidia, Washington durcit le ton face à la Chine",
+  "resume": "Dans le sillage du scandale Nvidia, le Congrès américain a adopté un projet de loi pour durcir les contrôles sur les exportations de puces cruciales pour l'IA, au risque de provoquer des représailles de Pékin.",
+  "categorie": "france",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-puces-%C3%A9lectroniques-apr%C3%A8s-le-scandale-nvidia-washington-durcit-le-ton-face-%C3%A0-la-chine",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T12:37+00:00",
+  "image": "https://s.france24.com/media/display/2d6ea010-fe03-11f1-8d72-c96e65c7c051/w:1024/p:16x9/Nvidia-FR.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-nigeria-des-postes-frontieres-avec-le",
+  "titre": "Nigeria: des postes-frontières avec le Niger fermés pour stopper des nomades arabes Mahamid",
+  "resume": "Le Nigeria annonce la fermeture « de certains points de passage » le long de sa frontière avec le Niger, pour tenter de réguler l'arrivée massive de nomades arabes Mahamid dans le pays.",
+  "categorie": "international",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/afrique/20261222-nigeria-des-postes-fronti%C3%A8res-avec-le-niger-ferm%C3%A9s-pour-stopper-des-nomades-arabes-mahamid",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T12:33+00:00",
+  "image": "https://s.rfi.fr/media/display/f199df4c-d62c-11ee-9c8a-005056a90284/w:1280/p:16x9/000_34JW2BA.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 3.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-israel-eisenkot-va-rencontrer-donald-trump",
+  "titre": "Israël : Eisenkot va rencontrer Donald Trump pour la première fois à Mar-a-Lago",
+  "resume": "Le nouveau Premier ministre israélien Gadi Eisenkot, en poste depuis le 10 décembre, doit rencontrer mardi 22 décembre pour la première fois le président américain Donald Trump à Mar-a-Lago, en Floride, avec l'Iran en tête de l'ordre du jour.",
+  "categorie": "france",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-isra%C3%ABl-eisenkot-va-rencontrer-donald-trump-pour-la-premi%C3%A8re-fois-%C3%A0-mar-a-lago",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T12:11+00:00",
+  "image": "https://s.france24.com/media/display/e8e19078-fdf9-11f1-bdbf-93f4f5b28d02/w:1024/p:16x9/FR-20261222-120330-120650-CS.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261222-gadi-eisenkot-face-%C3%A0-donald-trump-reconstruire-la-relation-sp%C3%A9ciale-entre-isra%C3%ABl-et-washington"
+   }
+  ],
+  "importance": 6.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-en-namibie-la-menace-d-une",
+  "titre": "En Namibie, la menace d'une nouvelle crise de l'eau",
+  "resume": "Direction la Namibie, avec la menace d’une nouvelle crise de l’eau. Dans la capitale Windhoek, les trois principaux barrages ne seraient plus remplis qu’à 40 % de leur capacité et le phénomène climatique El Niño pourrait encore aggraver la situation.",
+  "categorie": "environnement",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-en-namibie-la-menace-d-une-nouvelle-crise-de-l-eau",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T11:54+00:00",
+  "image": "https://s.france24.com/media/display/0ea579de-fdf8-11f1-a12c-c96e65c7c051/w:1024/p:16x9/FR-20261221-215131-215325-CS.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-daesh-qui-est-margaux-dubreuil-la",
+  "titre": "Daesh : Qui est Margaux Dubreuil, la « revenante » de 37 ans, pour laquelle le parquet antiterroriste réclame un procès ?",
+  "resume": "Cette Nantaise, âgée de 37 ans aujourd’hui, était partie en 2013 pour vivre en zone djihadiste avec son époux",
+  "categorie": "international",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/justice/4271624-20261222-daesh-margaux-dubreuil-revenante-37-ans-laquelle-parquet-antiterroriste-reclame-proces?at_medium=display&at_campaign=149",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T11:47+00:00",
+  "image": "https://img.20mn.fr/ZLzHrhBJS_2YT7A8w9nzTQ/1444x920_margaux-dubreuil-interrogee-envoye-special-france-2",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/22/djihadisme-proces-requis-pour-margaux-dubreuil-figure-des-revenantes-francaises-de-syrie_6824500_3224.html"
+   }
+  ],
+  "importance": 6.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-au-liban-six-ans-apres-les",
+  "titre": "Au Liban, six ans après les explosions au port de Beyrouth, une décision judiciaire met à nu l’incompétence du système politique et sécuritaire",
+  "resume": "Dans un pays habitué à l’impunité, l’arrestation de neuf dignitaires et la délivrance de mandats d’arrêt par contumace contre cinq autres accusés, considérés jusqu’ici comme intouchables, provoquent un coup de tonnerre.",
+  "categorie": "international",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/international/article/2026/12/22/au-liban-six-ans-apres-les-explosions-au-port-de-beyrouth-une-decision-judiciaire-met-a-nu-l-incompetence-du-systeme-politique-et-securitaire_6824498_3210.html",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T11:30+00:00",
+  "image": "https://img.lemde.fr/2026/12/21/0/0/5472/2736/644/322/60/0/f3e7632_ftp-1-heiwhqgevy3l-860c92e604fa422f913842a7839e17ff-0-8b82939c93e44b548b5ba7322ca58a37.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-presidentielle-2027-jamais-je-ne-pourrais",
+  "titre": "Présidentielle 2027 : « Jamais je ne pourrais militer pour LFI » … Pourquoi Amine Kessaci quitte les Écologistes",
+  "resume": "Le médiatique militant anti-narcotrafic marseillais Amine Kessaci a annoncé mardi quitter Les Écologistes en raison de l’accord conclu entre Marine Tondelier et Jean-Luc Mélenchon pour la présidentielle",
+  "categorie": "france",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/politique/4271618-20261222-presidentielle-2027-jamais-pourrais-militer-lfi-pourquoi-amine-kessaci-quitte-ecologistes?at_medium=display&at_campaign=149",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T11:24+00:00",
+  "image": "https://img.20mn.fr/eZFIxUJ6R-uBNcCtid_f3Sk/1444x920_16-novembre-2026-a-la-cour-d-assises-d-aix-en-provence-amine-kessaci-assiste-au-premier-proces-concernant-le-meurtre-de-son-frere-aine-brahim-kessaci-leur-mere-ouassila-kessaci-est-egalement-sur-la-photo-pierre-olivier-sur-avocat-representant-amine-kessaci-est-present-aux-cotes-de-maitre-perez-avocat-de-malik-kariba-accuse-d-avoir-demembre-le-corps-de-l-une-des-victimes-pour-tenter-de-le-faire-disparaitre-les-partenaires-des-accuses-sont-vus-de-dos-le-proces-concerne-le-triple-meurtre-de-decembre-2020-pres-de-marseille-notamment-le-meurtre-de-brahim-chabane-le-demi-frere-aine-d-amine-kessaci-le-verdict-a-ete-rendu-le-16-novembre-2026-munschfrederic-sipa-01300-credit-frederic-munsch-sipa-2611162112",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html"
+   }
+  ],
+  "importance": 8.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-climat-el-nino-devrait-rester-tres",
+  "titre": "Climat : El Niño devrait rester « très intense » jusqu’en mars 2027, selon l’ONU",
+  "resume": "« 2026 sera l’une des années les plus chaudes jamais enregistrées, et 2027 devrait être encore plus chaude », a d’ores et déjà assuré la secrétaire générale de l’Organisation météorologique mondiale.",
+  "categorie": "environnement",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T11:24+00:00",
+  "image": "https://img.lemde.fr/2026/12/18/487/0/5845/2922/644/322/60/0/653db5c_ftp-1-ysahasrnzoo1-afp-e2vt4af.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-la-france-rouvre-son-consulat-a",
+  "titre": "La France rouvre son consulat à Benghazi, espérant regagner de l’influence dans l’Est libyen",
+  "resume": "Paris amorce un nouveau rapprochement avec le clan du maréchal Khalifa Haftar, après des relations diplomatiques soutenues entre 2014 et 2019, dans le contexte de la lutte contre les groupes djihadistes.",
+  "categorie": "international",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/afrique/article/2026/12/22/la-france-rouvre-son-consulat-a-benghazi-esperant-regagner-de-l-influence-dans-l-est-libyen_6824495_3212.html",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T11:23+00:00",
+  "image": "https://img.lemde.fr/2026/12/20/448/0/5382/2691/644/322/60/0/9335597_ftp-1-yv6d0hycvlig-afp-e33q6t3.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-mononucleose-quels-sont-les-signes-de",
+  "titre": "Mononucléose : Quels sont les signes de la maladie, dite « du baiser », qui peuvent alerter ?",
+  "resume": "Assez répandue et souvent bénigne, la mononucléose infectieuse peut néanmoins déclencher de graves complications, mortelles dans certains cas",
+  "categorie": "sante",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/sante/4271591-20261222-mononucleose-signes-maladie-dite-baiser-peuvent-alerter?at_medium=display&at_campaign=149",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T11:17+00:00",
+  "image": "https://img.20mn.fr/D5JXb27-SSqqvTqpD9IQ-yk/1444x920_credit-jang-wooseok-rex-shutterstock-usage-editorial-uniquement-pas-de-stock-de-livres-de-publicite-ou-de-commercialisation-sans-l-autorisation-du-photographe-credit-obligatoire-photo-de-jang-wooseok-rex-shutterstock-5002260-m-le-couvercle-a-cafe-a-la-forme-de-levres-qui-s-embrassent-le-design-des-levres-embrassantes-coffee-lid-take-kiss-out-coree-26-aout-2015-copie-complete-http-www-rexfeatures-com-nanolink-qw52-une-gorgee-de-cafe-est-souvent-l-une-des-premieres-choses-qui-nous-touchent-la-bouche-le-matin-un-designer-a-donc-cree-un-couvercle-de-tasse-avec-des-levres-jang-woo-seok-de-sunchon-en-coree-a-imagine-ce-qu-il-appelle-the-coffee-lid-take-kiss-out-en-tant-que-concept-amusant-mais-fonctionnel-le-designer-industriel-explique-contrairement-aux-autres-couvercles-a-cafe-dotes-d-un-trou-habituel-pour-y-mettre-une-paille-ou-pour-boire-directement-take-kiss-out-ressemble-a-un-visage-humain-par-consequent-un-buveur-de-cafe-fait-l-experience-d-un-cafe-visuellement-amusant-et-emotionnellement-different-lorsqu-il-le-boit-rex-kissing-coffee-lid-5002260m-credit-jang-wooseok-rex-shutterstock-usage-editorial-uniquement-pas-de-stock-de-livres-de-publicite-ou-de-commercialisation-sans-l-autorisation-du-photographie-1508270916",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-vladimir-poutine-un-dialogue-tout-en",
+  "titre": "Vladimir Poutine, un dialogue tout en faux-semblants avec les Russes et ses homologues du G20",
+  "resume": "Lors de sa « ligne directe » télévisée avec les Russes, comme pendant son intervention en mondovision mi-décembre, le chef du Kremlin a pu dérouler ses vérités sans contradiction.",
+  "categorie": "international",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/idees/article/2026/12/22/vladimir-poutine-un-dialogue-tout-en-faux-semblants-avec-les-russes-et-ses-homologues-du-g20_6824491_3232.html",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T10:30+00:00",
+  "image": "https://img.lemde.fr/2026/12/10/499/0/5972/2986/644/322/60/0/50920b9_ftp-1-ehmkq0dlwd1t-2026-12-10t145259z-540028323-rc2x4paaq4fa-rtrmadp-3-russia-putin.JPG",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-handball-le-retour-des-championnes-d",
+  "titre": "Handball : le retour des championnes d'Europe à Paris",
+  "resume": "Grâce à un récital contre l'Allemagne et la prestation immense de la gardienne Laura Glauser, dimanche en finale (28-18), les Bleues ont été sacrées championnes d'Europe pour la deuxième fois de leur histoire, à Katowice.",
+  "categorie": "sport",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-handball-le-retour-des-championnes-d-europe-%C3%A0-paris",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T10:18+00:00",
+  "image": "https://s.france24.com/media/display/40aa6034-fdee-11f1-b6f9-dda51d11c6f2/w:1024/p:16x9/FR-20261222-101039-101233-CS.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-marta-meszaros-grande-realisatrice-hongroise-est",
+  "titre": "Marta Meszaros, grande réalisatrice hongroise, est morte",
+  "resume": "Première femme à avoir remporté l’Ours d’or au Festival de Berlin, en 1975, Marta Meszaros a ouvert la voie de l’émancipation à de nombreuses réalisatrices hongroises. Elle s’est éteinte le 18 décembre, à 95 ans.",
+  "categorie": "culture",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/disparitions/article/2026/12/22/marta-meszaros-grande-realisatrice-hongroise-est-morte_6824489_3382.html",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T10:10+00:00",
+  "image": "https://img.lemde.fr/2025/12/17/0/0/4169/2084/644/322/60/0/c8032a0_upload-1-nw8awtpg2xkv-opale-photo-men11307.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-france-une-multiplication-des-cyberattaques-en",
+  "titre": "France : une multiplication des cyberattaques en fin d'année",
+  "resume": "Les données personnelles de plusieurs milliers de Français ont été hackés. Des grandes enseignes ont notamment été visées.",
+  "categorie": "techno",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-france-une-multiplication-des-cyberattaques-en-fin-d-ann%C3%A9e",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T10:10+00:00",
+  "image": "https://s.france24.com/media/display/385ea60c-fded-11f1-b4b4-b345180e84f4/w:1024/p:16x9/FR-20261222-100827-101022-CS.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-a-grenoble-luniversite-developpe-un-outil",
+  "titre": "A Grenoble, l’université développe un outil d’intelligence artificielle pour aider les juges",
+  "resume": "Lancé en 2025, le projet a pour objectif de bâtir un système performant et sécurisé pour assister les magistrats dans la rédaction de leurs décisions.",
+  "categorie": "sciences",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T10:00+00:00",
+  "image": "https://img.lemde.fr/2024/01/29/218/0/3000/1500/644/322/60/0/526f087_1706537770663-media-appel-ia-2.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-le-geant-allemand-sap-veut-racheter",
+  "titre": "Le géant allemand SAP veut racheter Pigment, pépite française de l’IA, pour renforcer la planification d’entreprise",
+  "resume": "Déjà soutenue par des investisseurs majeurs comme Greenoaks et Nvidia, Pigment pourrait bientôt rejoindre SAP tout en conservant son équipe dirigeante actuelle.",
+  "categorie": "economie",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/22/le-geant-allemand-sap-veut-racheter-pigment-pepite-francaise-de-l-ia-pour-renforcer-la-planification-d-entreprise_6824484_3234.html",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T09:55+00:00",
+  "image": "https://img.lemde.fr/2026/12/22/112/0/6000/3000/644/322/60/0/933b3cf_upload-1-zyawstpzntan-afp-20260303-98x32we-v1-highres-germanyeconomyitsap.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-la-gauche-saisit-le-conseil-constitutionnel",
+  "titre": "La gauche saisit le Conseil constitutionnel sur le budget de la « Sécu » contre les restrictions des prestations familiales aux étrangers",
+  "resume": "Les députés et sénateurs des partis de gauche ont déposé lundi trois recours, notamment sur l’article restreignant l’accès à des prestations sociales pour les étrangers extracommunautaires, qu’ils considèrent comme ouvrant la voie à la « préférence nationale » portée par le…",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T09:20+00:00",
+  "image": "https://img.lemde.fr/2026/12/08/666/0/8000/4000/644/322/60/0/6a6b3fa_upload-1-mtht69gycy3j-jmug261208002.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-cyberattaques-en-australie-des-criminels-opportunistes",
+  "titre": "Cyberattaques en Australie: des criminels «opportunistes» en cause, selon le renseignement",
+  "resume": "Plus de 90 organisations australiennes, dont la première chaîne de supermarchés du pays, ont été touchées par des cyberattaques en décembre. Le renseignement australien les a attribuées, mardi 22 décembre, à des réseaux criminels, et non à des États.",
+  "categorie": "techno",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/asie-pacifique/20261222-cyberattaques-en-australie-des-criminels-opportunistes-en-cause-selon-le-renseignement",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T08:55+00:00",
+  "image": "https://s.rfi.fr/media/display/44bf77ac-141c-11f1-9c74-005056bfb2b6/w:1280/p:16x9/1813020-un-clavier-d-ordinateur-illustrant-les-risques-de-cyberattaque-photo-d-illustration.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 2.3,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-strasbourg-toujours-pas-de-nouvelles-de",
+  "titre": "Strasbourg : Toujours pas de nouvelles de Luka, ses proches ouvrent un site Internet pour les recherches",
+  "resume": "Depuis la disparition de Luka, 21 ans, à la sortie d’une boîte de nuit à Kehl (Allemagne), à quelques kilomètres de Strasbourg, dans la nuit du 11 au 12 décembre, ses proches n’ont toujours aucune nouvelle",
+  "categorie": "techno",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/faits_divers/4271568-20261222-strasbourg-toujours-nouvelles-luka-proches-ouvrent-site-internet-recherches?at_medium=display&at_campaign=149",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T08:49+00:00",
+  "image": "https://img.20mn.fr/54wQ85TiSvaCvi76yQOVGSk/1444x920_l-avis-de-recherche-publie-par-la",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [],
+  "importance": 2.3,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-chute-des-recettes-petrolieres-penuries-de",
+  "titre": "Chute des recettes pétrolières, pénuries de gaz : l'impasse budgétaire de l'Iran",
+  "resume": "Le régime iranien a reporté à la semaine prochaine la présentation de son budget, initialement prévue ce mardi 22 décembre.",
+  "categorie": "economie",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261222-chute-des-recettes-p%C3%A9troli%C3%A8res-p%C3%A9nuries-de-gaz-l-impasse-budg%C3%A9taire-de-l-iran",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T08:19+00:00",
+  "image": "https://s.france24.com/media/display/96934d3a-fdda-11f1-bb79-dda51d11c6f2/w:1024/p:16x9/capture-8575b0fa.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.3,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-le-crash-industriel-de-bollore-dans",
+  "titre": "Le crash industriel de Bolloré dans les bus électriques, « c’est un choc dans l’histoire du groupe »",
+  "resume": "L’arrêt de Bluebus et le plan social dans la division des batteries, au cœur du bastion breton des Bolloré, marque un tournant pour l’entreprise. Plus de 3 milliards d’euros ont été investis, à perte, dans ces activités. Les salariés s’interrogent sur leur avenir.",
+  "categorie": "economie",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/22/le-crash-industriel-de-bollore-dans-les-bus-electriques-c-est-un-choc-dans-l-histoire-du-groupe_6824472_3234.html",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T07:00+00:00",
+  "image": "https://img.lemde.fr/2026/12/21/356/0/4624/2312/644/322/60/0/a7f9a18_upload-1-muldfolfwsqz-20261106tgb9261.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-davide-faranda-climatologue-on-ne-fait",
+  "titre": "Davide Faranda, climatologue: «on ne fait pas le lien entre le climat et les colères sociales»",
+  "resume": "Intensification des effets du réchauffement, liens avec El Niño, crise au Giec, campagne électorale en France… RFI brosse avec le chercheur les grandes thématiques climatiques dans ce dernier grand entretien de l’année.",
+  "categorie": "environnement",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/environnement/20261222-davide-faranda-climatologue-on-ne-fait-pas-le-lien-entre-le-climat-et-les-col%C3%A8res-sociales",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T06:58+00:00",
+  "image": "https://s.rfi.fr/media/display/fe890e58-fcc1-11f1-91e0-93f4f5b28d02/w:1280/p:16x9/Photo-Faranda.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-expulses-par-trump-vers-la-centrafrique",
+  "titre": "Expulsés par Trump vers la Centrafrique : le \"cauchemar\" sans fin des Latino-Américains",
+  "resume": "Arrachés aux États-Unis et transférés à des milliers de kilomètres de chez eux, plus de 200 ressortissants étrangers se retrouvent livrés à eux-mêmes en Centrafrique.",
+  "categorie": "culture",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/afrique/20261222-expuls%C3%A9s-par-trump-vers-la-centrafrique-le-cauchemar-sans-fin-des-latino-am%C3%A9ricains",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T06:55+00:00",
+  "image": "https://s.france24.com/media/display/b85dfb14-fdd4-11f1-a778-dda51d11c6f2/w:1024/p:16x9/82118d13a809c006ab59421b633da68bf74bea0c.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.3,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-comptines-et-creches-de-noel-sement",
+  "titre": "Comptines et crèches de Noël sèment la discorde dans des communes dirigées par l’extrême droite",
+  "resume": "Rivesaltes, La Flèche, Castres, Perpignan, Beaucaire… Ces communes dirigées par des maires Rassemblement National sont secouées par des polémiques parfois violentes autour des fêtes de fin d’année.",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/politique/article/2026/12/22/comptines-et-creches-de-noel-sement-la-discorde-dans-des-communes-dirigees-par-l-extreme-droite_6824371_823448.html",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T04:45+00:00",
+  "image": "https://img.lemde.fr/2026/12/22/246/0/2953/1476/644/322/60/0/a46bb51_upload-1-x7ezcqioijr3-dessin-hd-marre-de-noel-3-lemonde.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.7,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-senegal-le-conseil-d-administration-du",
+  "titre": "Sénégal: le conseil d'administration du FMI valide une aide de 2 milliards de dollars",
+  "resume": "Le Fonds monétaire international (FMI) a annoncé lundi 22 décembre 2026 l'approbation finale, par son conseil d'administration, d'une aide de 2 milliards de dollars pour le Sénégal, une étape attendue depuis longtemps pour soutenir le pays très endetté.",
+  "categorie": "international",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/en-bref/20261222-s%C3%A9n%C3%A9gal-le-conseil-d-administration-du-fmi-valide-une-aide-de-2-milliards-de-dollars",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T02:20+00:00",
+  "image": "https://s.rfi.fr/media/display/f48af62a-390b-11f1-8497-005056bf30b7/w:1280/p:16x9/62927.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 3.1,
+  "ajoutePar": "robot"
+ },
+ {
   "id": "m-2026-12-22-le-congres-americain-approuve-des-restrictions",
   "titre": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
   "resume": "Les mesures prises par les parlementaires américains risquent de raviver les tensions entre les deux premières économies mondiales, tandis qu’elles sont aussi critiquées par les alliés européens. Le projet de loi doit encore être promulgué par Donald Trump.",
@@ -3299,473 +3704,6 @@
   "icone": "",
   "aussi": [],
   "importance": 3.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-a-berlin-dix-ans-apres-lattentat",
-  "titre": "A Berlin, dix ans après l’attentat contre un marché de Noël, Friedrich Merz rend hommage aux victimes",
-  "resume": "Une cérémonie commémorative avec le maire de Berlin et le président allemand est prévue samedi dans la soirée à l’emplacement de l’attaque à la voiture-bélier qui avait fait 12 morts et des dizaines de blessés, au centre de la capitale.",
-  "categorie": "international",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/international/article/2026/12/19/a-berlin-dix-ans-apres-l-attentat-contre-un-marche-de-noel-friedrich-merz-rend-hommage-aux-victimes_6823414_3210.html",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T11:28+00:00",
-  "image": "https://img.lemde.fr/2026/12/19/374/0/4528/2264/644/322/60/0/437d116_upload-1-42ogpnce0zz6-afp-20211219-9uy6xd-v1-highres-germanyhistorypoliticsanniversarychristmasmarket.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/monde/europe/attaque-au-camion-a-berlin/dix-ans-apres-l-attentat-contre-un-marche-de-noel-a-berlin-friedrich-merz-rend-hommage-aux-victimes_8336403.html#xtor=RSS-3-%5Bmonde%5D"
-   }
-  ],
-  "importance": 3.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-mobilisation-du-19-decembre-la-cgt",
-  "titre": "Mobilisation du 19 décembre : la CGT n’appelle pas à rejoindre le cortège parisien",
-  "resume": "Alors que près de 1 500 actions sont annoncées en France pour la mobilisation du 19 décembre, la CGT affirme ne pas appeler à rejoindre le rassemblement prévu à Paris entre République et Nation.",
-  "categorie": "france",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-mobilisation-du-19-d%C3%A9cembre-la-cgt-n-appelle-pas-%C3%A0-rejoindre-le-cort%C3%A8ge-parisien",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T11:18+00:00",
-  "image": "https://s.france24.com/media/display/cb086eea-fb9d-11f1-91d7-c96e65c7c051/w:1024/p:16x9/capture-36dbf1ed.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/politique/article/2026/12/19/manifestations-du-19-decembre-a-quoi-s-attendre-pour-cette-nouvelle-journee-de-mobilisation_6823390_823448.html"
-   }
-  ],
-  "importance": 5.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-un-etudiant-a-reconstitue-grace-a",
-  "titre": "Un étudiant a reconstitué grâce à l'IA des documents déchiquetés de l'affaire Epstein",
-  "resume": "Un nouveau modèle d'intelligence artificielle a permis de révéler 182 documents saisis par le FBI en 2019 sur l'île de Jeffrey Epstein, qui étaient restés inexploitables jusqu'à présent.",
-  "categorie": "international",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/un-etudiant-a-reconstitue-grace-a-l-ia-des-documents-dechiquetes-de-l-affaire-epstein_8336280.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T11:08+00:00",
-  "image": "https://www.franceinfo.fr/pictures/MwnmGGvUNMT9OLNvniLx-suegCw/0x253:1719x1219/1500x843/2026/12/19/6b26593d9c018143848747.png",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-gaza-lhiver-dans-les-tentes-aggrave",
-  "titre": "Gaza : l’hiver dans les tentes aggrave encore la crise humanitaire",
-  "resume": "À Gaza, l’arrivée de l’hiver rend encore plus difficiles les conditions de vie de milliers de Palestiniens déplacés et installés sous des tentes.",
-  "categorie": "sante",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-l-hiver-dans-les-tentes-aggrave-encore-la-crise-humanitaire",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T10:57+00:00",
-  "image": "https://s.france24.com/media/display/4640f25c-fb9a-11f1-8979-216aed18483f/w:1024/p:16x9/AP26351348435754.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-au-g20-de-miami-vladimir-poutine",
-  "titre": "Au G20 de Miami, Vladimir Poutine défend sa guerre en Ukraine",
-  "resume": "Retour sur les principales actualités qui ont marqué la semaine dans \"Une semaine dans le monde\". Pour analyser les grands dossiers internationaux, l’émission reçoit Patricia Allémonière, grand reporter spécialiste des questions internationales, Zyad Limam, directeur du mensuel…",
-  "categorie": "international",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-au-g20-de-miami-vladimir-poutine-d%C3%A9fend-sa-guerre-en-ukraine",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T10:48+00:00",
-  "image": "https://s.france24.com/media/display/6cb2387a-fb99-11f1-beaf-c96e65c7c051/w:1024/p:16x9/capture-3363fe4f.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/debris-de-drones-herissons-antichars-carcasses-de-dauphins-nids-de-flamants-roses-abandonnes-au-c-ur-du-parc-national-des-limans-de-touzly-les-ravages-de-la-guerre-en-ukraine_6823389_4500055.html"
-   }
-  ],
-  "importance": 6.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-un-militaire-americain-reconnu-coupable-pour",
-  "titre": "Un militaire américain reconnu coupable pour des paris sur la chute de Nicolas Maduro",
-  "resume": "En pleins préparatifs de l'arrestation du chef de l'Etat vénézuélien, Gannon Van Dyke avait effectué des paris sur la plateforme de prédictions Polymarket.",
-  "categorie": "international",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/monde/venezuela/un-militaire-americain-reconnu-coupable-pour-des-paris-sur-la-chute-de-nicolas-maduro_8336382.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T10:42+00:00",
-  "image": "https://www.franceinfo.fr/pictures/ovG_Zy0cSyuK-cAeaRgEeXEqHUk/0x11:1024x587/1500x843/2026/12/19/6b265f26d74d3886271112.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html"
-   }
-  ],
-  "importance": 7.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-guerre-dindochine-80-ans-apres-retour",
-  "titre": "Guerre d’Indochine : 80 ans après, retour sur un conflit oublié",
-  "resume": "Il y a 80 ans, alors que la France se relève à peine de la Seconde Guerre mondiale, éclate la guerre d'Indochine qui va durer huit ans et s'achever sur une cuisante défaite militaire française.",
-  "categorie": "france",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/asie-pacifique/20261219-guerre-indochine-conflit-oublie-80-ans-vietnam-histoire",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T10:35+00:00",
-  "image": "https://s.france24.com/media/display/6da41f00-f874-11f1-af08-b3c1d9c15282/w:1024/p:16x9/AP500830023.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-a-lapproche-de-noel-gare-aux",
-  "titre": "A l’approche de Noël, gare aux fausses pubs de jouets générées par intelligence artificielle",
-  "resume": "Les escrocs utilisent des logos connus pour vendre des articles qui n’existent pas ou dont les performances moindres",
-  "categorie": "techno",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/high-tech/by-the-web/4271084-20261219-approche-noel-gare-fausses-pubs-jouets-generees-intelligence-artificielle?at_medium=display&at_campaign=149",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T10:32+00:00",
-  "image": "https://img.20mn.fr/eQ10Oq4oR9yzCtr3imWvqik/1444x920_magasin-jouets-illustration",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-ce-que-lon-sait-sur-lincendie",
-  "titre": "Ce que l’on sait sur l’incendie qui a touché un site industriel de Safran classé Seveso à Molsheim",
-  "resume": "Le feu a été « maîtrisé », a fait savoir le maire de Molsheim, tandis que la préfecture assure que les mesures pratiquées sur place ne montrent « aucun risque de toxicité dans les fumées liées à cet événement ». Quatre personnes ont été légèrement blessées.",
-  "categorie": "economie",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/societe/article/2026/12/19/un-incendie-en-cours-sur-le-site-industriel-de-safran-classe-seveso-a-molsheim-trois-blesses-legers-selon-la-prefecture_6823408_3224.html",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T10:31+00:00",
-  "image": "https://img.lemde.fr/2024/10/24/115/0/2250/1125/644/322/60/0/198b376_1729771573618-frame-121.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-[lestitres]"
-   },
-   {
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/societe/4271083-20261219-alsace-incendie-cours-site-industriel-safran-classe-seveso-analyses-cours?at_medium=display&at_campaign=149"
-   }
-  ],
-  "importance": 10.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-bearn-une-belle-secousse-un-seisme",
-  "titre": "Béarn : « Une belle secousse »… Un séisme de magnitude 4 ressenti près de Pau",
-  "resume": "La secousse a été enregistrée à 23h56 et localisée à une profondeur de 4 kilomètres sur la commune d’Artix, voisine de Lacq, à une vingtaine kilomètres de Pau",
-  "categorie": "international",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/planete/4271086-20261219-bearn-belle-secousse-seisme-magnitude-4-ressenti-pres-pau?at_medium=display&at_campaign=149",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T10:28+00:00",
-  "image": "https://img.20mn.fr/seBAub3OQs6r-a_suOhv_Sk/1444x920_31-decembre-2025-bener-meriah-aceh-indonesie-un-officier-montre-un-sismographe-enregistrant-la-derniere-activite-du-mont-bur-ni-telong-au-poste-d-observation-des-volcans-agence-geologique-centre-de-volcanologie-et-d-attenuation-des-risques-geologiques-pvmbg-bener-meriah-aceh-indonesie-mercredi-des-tremblements-de-terre-repetes-avec-le-meme-epicentre-mardi-soir-ont-eleve-le-statut-du-mont-bur-ni-telong-2-624-metres-au-dessus-du-niveau-de-la-mer-au-niveau-d-alerte-iii-image-de-credit-muhammad-iqbal-zuma-press-wire-20251231-zip-i115-009-zeus-2512311119",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/seismes/un-seisme-de-magnitude-4-ressenti-dans-la-nuit-pres-de-pau_8336208.html#xtor=RSS-3-[lestitres]"
-   }
-  ],
-  "importance": 6.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-au-liban-byblos-se-pare-de",
-  "titre": "Au Liban, Byblos se pare de lumières pour célébrer Noël",
-  "resume": "Sapin géant, rues illuminées, spectacles et marché de Noël : Byblos a déjà donné le coup d’envoi des fêtes de fin d’année. Dans la cité millénaire, l’ambiance attire de nombreux habitants mais aussi des visiteurs étrangers venus profiter des décorations et des animations.",
-  "categorie": "economie",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-au-liban-byblos-se-pare-de-lumi%C3%A8res-pour-c%C3%A9l%C3%A9brer-no%C3%ABl",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T10:07+00:00",
-  "image": "https://s.france24.com/media/display/6cd7c300-fb90-11f1-8b50-b345180e84f4/w:1024/p:16x9/FR-20261219-091603-091831-CS.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-dunesday-les-cinemas-se-sont-prepares",
-  "titre": "« Dunesday » : les cinémas se sont préparés à un week-end qui pourrait dépasser le phénomène « Barbenheimer »",
-  "resume": "En ce week-end précédant les fêtes, de nombreux fans devraient se ruer dans les salles pour découvrir deux blockbusters très attendus",
-  "categorie": "culture",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/arts-stars/people/4270460-20261219-dunesday-cinemas-prepares-week-end-pourrait-depasser-phenomene-barbenheimer?at_medium=display&at_campaign=149",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T10:02+00:00",
-  "image": "https://img.20mn.fr/yuvmKy5oRPaynDVKiK9ARSk/1444x920_florence-pugh-actrice-lors-de-la-premiere-mondiale-du-film-avengers-doomsday-a-l-intuit-dome-inglewood-le-14-decembre-2026",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-patrimoine-pres-de-975-000-euros",
-  "titre": "Patrimoine : Près de 975.000 euros de revenus déclarés par Emmanuel Macron durant son second mandat",
-  "resume": "La déclaration de patrimoine d’Emmanuel Macron a été publiée samedi au Journal officiel. Entre mai 2022 et fin novembre 2026, le chef de l’État a perçu près de 975.000 euros de revenus.",
-  "categorie": "france",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/politique/4271082-20261219-patrimoine-pres-975-000-euros-revenus-declares-emmanuel-macron-durant-second-mandat?at_medium=display&at_campaign=149",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T09:54+00:00",
-  "image": "https://img.20mn.fr/CKCObd98TzmGHbKu9axDsik/1444x920_emmanuel-macron-hommage-national-a-ginette-kolinka-survivante-de-la-shoah-aux-invalides-a-paris-le-17-decembre-2026-christian-liewig-bestimage-the-national-tribute-to-ginette-kolinka-a-holocaust-survivor-held-at-les-invalides-in-paris-on-december-17-2026-sipa-sipa0367-credit-christian-liewig-pool-sipa-2612171742",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022_8336199.html#xtor=RSS-3-[lestitres]"
-   },
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html"
-   }
-  ],
-  "importance": 12.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-budget-2027-le-mouvement-sportif-fait",
-  "titre": "Budget 2027 : le mouvement sportif fait part de sa \"vive inquiétude face à la menace de disparition\" du Pass Sport en 2027",
-  "resume": "Institué en 2021, ce dispositif est une aide de l'État de 50 euros déduite immédiatement de l'inscription en club ou en salle de sport.",
-  "categorie": "sport",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/sports/budget-2027-le-mouvement-sportif-fait-part-de-sa-vive-inquietude-face-a-la-menace-de-disparition-du-pass-sport-en-2027_8336307.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T09:51+00:00",
-  "image": "https://www.franceinfo.fr/pictures/pf6O9B8I3ZYNYpXaEdV72EmVWdc/0x987:3543x2980/1500x843/2026/12/19/6b2653b833c88653047911.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-mobilisation-du-19-decembre-une-journee",
-  "titre": "Mobilisation du 19 décembre : une journée très peu suivie face à un dispositif policier massif",
-  "resume": "Une nouvelle journée de mobilisation classée à « haut risque » par les autorités et surnommée le « Noël du peuple » en ce premier jour de vacances scolaires se tient dans la capitale française et plusieurs autres grandes villes de France.",
-  "categorie": "france",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/france/20261219-ri",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T09:46+00:00",
-  "image": "https://s.rfi.fr/media/display/b8dfe08a-fbad-11f1-aa9b-216aed18483f/w:1280/p:16x9/AFP-20261219-E2ZL9A4-v1-MidRes-FranceSocialDemo.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [
-   {
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/societe/4270705-20261218-manifestations-19-decembre-quoi-attendre-journee-mobilisation-quelques-jours-noel?at_medium=display&at_campaign=149"
-   }
-  ],
-  "importance": 5.7,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-de-retour-en-quotidienne-en-2027",
-  "titre": "De retour en quotidienne en 2027 pour « Le Bigdil », Vincent Lagaf’se confie sur sa santé après son opération du cœur",
-  "resume": "Vincent Lagaf’, 67 ans, s’est confié à « Télé-Loisirs » sur sa santé, après avoir été opéré à cœur ouvert. Le « Bigdil » revient sur RMC Story en quotidienne en 2027",
-  "categorie": "sante",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/arts-stars/television/4271080-20261219-retour-quotidienne-2027-bigdil-vincent-lagaf-confie-sante-apres-operation-coeur?at_medium=display&at_campaign=149",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T09:36+00:00",
-  "image": "https://img.20mn.fr/Pu5GscOuQHu6y6Dcq79oWik/1444x920_vincent-lagaf-photocall-de-la-ceremonie-des-tele-loisirs-awards-le-23-septembre-2025-paris-france-pecquenardcyril-230925-pecquenard23399-credit-cyril-pecquenard-sipa-2509240935",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-centrafrique-apres-la-journee-sans-information",
-  "titre": "Centrafrique: après la «Journée sans information», les journalistes toujours menacés",
-  "resume": "En Centrafrique, le 25 novembre dernier, les médias ont observé une « Journée sans information » à l'appel du principal syndicat de presse. Le but ?",
-  "categorie": "sciences",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/podcasts/menaces-sur-l-information/20261219-centrafrique-apr%C3%A8s-la-journ%C3%A9e-sans-information-les-journalistes-toujours-menac%C3%A9s",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T09:35+00:00",
-  "image": "https://s.rfi.fr/media/display/28cd629e-fb8d-11f1-9d54-b345180e84f4/w:1280/p:16x9/Vue-d-ensemble-de-la-ville-de-Bangui-en-R%C3%A9publique-centrafricaine-le-6-novembre-2026.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-bouygues-telecom-iliad-orange-et-altice",
-  "titre": "Bouygues Telecom, Iliad, Orange et Altice signent un \"accord engageant\" en vue de la vente de SFR, toujours soumise à autorisation",
-  "resume": "Après des mois de négociations, l'accord conclu pour une cession à hauteur de 20,35 milliards d'euros se concrétise un peu plus.",
-  "categorie": "economie",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T09:14+00:00",
-  "image": "https://www.franceinfo.fr/pictures/2GH2wB_TluAeR6FIMjVT3NeOLAA/0x30:1200x705/1500x843/2026/12/19/6b264a50f266c927663059.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html"
-   }
-  ],
-  "importance": 6.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-un-avion-dair-france-reliant-paris",
-  "titre": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
-  "resume": "« L’appareil s’est posé normalement à Keflavik à 20 h 11 où les passagers sont actuellement pris en charge », a fait savoir la compagnie aérienne, précisant que les passagers seraient réacheminés à Paris samedi 19 décembre.",
-  "categorie": "economie",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T09:10+00:00",
-  "image": "https://img.lemde.fr/2026/12/19/363/0/4032/2016/644/322/60/0/f02507e_upload-1-9hyycvesmg59-afp-20260918-c8p989e-v1-highres-ustraveleconomyaircraft.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/economie/transports/un-vol-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande-a-la-suite-du-declenchement-d-une-alarme-en-soute_8336226.html#xtor=RSS-3-[lestitres]"
-   }
-  ],
-  "importance": 6.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-en-amerique-latine-el-nino-fait",
-  "titre": "En Amérique latine, El Niño fait des ravages dans certains pays du continent",
-  "resume": "Les inondations liées au phénomène météorologique ont provoqué l’évacuation de dizaines de milliers de personnes. Des villages entiers menacent d’être engloutis par les eaux au Paraguay et des dizaines de morts ont été enregistrés en Équateur.",
-  "categorie": "environnement",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-en-am%C3%A9rique-latine-el-ni%C3%B1o-fait-des-ravages-dans-certains-pays-du-continent",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T08:53+00:00",
-  "image": "https://s.rfi.fr/media/display/2a3913ae-fb78-11f1-9bda-93f4f5b28d02/w:1280/p:16x9/2026-12-18T234222Z-152165705-RC2DAPA112MW-RTRMADP-3-PARAGUAY-WEATHER.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-washington-autorise-pres-de-7-milliards",
-  "titre": "Washington autorise près de 7 milliards de dollars de vente d'armes à Israël",
-  "resume": "Le département d'Etat américain a confirmé 13 ventes d'armes à quatre pays, dont Israël, mais sans préciser le montant de chaque vente, révélé par le \"New York Times\" et une sénatrice démocrate.",
-  "categorie": "international",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/monde/israel/washington-autorise-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel_8336205.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T08:46+00:00",
-  "image": "https://www.franceinfo.fr/pictures/UtQzzfIzxfispmbKuOTvU15eRQ0/0x38:1200x713/1500x843/2026/12/19/6b26437b0cb4b610982471.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/international/article/2026/12/19/l-administration-trump-approuve-la-vente-d-armes-a-israel-pour-pres-de-7-milliards-de-dollars_6823315_3210.html"
-   }
-  ],
-  "importance": 6.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-dinette-maisonnettes-jeux-deveil-on-a",
-  "titre": "Dînette, maisonnettes, jeux d’éveil… On a visité l’usine du leader français du jouet",
-  "resume": "Des jouets en plastique glissés dans les barils de lessive Bonux à sa première cuisine miniature en 1985, Smoby équipe les chambres d’enfants depuis plusieurs générations",
-  "categorie": "france",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/arts-stars/4269191-20261219-dinette-maisonnettes-jeux-eveil-visite-usine-leader-francais-jouet?at_medium=display&at_campaign=149",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T08:24+00:00",
-  "image": "https://img.20mn.fr/5z3570PoTIepqLBKIXi-Gyk/1444x920_smoby",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-cela-peut-desenchanter-les-tours-de",
-  "titre": "« Cela peut désenchanter les tours de magie »… Comment les magiciens s’adaptent à l’heure des images générées par IA",
-  "resume": "À l’occasion de la cérémonie des Mandrakes d’or diffusée samedi soir sur Gulli, 20 Minutes s’est intéressé à l’utilisation de l’IA dans la magie",
-  "categorie": "sciences",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/arts-stars/television/4270469-20261219-peut-desenchanter-tours-magie-comment-magiciens-adaptent-heure-images-generees-ia?at_medium=display&at_campaign=149",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T08:17+00:00",
-  "image": "https://img.20mn.fr/IBRqhUArSpCvesgtgVr8xCk/1444x920_la-37e-edition-des-mandrakes-d-or-sera-diffusee-le-samedi-19-decembre-a-21h05-sur-gulli",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.2,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-dune-3-l-avant-premiere-officielle",
-  "titre": "«Dune 3» : l'avant-première officielle en Chine annulée après une allusion au dalaï-lama",
-  "resume": "Les premières projections en Chine de la superproduction américaine « Dune : Troisième partie » ont été annulées, a annoncé samedi un compte officiel du film, après une polémique rapportée par le média américain The Hollywood Reporter autour d'un costume inspiré du dalaï-lama.",
-  "categorie": "international",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/asie-pacifique/20261219-dune-3-l-avant-premi%C3%A8re-officielle-en-chine-annul%C3%A9e-apr%C3%A8s-une-allusion-au-dala%C3%AF-lama",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T08:06+00:00",
-  "image": "https://s.rfi.fr/media/display/9e381710-f7ee-11f1-ae41-bff35957a09a/w:1280/p:16x9/dune-3.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/culture/cinema/l-avant-premiere-officielle-de-dune-3-annulee-en-chine-apres-une-polemique-autour-d-un-costume-inspire-du-dalai-lama_8336250.html#xtor=RSS-3-[lestitres]"
-   },
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html"
-   }
-  ],
-  "importance": 12.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-truffe-blanche-contre-truffe-noire-quand",
-  "titre": "Truffe blanche contre truffe noire… Quand l’Italie et la France se disputent le diamant de la gastronomie",
-  "resume": "Deux pays, deux truffes mais le même souhait, celui d’être sur les tables des grands restaurants. D’un côté, l’Italie et sa précieuse truffe blanche et de l’autre, la France et sa célèbre truffe noire du Périgord",
-  "categorie": "sciences",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/tempo/food/4268483-20261219-truffe-blanche-contre-truffe-noire-quand-italie-france-disputent-diamant-gastronomie?at_medium=display&at_campaign=149",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T08:02+00:00",
-  "image": "https://img.20mn.fr/wH5Q1xbIRcCx7mfj-kZlASk/1444x920_alors-la-truffe-italienne-ou-francaise",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.2,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-19-mobilisation-du-19-decembre-la-doctrine",
-  "titre": "Mobilisation du 19 décembre: «La doctrine du maintien de l'ordre s'est durcie», selon l'historien Sylvain Boulouque",
-  "resume": "Depuis deux mois, la France vit presque sans interruption au rythme des manifestations, déclenchées par la colère des lycéens. Quel poids a ce mouvement ? Pourquoi le maintien de l'ordre s'est-il durci ?",
-  "categorie": "international",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261219-mobilisation-du-19-d%C3%A9cembre-la-doctrine-du-maintien-de-l-ordre-s-est-durcie",
-  "date": "2026-12-19",
-  "heure": "2026-12-19T07:58+00:00",
-  "image": "https://s.rfi.fr/media/display/ff4103ea-fb7d-11f1-83e3-216aed18483f/w:1280/p:16x9/L-historien-Sylvain-Boulouque-sp%C3%A9cialiste-des-radicalit%C3%A9s-politiques-et-des-mouvements-sociau.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/societe/manifestations/video-lors-de-la-mobilisation-du-19-decembre-les-forces-de-l-ordre-misent-sur-un-dispositif-massif-et-mobile-pour-eviter-les-violences-indique-la-porte-parole-de-la-police-nationale_8336229.html#xtor=RSS-3-[lestitres]"
-   }
-  ],
-  "importance": 5.9,
   "ajoutePar": "robot"
  }
 ]
