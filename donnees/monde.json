@@ -1,5 +1,434 @@
 [
  {
+  "id": "m-2026-12-23-senegal-l-accord-avec-le-fmi",
+  "titre": "Sénégal : l'accord avec le FMI salué par le président Faye, critiqué par l'opposant Sonko",
+  "resume": "Le chef de l'État sénégalais Bassirou Diomaye Faye a salué mardi 22 décembre l'approbation finale la veille par le Fonds monétaire international (FMI) d'une aide de 2 milliards de dollars à son pays.",
+  "categorie": "international",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-s%C3%A9n%C3%A9gal-l-accord-avec-le-fmi-salu%C3%A9-par-le-pr%C3%A9sident-faye-critiqu%C3%A9-par-l-opposant-sonko",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T12:05+00:00",
+  "image": "https://s.france24.com/media/display/4380251c-fec2-11f1-8a6e-b345180e84f4/w:1024/p:16x9/FR-20261222-214658-214910-CS.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-a-paris-deux-personnes-sont-mortes",
+  "titre": "A Paris, deux personnes sont mortes dans l’incendie d’une chambre de bonne dans le 16ᵉ arrondissement",
+  "resume": "« Une personne, légèrement intoxiquée aux fumées a été transportée à l’hôpital » et « l’immeuble a été évacué », a fait savoir le parquet de Paris, qui a ouvert une enquête pour déterminer les causes de la mort.",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/societe/article/2026/12/23/a-paris-deux-personnes-sont-mortes-dans-l-incendie-d-une-chambre-de-bonne-dans-le-16-arrondissement_6824869_3224.html",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T12:04+00:00",
+  "image": "https://img.lemde.fr/2026/09/07/250/0/3000/1500/644/322/60/0/f07107d_upload-1-xggbygdaym79-frame-1253.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-mort-de-clint-eastwood-onze-films",
+  "titre": "Mort de Clint Eastwood : onze films culte de la carrière de l'acteur et du réalisateur",
+  "resume": "Connu pour tenir ses délais et ses budgets, capable de travailler avec la même rigueur sur un thriller d’action ou un scenario beaucoup plus intimiste, Clint Eastwood était peut-être le dernier représentant d’un certain classicisme Hollywoodien.",
+  "categorie": "culture",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/mort-de-clint-eastwood-onze-films-culte-de-la-carriere-de-l-acteur-et-du-realisateur_8341196.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T12:02+00:00",
+  "image": "https://www.franceinfo.fr/pictures/Ppo-QLQRTK-Q-07jcqnu0UgOmzo/0x0:1024x576/1500x843/2026/12/23/6b2b92d1768a1398922067.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-clap-de-fin-pour-la-l%C3%A9gende-du-cin%C3%A9ma-clint-eastwood"
+   },
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/culture/20261223-clint-eastwood-l-hommage-du-monde-du-cin%C3%A9ma-%C3%A0-l-un-des-siens"
+   },
+   {
+    "source": "20 Minutes",
+    "url": "https://www.20minutes.fr/arts-stars/culture/4271786-20261223-mort-clint-eastwood-humaniste-droite-cineaste-fini-detourner-trump?at_medium=display&at_campaign=149"
+   },
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/23/clint-eastwood-un-chef-d-equipe-fidele-et-respecte_6100482_4500056.html"
+   }
+  ],
+  "importance": 36.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-emmanuel-macron-et-les-francais-dix",
+  "titre": "Emmanuel Macron et les Français, dix ans d’incompréhension réciproque",
+  "resume": "« Macron, histoire d’une révolution manquée » (4/7). Plébiscité en 2017, le chef de l’Etat, qui prétendait nouer une relation directe avec le peuple, s’en est peu à peu détaché. Sa politique a déçu et son style « jupitérien » lui a valu la détestation des Français.",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/politique/article/2026/12/23/emmanuel-macron-et-les-francais-dix-ans-d-incomprehension-reciproque_6824867_823448.html",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T11:45+00:00",
+  "image": "https://img.lemde.fr/2026/12/21/62/0/3600/1800/644/322/60/0/12a091b_upload-1-up01z7io9tpi-cop26-20211101-anv-21.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/politique/emmanuel-macron/edito-emmanuel-macron-a-t-il-fait-ses-adieux-aux-armees_8340005.html#xtor=RSS-3-%5Bpolitique%5D"
+   }
+  ],
+  "importance": 7.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-je-me-suis-toujours-considere-comme",
+  "titre": "\"Je me suis toujours considéré comme libertarien sur les questions de société\" : quand Clint Eastwood parlait de politique",
+  "resume": "Le géant du cinéma américain, mort mardi à l'âge de 96 ans, a également marqué les esprits en raison de ses prises de position politiques.",
+  "categorie": "international",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/je-me-suis-toujours-considere-comme-libertarien-sur-les-questions-de-societe-quand-clint-eastwood-parlait-de-politique_8341118.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T11:32+00:00",
+  "image": "https://www.franceinfo.fr/pictures/fxnba_XISa0zbLJ05ajICllPFFw/0x0:3000x1687/1500x843/2026/12/23/6b2b73db074bc297013007.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-euroligue-jusquou-va-se-poursuivre-le",
+  "titre": "Euroligue : Jusqu’où va se poursuivre le calvaire de l’Asvel avec Tony Parker, en lice pour la pire série de l’histoire ?",
+  "resume": "L’Asvel a concédé mardi sa 10e défaite consécutive en Euroligue contre le FC Barcelone (85-93). Lanterne rouge de la compétition pour la première saison de son président Tony Parker sur le banc, Villeurbanne traverse une crise sportive profonde",
+  "categorie": "culture",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/sport/basketball/pro_a/4271804-20261223-euroligue-jusqu-va-poursuivre-calvaire-asvel-tony-parker-lice-pire-serie-histoire?at_medium=display&at_campaign=149",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T11:16+00:00",
+  "image": "https://img.20mn.fr/Y-CANiU9Sz668G0LWD05gik/1444x920_tony-parker-du-ldlc-asvel-lors-de-l-euroleague-de-basket-ball-entre-le-ldlc-asvel-villeurbanne-et-dubai-basketball-a-l-astroballe-le-17-decembre-2026-a-villeurbanne-en-france-alli-limourad-a2532-credit-mourad-allili-sipa-2612180902",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-premiere-rencontre-eisenkot-trump-que-faut",
+  "titre": "Première rencontre Eisenkot - Trump : que faut-il retenir ?",
+  "resume": "Le nouveau Premier ministre israélien Gadi Eisenkot a rencontré mardi 22 décembre Donald Trump en Floride pour un premier échange. Que faut-il retenir de cette rencontre et comment l'analyser ? Le décryptage de notre chroniqueur international, Gauthier Rybinski.",
+  "categorie": "international",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-premi%C3%A8re-rencontre-eisenkot-trump-que-faut-il-retenir",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T11:03+00:00",
+  "image": "https://s.france24.com/media/display/f2045c5e-febb-11f1-9753-216aed18483f/w:1024/p:16x9/FR-20261223-101137-101515-CS.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/monde/israel/donald-trump-est-le-meilleur-ami-d-israel-lance-le-nouveau-premier-ministre-israelien-gadi-eisenkot-a-l-issue-de-leur-premiere-rencontre_8340998.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261223-visite-de-gadi-eisenkot-aux-%C3%A9tats-unis-le-premier-ministre-isra%C3%A9lien-qualifie-donald-trump-de-meilleur-ami-d-isra%C3%ABl"
+   },
+   {
+    "source": "20 Minutes",
+    "url": "https://www.20minutes.fr/monde/etats-unis/4271771-20261223-guerre-iran-tensions-israel-syrie-sait-rencontre-entre-trump-eisenkot?at_medium=display&at_campaign=149"
+   },
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html"
+   }
+  ],
+  "importance": 19.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-espagne-le-parlement-nouvellement-elu-se",
+  "titre": "Espagne : le Parlement nouvellement élu se réunit pour la première fois depuis les élections",
+  "resume": "Le nouveau Parlement espagnol, où la droite dispose d'une majorité relative à l'issue des législatives du mois dernier, se réunit mercredi 23 décembre dans un climat d'incertitude, les négociations avec l'extrême droite en vue de la formation du futur gouvernement s'éternisant.",
+  "categorie": "environnement",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-espagne-le-parlement-nouvellement-%C3%A9lu-se-r%C3%A9unit-pour-la-premi%C3%A8re-fois-depuis-les-%C3%A9lections",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T11:00+00:00",
+  "image": "https://s.france24.com/media/display/aa75827c-febc-11f1-89c9-c96e65c7c051/w:1024/p:16x9/FR-20261223-110148-110451-CS.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-pourquoi-saint-etienne-est-toujours-prise",
+  "titre": "Pourquoi Saint-Étienne est toujours prise comme exemple pour parler de la pire ville de France ?",
+  "resume": "L’humoriste Muriel Robin a dû s’excuser après avoir étrillé Saint-Étienne. Un dérapage qui réveille une très vieille réputation",
+  "categorie": "sport",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/societe/4271668-20261223-pourquoi-saint-etienne-toujours-prise-comme-exemple-parler-pire-ville-france?at_medium=display&at_campaign=149",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T10:50+00:00",
+  "image": "https://img.20mn.fr/vlS0F_XQTweBi_vqleVYxyk/1444x920_illustration-of-the-city-of-saint-etienne-with-tramway-buildings-park-garden-buildings-and-church-in-the-montaud-grand-clos-district-saint-etienne-loire-auvergne-rhone-alpes-saint-etienne-france-04-04-2019-illustration-de-la-ville-de-saint-etienne-avec-tramway-immeubles-parc-jardin-batiments-et-eglise-dans-le-quartier-montaud-grand-clos-saint-etienne-loire-auvergne-rhone-alpes-saint-etienne-france-04-04-2019-xaviervila-10287668-1904091040-credit-xavier-vila-sipa-sipa-1904091042",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/disparitions/article/2026/12/22/bernard-bosquier-ancien-joueur-de-saint-etienne-de-l-om-et-de-l-equipe-de-france-est-mort_6824551_3382.html"
+   }
+  ],
+  "importance": 5.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-australie-une-ong-aborigene-reclame-l",
+  "titre": "Australie: une ONG aborigène réclame l'interdiction des coupures de courant pendant les canicules",
+  "resume": "Dans les communautés aborigènes isolées d'Australie, de nombreux foyers utilisent des compteurs d'électricité prépayés, qui coupent le courant sans prévenir dès que le crédit est épuisé, y compris en pleine canicule.",
+  "categorie": "environnement",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/asie-pacifique/20261223-australie-une-ong-aborig%C3%A8ne-r%C3%A9clame-l-interdiction-des-coupures-de-courant-pendant-les-canicules",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T10:50+00:00",
+  "image": "https://s.rfi.fr/media/display/50d079a6-feae-11f1-9751-dda51d11c6f2/w:1280/p:16x9/2026-12-02T062410Z-432162181-RC2IZOAIZM51-RTRMADP-3-AUSTRALIA-WEATHER.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-ca-nous-permet-de-retrouver-un",
+  "titre": "\"Ça nous permet de retrouver un rythme\" : des étudiants de l'ENS proposent des cours gratuits aux lycéens",
+  "resume": "Maths, philo, physique-chimie… Des étudiants de l'École normale supérieure, qui soutiennent le mouvement lycéen, proposent de les aider avec des séances de tutorat gratuites pendant les vacances de Noël.",
+  "categorie": "sciences",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-ca-nous-permet-de-retrouver-un-rythme-des-etudiants-de-l-ens-proposent-des-cours-gratuits-aux-lyceens_8341223.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T10:47+00:00",
+  "image": "https://www.franceinfo.fr/pictures/85r7Ubu2eXzncmimPodrFThuvhc/0x361:3862x2534/1500x843/2026/12/23/6b2b96695eec1862804904.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-sur-le-marche-de-noel-des",
+  "titre": "Sur le marché de Noël des Champs-Élysées, une employée grièvement blessée aux mains par une machine à beignets",
+  "resume": "Ses huit doigts ont été sectionnés après un accident avec un robot pâtissier. L'employée a été transportée à l'hôpital en urgence absolue mardi.",
+  "categorie": "sante",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/faits-divers/sur-le-marche-de-noel-des-champs-elysees-une-employee-grievement-blessee-aux-mains-par-une-machine-a-beignets_8341331.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T10:44+00:00",
+  "image": "https://www.franceinfo.fr/pictures/Kf8q1iq15-ueA96wDRu13MkpsPA/0x79:4252x2471/1500x843/2026/12/23/6b2ba56d24588555601681.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-livret-a-les-retraits-se-poursuivent",
+  "titre": "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie",
+  "resume": "Les Français ont retiré 590 millions d’euros de plus qu’ils n’en ont déposé sur les Livrets A le mois dernier. Cette situation dite de « décollecte nette » frappe désormais presque chaque mois ce produit d’épargne réglementée pourtant très populaire.",
+  "categorie": "economie",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T10:23+00:00",
+  "image": "https://img.lemde.fr/2025/09/19/125/0/1500/750/644/322/60/0/15f944d_upload-1-r6csypvgv2me-energie-07.png",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-le-cadeau-de-noel-du-rite",
+  "titre": "Le cadeau de Noël, du rite jusqu’à l’objet de consommation",
+  "resume": "Jouets, jeux vidéo, vêtements, livres, disques, eu autres objets connectés… Au pied du sapin, les cadeaux sont incontournables.",
+  "categorie": "culture",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/connaissances/20261223-le-cadeau-de-no%C3%ABl-du-rite-jusqu-%C3%A0-l-objet-de-consommation",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T10:22+00:00",
+  "image": "https://s.rfi.fr/media/display/2713b074-fe1d-11f1-9e89-c96e65c7c051/w:1280/p:16x9/AFP-20261129-doucelin-christma261129-npRfL-v1-MidRes-ChristmasMarketInMaclas.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-dans-son-budget-2027-le-gouvernement",
+  "titre": "Dans son budget 2027, le gouvernement impose un gel de près de deux milliards d'euros supplémentaires aux ministères",
+  "resume": "Alors que la majorité des ministères ont déjà vu leur enveloppe diminuer dans le budget 2027, un nouvel effort leur sera demandé, avec ce gel de près de deux milliards d'euros imposé, annoncé lundi.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/economie/budget/dans-son-budget-2027-le-gouvernement-impose-un-gel-de-pres-de-deux-milliards-d-euros-supplementaires-aux-ministeres_8341271.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T09:56+00:00",
+  "image": "https://www.franceinfo.fr/pictures/G1872YFNt2TwqmUIOPDgI6dAURo/0x0:3128x1759/1500x843/2026/12/23/6b2b9a0f52854074256731.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 4.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-la-fuite-des-depots-sur-le",
+  "titre": "La fuite des dépôts sur le Livret A s'est poursuivie en novembre à cause de son taux jugé moins attractif que d'autres placements",
+  "resume": "Ce produit d'épargne subit la différence entre leur taux de rémunération, de 1,7%, et celui de placements concurrents comme l'assurance-vie, variant selon les compagnies mais généralement plus élevé.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/economie/votre-argent/livret-a/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-a-cause-de-son-taux-juge-moins-attractif-que-d-autres-placements_8341241.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T09:48+00:00",
+  "image": "https://www.franceinfo.fr/pictures/JLQWitGYKLRjM12c-4M7UJDzNNQ/0x53:1024x629/1500x843/2026/12/23/6b2b988f6622f742905591.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-elections-syndicales-dans-la-fonction-publique",
+  "titre": "Elections syndicales dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité",
+  "resume": "Le taux de participation des 5,3 millions d’agents est de 45,8 %, légèrement en hausse comparé aux chiffres de 2022.",
+  "categorie": "economie",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/23/elections-dans-la-fonction-publique-la-cgt-reste-en-tete-fo-et-la-cfdt-a-egalite_6824858_3234.html",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T09:46+00:00",
+  "image": "https://img.lemde.fr/2026/12/02/169/0/3071/1535/644/322/60/0/12b7414_upload-1-nfj8tbjb0bs4-036-5h9a2667-millerand.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-l-alliance-des-etats-du-sahel",
+  "titre": "L'Alliance des États du Sahel tient son troisième sommet sur fond d'insécurité régionale",
+  "resume": "Après les coups d’État au Mali en mai 2021, au Burkina Faso en septembre 2022, et au Niger, en juillet 2023, les putschistes des trois pays ont créé l’Alliance des États du Sahel (AES). Ils tiennent ce mercredi 23 décembre à Ouagadougou, au Burkina Faso, le 3ᵉ sommet de l’AES.",
+  "categorie": "international",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/afrique/20261223-l-alliance-des-%C3%A9tats-du-sahel-tient-son-troisi%C3%A8me-sommet-sur-fond-d-ins%C3%A9curit%C3%A9-r%C3%A9gionale",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T09:03+00:00",
+  "image": "https://s.rfi.fr/media/display/dea8f2c4-feab-11f1-a9d2-dda51d11c6f2/w:1280/p:16x9/AP25357451476873.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-les-etats-unis-demandent-la-liberation",
+  "titre": "Les États-Unis demandent la libération \"humanitaire\" de l'ex-magnat des médias Jimmy Lai, hospitalisé après avoir été condamné à 20 ans de prison à Hong Kong",
+  "resume": "En février, un tribunal de Hong Kong a condamné Jimmy Lai à 20 ans d'emprisonnement pour collusion avec l'étranger et publication séditieuse",
+  "categorie": "international",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/monde/chine/hong-kong/les-etats-unis-demandent-la-liberation-humanitaire-de-l-ex-magnat-des-medias-jimmy-lai-hospitalise-apres-avoir-ete-condamne-a-20-ans-de-prison-a-hong-kong_8340989.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T08:36+00:00",
+  "image": "https://www.franceinfo.fr/pictures/Z-2iPsfcnEBnzT7S7WkFA3h1Cu0/0x179:3448x2119/1500x843/2026/12/23/6b2b85bedf3cc454753012.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-la-cour-dappel-ecarte-limmunite-parlementaire",
+  "titre": "La cour d’appel écarte l’immunité parlementaire de Nadine Morano et relance l’instruction, dans l'affaire d'un tweet contre la Marche des fiertés",
+  "resume": "L'association Stop homophobie annonce mercredi que la cour d'appel de Paris a infirmé le non-lieu en faveur l'eurodéputée, dans l'affaire liée à la publication d'un tweet après la Marche des fiertés de 2018. L'information judiciaire est relancée.",
+  "categorie": "france",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/politique/ump/nadine-morano/la-cour-d-appel-ecarte-l-immunite-parlementaire-de-nadine-morano-et-relance-l-instruction-dans-l-affaire-d-un-tweet-contre-la-marche-des-fiertes_8341178.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T08:33+00:00",
+  "image": "https://www.franceinfo.fr/pictures/yjfYMthOWFLM2yz-pK0KwqNZu8U/0x0:4932x2774/1500x843/2026/12/23/6b2b84e6757fb331813176.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-edouard-philippe-rattrape-par-un-conflit",
+  "titre": "Edouard Philippe, rattrapé par un conflit social au Havre, tente de reprendre la main",
+  "resume": "Le candidat Horizons à l’élection présidentielle avait confié à ses équipes la gestion de la grève des fonctionnaires territoriaux, qui réclament une augmentation des salaires depuis plus d’un mois et ont cessé la collecte des ordures pendant dix jours.",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T08:25+00:00",
+  "image": "https://img.lemde.fr/2026/11/25/666/0/8000/4000/644/322/60/0/dc22bed_upload-1-rtqe1spjuvhf-jmug261125055.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-espagne-des-centaines-dhabitants-de-la",
+  "titre": "Espagne : Des centaines d’habitants de la même petite ville se partagent le gros lot de la loterie de Noël",
+  "resume": "Les 202 chanceux habitants d’Aranda de Duero vont se partager les 808 millions d’euros après avoir remporté la traditionnelle loterie de Noël espagnole, explique « Le Parisien »",
+  "categorie": "france",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/monde/espagne/4271776-20261223-espagne-centaines-habitants-petite-ville-partagent-gros-lot-loterie-noel?at_medium=display&at_campaign=149",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T07:36+00:00",
+  "image": "https://img.20mn.fr/wapjMXK6QkuaekMLgAqE_ik/1444x920_les-gens-font-la-fete-devant-un-bureau-de-loterie-qui-a-vendu-le-numero-gagnant-de-el-gordo-the-fat-one-le-premier-prix-du-tirage-de-la-loterie-de-noel-espagnole-a-aranda-de-duero-le-22-decembre-2026-photo-de-cesar-manso-afp",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [],
+  "importance": 2.3,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-les-epidemies-de-grippe-de-covid",
+  "titre": "Les épidémies de grippe, de Covid-19 et de bronchiolite en hausse à l’approche de Noël",
+  "resume": "La difficulté, pour des hôpitaux déjà sous forte pression, est de répondre à cette augmentation d’activité en fin d’année, alors que certains personnels sont en congés et d’autres eux-mêmes touchés par les maladies hivernales.",
+  "categorie": "sante",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/societe/article/2026/12/23/les-epidemies-de-grippe-de-covid-et-de-bronchiolite-en-hausse-a-l-approche-de-noel_6824848_3224.html",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T07:32+00:00",
+  "image": "https://img.lemde.fr/2026/12/23/312/0/4993/2496/644/322/60/0/5cabdee_upload-1-8vaej43ospo7-afp-20261216-e2qa49g-v1-highres-francepoliticshealthhospital.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/sante/maladie/grippe/la-grippe-le-covid-19-et-la-bronchiolite-continuent-de-monter-avant-les-fetes-a-des-niveaux-similaires-qu-en-2025_8340983.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "importance": 7.3,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-les-ambiguites-de-donald-trump-sur",
+  "titre": "Les ambiguïtés de Donald Trump sur Cuba attisent la désinformation",
+  "resume": "Les déclarations de Donald Trump sur Cuba le week-end dernier, évoquant « quelque chose de très spectaculaire et positif » dans le pays « d'ici deux ans », alimentent depuis les spéculations sur une éventuelle intervention militaire américaine.",
+  "categorie": "international",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261223-les-ambigu%C3%AFt%C3%A9s-de-donald-trump-sur-cuba-attisent-la-d%C3%A9sinformation",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T06:00+00:00",
+  "image": "https://s.rfi.fr/media/display/a594be28-fe24-11f1-b70d-b345180e84f4/w:1280/p:16x9/UNE-BIS-CUBA.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/idees/article/2026/12/23/cuba-donald-trump-continue-de-caresser-l-idee-de-reussir-la-ou-ses-predecesseurs-se-sont-casse-les-dents_6824852_3232.html"
+   }
+  ],
+  "importance": 5.7,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-23-les-sangliers-proliferent-et-ravagent-les",
+  "titre": "Les sangliers prolifèrent et ravagent les cultures, semant la discorde entre agriculteurs et chasseurs",
+  "resume": "Au sortir d’un été trop sec et trop chaud pour leurs exploitations, les agriculteurs font face depuis l’automne aux dégâts des sangliers sur leurs parcelles.",
+  "categorie": "environnement",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/planete/article/2026/12/23/les-sangliers-proliferent-et-ravagent-les-cultures-semant-la-discorde-entre-agriculteurs-et-chasseurs_6824838_3244.html",
+  "date": "2026-12-23",
+  "heure": "2026-12-23T05:00+00:00",
+  "image": "https://img.lemde.fr/2026/12/22/148/0/5938/2969/644/322/60/0/47de06c_upload-1-coy6u5cqnh4m-maxnewsspecialtwo822264.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.7,
+  "ajoutePar": "robot"
+ },
+ {
   "id": "m-2026-12-22-coquilles-saint-jacques-poissons-crustaces-a",
   "titre": "Coquilles Saint-Jacques, poissons, crustacés… À Boulogne-sur-Mer, la criée tourne à plein régime avant les fêtes",
   "resume": "Si vous avez prévu de manger des produits de la mer au réveillon, votre repas se joue en partie dans le premier port de pêche français, à Boulogne-sur-Mer, avant le lever du jour. Des tonnes de poissons sont vendues aux enchères.",
@@ -89,6 +518,21 @@
    }
   ],
   "importance": 19.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-22-le-directeur-general-de-reporters-sans",
+  "titre": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
+  "resume": "Le dirigeant de l'ONG de défense de la liberté de la presse s'alarme mardi des nombreux messages hostiles aux journalistes publiés par le candidat à la présidentielle de La France insoumise.",
+  "categorie": "france",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-22",
+  "heure": "2026-12-22T21:00+00:00",
+  "image": "https://www.franceinfo.fr/pictures/rPrJzNsB6HHGYF_inOxRlDsS8Cw/0x0:1200x675/1500x843/2026/12/22/6b2ae4d80e019457270680.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.9,
   "ajoutePar": "robot"
  },
  {
@@ -3298,461 +3742,6 @@
   "date": "2026-12-20",
   "heure": "2026-12-20T13:00+00:00",
   "image": "https://img.20mn.fr/qu3FMeDLQSW605b_es7j-yk/1444x920_usage-editorial-uniquement-interdit-d-utiliser-des-fichiers-audio-video-donnees-listes-de-matches-logos-de-club-ligue-ou-services-en-direct-non-autorises-l-utilisation-en-ligne-pendant-le-match-est-limitee-a-120-images-pas-d-emulation-video-aucune-utilisation-dans-les-paris-les-jeux-ou-les-publications-concernant-un-seul-club-ligue-joueur-credit-obligatoire-photo-de-bagu-blanco-pressinphoto-shutterstock-16857294ej-l-arbitre-stephanie-frappart-lors-du-match-retour-de-l-uefa-women-s-champions-league-demi-finales-entre-le-fc-barcelone-et-le-bayern-munich-a-joue-au-stade-spotify-camp-nou-le-3-mai-2026-a-barcelone-en-espagne-photo-de-bagu-blanco-pressinphoto-fc-barcelone-v-bayern-munich-ligue-des-champions-feminine-de-l-uefa-football-spotify-camp-nou-barcelone-espagne-03-mai-2026-shutterstock-editorial-barcav-bayern-16857294ej-usage-editorial-uniquement-aucune-utilisation-avec-des-donnees-audio-video-donnees-listes-de-matches-logos-de-club-ligue-ou-services-en-direct-non-autorises-l-utilisation-en-ligne-pendant-le-match-est-limitee-a-120-images-pas-d-emulation-video-a-ne-pas-utiliser-dans-les-paris-les-jeux-ou-les-publications-sur-un-seul-club-ligue-joueur-2605041850",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-manifestations-la-crs-8-specialisee-dans",
-  "titre": "Manifestations : la CRS 8, spécialisée dans les violences urbaines, déployée à Paris",
-  "resume": "Face aux appels aux pillages sur les réseaux sociaux, la préfecture de police déploie la CRS 8 à Paris ce dimanche, notamment aux Halles, au lendemain d’une mobilisation tendue",
-  "categorie": "france",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/faits_divers/4271171-20261220-manifestations-crs-8-specialisee-violences-urbaines-deployee-paris?at_medium=display&at_campaign=149",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T12:46+00:00",
-  "image": "https://img.20mn.fr/5YggjvrkSjOQ0muBEgR8KSk/1444x920_des-manifestations-non-autorisees-de-grande-envergure-ont-ete-signalees-autour-de-chatelet-les-halles-du-marais-et-du-quartier-des-grands-magasins-a-paris-en-france-une-presence-policiere-importante-a-ete-observee-notamment-de-nombreuses-unites-de-police-anti-emeute-du-crs-des-patrouilles-de-police-mobiles-et-des-unites-canines-specialisees-les-forces-de-police-ont-ete-deployees-dans-les-zones-touchees-et-des-unites-de-manipulation-de-chiens-ont-egalement-participe-a-l-intervention-paris-france-19-12-2026-abadluis-sipa-02027-credit-luis-abad-sipa-2612200902",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/societe/manifestations/la-crs-8-specialisee-dans-les-violences-urbaines-deployee-a-paris-au-lendemain-de-la-mobilisation-sociale_8337522.html#xtor=RSS-3-[lestitres]"
-   },
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/politique/article/2026/12/20/manifestations-du-19-decembre-l-unite-crs-8-specialisee-dans-les-violences-urbaines-deployee-a-paris-dimanche_6823747_823448.html"
-   }
-  ],
-  "importance": 9.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-manifestations-les-commercants-ont-perdu-40",
-  "titre": "Manifestations : Les commerçants ont perdu 40 % de chiffre d’affaires samedi par rapport à l’an dernier",
-  "resume": "À quelques jours de Noël, le dernier week-end d’achats a été lourdement pénalisé par les débordements et les fermetures anticipées dans plusieurs centres-villes, de Marseille à Bordeaux, selon un premier bilan de CCI France",
-  "categorie": "france",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/societe/4271168-20261220-manifestations-commercants-perdu-40-chiffre-affaires-samedi-rapport-an-dernier?at_medium=display&at_campaign=149",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T12:10+00:00",
-  "image": "https://img.20mn.fr/58lCdmx1SpK8ZT3LMnrUYSk/1444x920_19-decembre-2026-paris-manifestations-contre-la-vie-chere-et-a-la-suite-du-mouvement-de-protestation-des-lyceens-a-paris-depuis-plusieurs-semaines-les-citoyens-appelaient-la-population-a-se-rassembler-a-paris-et-dans-d-autres-grandes-villes-francaises-pour-des-manifestations-spontanees-hors-des-itineraires-habituels-appelant-les-manifestants-a-converger-vers-l-assemblee-nationale-de-nombreux-corteges-de-plusieurs-centaines-de-manifestants-ont-defile-dans-les-rues-de-paris-erigeant-des-barricades-faites-de-poubelles-et-de-velos-ces-corteges-etaient-regulierement-disperses-avec-quelques-arrestations-effectuees-par-les-forces-de-l-ordre-qui-avaient-mobilise-plus-de-80-000-agents-a-travers-la-france-pour-la-journee-19-decembre-2026-paris-mobilisations-contre-la-vie-chere-et-suite-au-mouvement-de-protestation-des-lyceens-a-paris-plusieurs-appels-citoyens-ont-ete-lances-depuis-plusieurs-semaines-pour-se-rassembler-dans-paris-et-d-autres-grandes-villes-de-france-pour-des-manifestations-sauvages-hors-des-parcours-habituels-et-appelant-a-converger-vers-l-assemblee-nationale-de-nombreux-corteges-de-plusieurs-centaines-de-manifestants-ont-marche-dans-les-ruelles-de-paris-montant-des-barricades-de-poubelles-et-de-velos-ces-corteges-sont-regulierement-disperses-avec-quelques-interpellations-par-les-forces-de-l-ordre-qui-etaient-plus-de-80-000-mobilises-en-france-a-cette-occasion-arnaud-cesar-vilette-sipa-press-vilette-arnaud-a3296-credit-arnaud-cesar-vilette-sipa-2612201147",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html"
-   }
-  ],
-  "importance": 7.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-jordanie-l-execution-de-neuf-condamnes",
-  "titre": "Jordanie: l'exécution de neuf condamnés à mort signe la fin d'un moratoire de neuf ans",
-  "resume": "La Jordanie a exécuté, dimanche 20 décembre, neuf personnes condamnées à mort pour « terrorisme », a annoncé le gouvernement. Il s’agit de la plus importante vague d'exécutions dans le royaume depuis près de dix ans.",
-  "categorie": "international",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/moyen-orient/20261220-jordanie-l-ex%C3%A9cution-de-neuf-condamn%C3%A9s-%C3%A0-mort-signe-la-fin-d-un-moratoire-de-neuf-ans",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T11:31+00:00",
-  "image": "https://s.rfi.fr/media/display/bd4c4c0c-fdc3-11ee-ad02-005056bfb2b6/w:1280/p:16x9/GettyImages-955372456.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/international/article/2026/12/20/l-ue-deplore-les-executions-par-la-jordanie-de-neuf-condamnes-a-mort-pour-terrorisme-et-reclame-un-moratoire_6823714_3211.html"
-   }
-  ],
-  "importance": 5.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-stade-toulousain-il-etait-en-danger",
-  "titre": "Stade Toulousain : « Il était en danger »… Inquiétude sur l’avenir de Barassi après une nouvelle commotion cérébrale",
-  "resume": "Le centre du Stade Toulousain a été victime d’un nouveau choc à la tête lors du match face au Stade Français, samedi",
-  "categorie": "sport",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/sport/rugby/top_14/4271161-20261220-stade-toulousain-danger-inquietude-avenir-barassi-apres-nouvelle-commotion-cerebrale?at_medium=display&at_campaign=149",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T10:55+00:00",
-  "image": "https://img.20mn.fr/dw3p0PhdReOrM9Rrvg6_gik/1444x920_l-irlande-sort-credit-obligatoire-photo-de-steve-haag-sports-inpho-shutterstock-17481921bi-10bet-lions-contre-stade-toulousain-pierre-louis-barassi-du-stade-toulousain-fait-un-point-deuxieme-journee-de-l-investec-champions-cup-10bet-ellis-park-johannesburg-afrique-du-sud-12-decembre-2026-shutterstock-editorial-investec-champions-cup-round-17481921bi-ireland-out-2612121612",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-en-israel-une-manifestation-pro-netanyahu",
-  "titre": "En Israël, une manifestation pro-Netanyahu dégénère à Tel-Aviv",
-  "resume": "La tension est montée samedi soir à Tel-Aviv en marge d’une manifestation de soutien à Benjamin Netanyahu. Des affrontements ont opposé les forces de l’ordre à plusieurs centaines d’émeutiers, faisant 29 policiers blessés et conduisant à plus de 20 interpellations.",
-  "categorie": "international",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-en-isra%C3%ABl-une-manifestation-pro-netanyahu-d%C3%A9g%C3%A9n%C3%A8re-%C3%A0-tel-aviv",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T10:50+00:00",
-  "image": "https://s.france24.com/media/display/3003398c-fc62-11f1-b3db-c96e65c7c051/w:1024/p:16x9/FR-20261220-110200-110315-CS.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-en-israel-29-policiers-blesses_8337204.html#xtor=RSS-3-[lestitres]"
-   },
-   {
-    "source": "RFI",
-    "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot"
-   },
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html"
-   }
-  ],
-  "importance": 14.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-etats-unis-j-d-vance-interrompu",
-  "titre": "États-Unis: J.D. Vance interrompu et hué lors d'un meeting de Turning Point USA en Arizona",
-  "resume": "Le vice-président américain J.D. Vance a été interrompu et hué samedi lors d'un discours à Phoenix dans l'Arizona, alors qu'il exposait sa vision politique pour le Parti républicain, qui peine à se remettre de sa défaite aux élections de mi-mandat en novembre.",
-  "categorie": "international",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-j-d-vance-interrompu-et-hu%C3%A9-lors-d-un-meeting-de-turning-point-usa-en-arizona",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T10:49+00:00",
-  "image": "https://s.rfi.fr/media/display/8945011a-fc62-11f1-ad01-93f4f5b28d02/w:1280/p:16x9/AP26353732886380.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/monde/usa/le-vice-president-americain-jd-vance-interrompu-et-hue-lors-d-un-discours-en-arizona_8337360.html#xtor=RSS-3-[lestitres]"
-   }
-  ],
-  "importance": 6.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-plus-de-120-migrants-decouverts-sur",
-  "titre": "Plus de 120 migrants découverts sur une île inhabitée en Thaïlande",
-  "resume": "Plus de 120 migrants originaires du Bangladesh et de Birmanie, dont des membres de la minorité rohingya, ont été découverts ce week-end sur une île au large de Krabi, dans le sud de la Thaïlande.",
-  "categorie": "international",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/asie-pacifique/20261220-plus-de-120-migrants-decouverts-sur-ile-inhabitee-en-thailande",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T10:46+00:00",
-  "image": "https://s.france24.com/media/display/7a43afb0-fc74-11f1-8faa-93f4f5b28d02/w:1024/p:16x9/AFP-20261220-E3332J4-v1-HighRes-ThailandMyanmarBangladeshMigrationTrafficking.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/international/article/2026/12/20/thailande-plus-de-120-personnes-originaires-du-bangladesh-et-de-birmanie-decouvertes-sur-une-ile-une-enquete-pour-traite-d-etres-humains-ouverte_6823733_3210.html"
-   },
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/monde/asie/plus-de-120-migrants-decouverts-sur-une-ile-inhabitee-de-thailande-une-enquete-ouverte-pour-traite-d-etres-humains_8337447.html#xtor=RSS-3-%5Bmonde%5D"
-   }
-  ],
-  "importance": 9.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-on-se-voit-trop-peu-pour",
-  "titre": "\"On se voit trop peu pour se prendre la tête\" : à l'approche de la présidentielle, ces Français ont décidé de ne pas parler politique à Noël",
-  "resume": "Par crainte de mettre en lumière des fractures familiales, Simon, Marie-Dominique ou Pascal comptent boycotter les sujets politiques lors des fêtes de fin d'année. Un choix qui offre des moments apaisés, mais empêche aussi de se relâcher entièrement, témoignent-ils.",
-  "categorie": "france",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/decouverte/noel/temoignages-on-se-voit-trop-peu-pour-se-prendre-la-tete-a-l-approche-de-la-presidentielle-ces-francais-ont-decide-de-ne-pas-parler-politique-a-noel_8321700.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T10:29+00:00",
-  "image": "https://www.franceinfo.fr/pictures/b9-GjAMslg2-zf55YI7a8w9M-cE/0x580:5568x3712/1500x843/2026/12/09/6b1976a561c34107295414.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-avec-eisenkot-israel-peut-il-renouer",
-  "titre": "Avec Eisenkot, Israël peut-il renouer durablement avec l’Europe ?",
-  "resume": "Le chef de la diplomatie française Jean-Noël Barrot est en visite en Israël, une semaine et demie après l’investiture du nouveau gouvernement.",
-  "categorie": "france",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-avec-eisenkot-isra%C3%ABl-peut-il-renouer-durablement-avec-l-europe",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T10:19+00:00",
-  "image": "https://s.france24.com/media/display/5427a22a-fc5e-11f1-845a-216aed18483f/w:1024/p:16x9/2026-12-20T100618Z-635593890-RC2LBPAOEULI-RTRMADP-3-ISRAEL-FRANCE-FM-YAD-VASHEM.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-presidentielle-2027-le-banquier-d-affaires",
-  "titre": "Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une \"coalition\" autour de Jean-Luc Mélenchon",
-  "resume": "Matthieu Pigasse a ainsi annoncé avoir renoncé à se présenter personnellement à la présidentielle.",
-  "categorie": "france",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T10:09+00:00",
-  "image": "https://www.franceinfo.fr/pictures/-F2_DCfdJ8XoI27PPrPNn9R6Xq8/0x126:5000x2939/1500x843/2026/12/20/6b27a7e0b6c85273384356.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/politique/4271148-20261220-presidentielle-2027-pleine-campagne-critiques-fusent-entre-lisnard-bayrou?at_medium=display&at_campaign=149"
-   },
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html"
-   }
-  ],
-  "importance": 15.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-a-beyrouth-le-hezbollah-organise-une",
-  "titre": "À Beyrouth, le Hezbollah organise une démonstration de force",
-  "resume": "Le Hezbollah organise une importante mobilisation à Beyrouth sur fond de bras de fer avec le gouvernement libanais, qui entend avancer sur le désarmement du mouvement.",
-  "categorie": "international",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-beyrouth-le-hezbollah-affiche-sa-force-face-au-projet-de-d%C3%A9sarmement",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T10:09+00:00",
-  "image": "https://s.france24.com/media/display/a5565b38-fc5d-11f1-ae70-b345180e84f4/w:1024/p:16x9/AP26354361383899.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/international/article/2026/12/20/liban-le-hezbollah-organise-un-grand-rassemblement-populaire-pres-du-siege-du-gouvernement-a-beyrouth_6823734_3210.html"
-   }
-  ],
-  "importance": 7.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-la-vague-de-deremboursement-de-lassurance",
-  "titre": "La vague de déremboursement de l’Assurance maladie à partir de ce 1er janvier est bien prescrite",
-  "resume": "Le gouvernement a baissé les taux de remboursements des médicaments dont l’efficacité est jugée faible ou modérée, mais aussi des soins dentaires et trajets en transports sanitaires, rapporte BFM Business",
-  "categorie": "sante",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/economie/4271155-20261220-vague-deremboursement-assurance-maladie-partir-1er-janvier-bien-prescrite?at_medium=display&at_campaign=149",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T09:46+00:00",
-  "image": "https://img.20mn.fr/c4PcfpMtSFGvpBZeqFwfyyk/1444x920_croix-verte-allumee-d-une-enseigne-de-pharmacie-le-mans-sarthe-france-07-decembre-2016-gilemichel-09580516-credit-gile-michel-sipa-1803261010",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.2,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-le-joueur-du-stade-francais-tanginoa",
-  "titre": "Le joueur du Stade français Tanginoa Halaifonua touché aux cervicales lors du choc face à Toulouse et \"parti directement en chirurgie\"",
-  "resume": "Le troisième ligne tongien a été touché dans un ruck et est resté de longues minutes sans bouger sur la pelouse, samedi soir.",
-  "categorie": "sport",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/sports/rugby/stade-francais/le-joueur-du-stade-francais-tanginoa-halaifonua-touche-aux-cervicales-lors-du-choc-face-a-toulouse-et-parti-directement-en-chirurgie_8337354.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T09:44+00:00",
-  "image": "https://www.franceinfo.fr/pictures/76Zl7IkwZ745TMig4g4aiKAmCHI/0x0:4125x2320/1500x843/2026/12/20/6b27a1ce4e3cf125521415.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-la-chaise-gaming-fete-ses-20",
-  "titre": "La « chaise gaming » fête ses 20 ans : comment cet objet est passé de la course automobile à Twitch",
-  "resume": "La première « chaise gaming » a été commercialisée en 2006. Cet accessoire indissociable de l’e-sport et du streaming a été, à l’origine, conçu par un fabricant de fauteuils de voitures de course.",
-  "categorie": "techno",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/pixels/article/2026/12/20/la-chaise-gaming-fete-ses-20-ans-comment-cet-objet-est-passe-de-la-course-automobile-a-twitch_6823726_4408996.html",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T09:00+00:00",
-  "image": "https://img.lemde.fr/2026/12/15/405/0/5080/2540/644/322/60/0/467bba0_upload-1-ctttxpts4jwl-2015-08-05t120000z-1099297353-lr2eb850x5waq-rtrmadp-3-germany-gaming.JPG",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-de-heated-rivalry-a-off-campus",
-  "titre": "De « Heated Rivalry » à « Off Campus », comment les séries romantiques ont façonné nos playlists en 2026",
-  "resume": "Wolf Parade, The Beaches, Baxter Dury… En 2026, les séries romantiques ont permis à des artistes de la scène indépendante de conquérir de nouveaux publics, faisant parfois exploser les écoutes de morceaux sortis plusieurs années auparavant",
-  "categorie": "culture",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/arts-stars/serie/4270776-20261220-heated-rivalry-off-campus-comment-series-romantiques-faconne-playlists-2026?at_medium=display&at_campaign=149",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T08:47+00:00",
-  "image": "https://img.20mn.fr/zp-mufefRmOSsBbg85AIEyk/1444x920_heated-rivalry-est-l-un-des-phenomenes-de-l-annee-grace-a-la-serie-les-ecoutes-du-titre-all-the-things-she-said-ont-grimpe",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-tout-est-plus-cher-il-faut",
-  "titre": "\"Tout est plus cher, il faut être malin\" : pour les fêtes, les chefs cherchent des solutions pour proposer des menus abordables",
-  "resume": "Saumon, foie gras, volaille… À quelques jours de Noël, les restaurateurs cherchent les bons compromis pour proposer des menus de fête sans faire exploser les prix.",
-  "categorie": "economie",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/reportage-tout-est-plus-cher-il-faut-etre-malin-pour-les-fetes-les-chefs-cherchent-des-solutions-pour-proposer-des-menus-abordables_8336760.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T08:40+00:00",
-  "image": "https://www.franceinfo.fr/pictures/ZC0_z0m6IzpYY_E-RH_7Su7myc0/0x178:5568x3310/1500x843/2026/12/19/6b26c51b4cabb321860785.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-i-play-rocky-dans-les-coulisses",
-  "titre": "\"I Play Rocky\" : dans les coulisses du premier film de Sylvester Stallone incarné par un Anthony Ippolito plus vrai que nature",
-  "resume": "L'acteur Anthony Ippolito, qui crève l'écran dans l'excellent biopic de Peter Farrelly, rencontre ici l'un de ces rôles qui définissent une carrière.",
-  "categorie": "culture",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/i-play-rocky-dans-les-coulisses-du-premier-film-de-sylvester-stallone-incarne-par-un-anthony-ippolito-plus-vrai-que-nature_8319006.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T08:37+00:00",
-  "image": "https://www.franceinfo.fr/pictures/V1uENmLbB3X5TfiwP6R3KzFYZfk/0x0:1600x900/1500x843/2026/12/16/6b22cb00e3cac055524101.jpeg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-faut-il-sinquieter-de-la-hausse",
-  "titre": "Faut-il s’inquiéter de la hausse du taux d’alcool du champagne ?",
-  "resume": "Face aux canicules, les champagnes, comme les vins tranquilles, n’échappent pas à une montée en alcool. Si elle ne sera pas ressentie cette année, l’appellation se prépare à y faire face, en dégainant travail à l’assemblage et nouveaux cépages",
-  "categorie": "environnement",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/societe/4270375-20261220-faut-inquieter-hausse-taux-alcool-champagne?at_medium=display&at_campaign=149",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T08:37+00:00",
-  "image": "https://img.20mn.fr/uNfh_hDSRUWwzFrVKv1GPik/1444x920_des-verres-remplis-de-champagne-elegamment-disposes-sur-une-table-lors-d-une-reception-de-mariage-a-malaga-en-espagne-capturent-la-celebration-et-l-elegance-dans-une-atmosphere-festive-vw-pics-10892-credit-felipe-rodriguez-vw-pics-sipa-2412111235",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-liran-interdit-gta-vi-en-raison",
-  "titre": "L’Iran interdit « GTA VI » en raison de scènes de nudité, de consommation de drogues et d’activités criminelles",
-  "resume": "Faire respecter cette interdiction pourrait toutefois se révéler difficile, car le jeu, qui a connu un succès planétaire depuis sa sortie, en novembre, est disponible en version numérique sur les boutiques en ligne des consoles.",
-  "categorie": "international",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/pixels/article/2026/12/20/l-iran-interdit-gta-vi-au-motif-des-scenes-de-nudite-de-consommation-de-drogues-et-d-activites-criminelles_6823721_4408996.html",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T08:27+00:00",
-  "image": "https://img.lemde.fr/2026/11/13/106/0/3379/1689/644/322/60/0/9b4352d_upload-1-d1ijzskuzxby-capture-d-ecran-79.png",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/culture/jeux-video/gta-vi/l-iran-interdit-gta-vi-au-motif-de-sa-violence-et-de-scenes-de-nudite_8337192.html#xtor=RSS-3-[lestitres]"
-   }
-  ],
-  "importance": 7.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-a-la-une-la-guerre-en",
-  "titre": "À la Une: la guerre en Ukraine responsable d'un désastre écologique",
-  "resume": "",
-  "categorie": "environnement",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-des-hebdomadaires-fran%C3%A7ais/20261220-%C3%A0-la-une-la-guerre-en-ukraine-responsable-d-un-d%C3%A9sastre-%C3%A9cologique",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T08:25+00:00",
-  "image": "https://s.rfi.fr/media/display/bd23ab04-fc4d-11f1-adb5-b345180e84f4/w:1280/p:16x9/Colonie-de-Sterne-caugek-Thalasseus-sandvicensis-dans-le-Parc-national-des-limans-de-Touzly-en-Ukraine.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-en-images-harry-potter-des-films",
-  "titre": "En images. « Harry Potter » : Des films à la série, comment les personnages cultes de la saga changent de visage ?",
-  "resume": "Vingt-cinq ans après la sortie du premier film, une nouvelle génération de comédiens s’apprête à investir Poudlard sur HBO Max à partir du 25 décembre. De Harry Potter à Dumbledore, découvrez en images les nouveaux visages de la saga",
-  "categorie": "culture",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/serie/diaporama-4269216-images-harry-potter-films-serie-comment-personnages-cultes-saga-changent-visage?at_medium=display&at_campaign=149",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T08:02+00:00",
-  "image": "https://img.20mn.fr/oSXNu6xITK6dgErLSi4f8yk/1444x920_hermione-granger-harry-potter-et-ron-weasley-2026",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 0.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-100-defis-pour-devenir-journaliste-de",
-  "titre": "100 défis pour devenir journaliste de sport",
-  "resume": "Une jeune Française est en train de gagner des milliers d’abonnés sur Instagram et sur TikTok. Elle s’appelle Ismahane et elle veut devenir journaliste de sport. Pour réaliser son rêve, elle s'est lancé 100 défis !",
-  "categorie": "economie",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/replay-radio/l-il-de-julie/100-defis-pour-devenir-journaliste-de-sport_8294288.html#xtor=RSS-3-%5Beconomie%5D",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T08:00+00:00",
-  "image": "https://www.franceinfo.fr/pictures/CoaibWcMY4w2Ba6cOFcQ8LNfaPs/0x63:1306x798/1500x843/2026/12/17/6b23c3becc5fb382652275.png",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 1.2,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-deux-livres-reviennent-sur-le-destin",
-  "titre": "Deux livres reviennent sur le destin tragique de Corinne Luchaire, actrice et fille du journaliste collaborationniste Jean Luchaire",
-  "resume": "Cédric Meletta, déjà auteur d’une enquête sur son père, et Alexandre Révérend développent leurs vues sur un personnage dont la faculté de fascination n’est pas nouvelle mais semble inépuisable.",
-  "categorie": "culture",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/livres/article/2026/12/20/deux-livres-reviennent-sur-le-destin-tragique-de-corinne-luchaire-actrice-et-fille-du-journaliste-collaborationniste-jean-luchaire_6823719_3260.html",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T08:00+00:00",
-  "image": "https://img.lemde.fr/2026/12/15/975/0/4623/2311/644/322/60/0/0356303_upload-1-nf1rzs7wcn3s-gettyimages-2267543012.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-en-instrumentalisant-la-peur-dune-crise",
-  "titre": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
-  "resume": "Trente-deux économistes, parmi lesquels Thomas Lagoarde-Ségot, Léo Malherbe et Alban Mathieu, expliquent, dans une tribune au « Monde », que l’endettement de la France doit moins nous inquiéter que la crainte irrationnelle qu’il suscite.",
-  "categorie": "economie",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T08:00+00:00",
-  "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/d497850_upload-1-sbcpijke3lbh-frame-1384.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-un-jour-une-visite-special-bac",
-  "titre": "Un jour, une visite spécial bac : la Cité de l’économie, sa salle des coffres et ses jeux interactifs",
-  "resume": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocus sur blocus, pas facile de garder les ados motivés.",
-  "categorie": "economie",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/intimites/article/2026/12/20/un-jour-une-visite-special-bac-la-cite-de-l-economie-sa-salle-des-coffres-et-ses-jeux-interactifs_6823718_6190330.html",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T08:00+00:00",
-  "image": "https://img.lemde.fr/2026/12/01/489/0/5867/2933/644/322/60/0/3baccc4_upload-1-t8wywqz8n6yh-1586-natacha-gonzalez.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-20-maladies-intestinales-cest-tres-encourageant-ce",
-  "titre": "Maladies intestinales : « C’est très encourageant »… Ce que l’on sait sur ce nouveau médicament prometteur",
-  "resume": "Une nouvelle molécule - nommée obefazimod - a obtenu de très bons résultats contre la rectocolite hémorragique chronique (RCH) lors d’essais cliniques ; elle devrait bientôt être mise sur le marché",
-  "categorie": "sante",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/sante/4270879-20261220-maladies-intestinales-tres-encourageant-sait-nouveau-medicament-prometteur?at_medium=display&at_campaign=149",
-  "date": "2026-12-20",
-  "heure": "2026-12-20T07:47+00:00",
-  "image": "https://img.20mn.fr/gRI-ifHgRQOxC1gO4sCxyyk/1444x920_le-medicament-obefazimod-devrait-etre-mis-sur-le-marche-francais-d-ici-deux-ans",
   "icone": "https://www.20minutes.fr/favicons/favicon.ico",
   "aussi": [],
   "importance": 2.4,
