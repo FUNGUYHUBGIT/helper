@@ -1,5 +1,445 @@
 [
  {
+  "id": "m-2026-12-24-ce-serait-beaucoup-mieux-avec-50",
+  "titre": "\"Ce serait beaucoup mieux avec 50 000 euros de budget en plus pour la commune\" : des maires refusent la prime que leur verse l'État",
+  "resume": "Les maires viennent de recevoir une prime 554 euros brut versée par l'État, pour payer certaines missions régaliennes, notamment l'état-civil. Une générosité qui ne fait pas l'unanimité parmi les élus, au point que certains ont fait le choix d'y renoncer.",
+  "categorie": "france",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/politique/ce-serait-beaucoup-mieux-avec-50-000-euros-de-budget-en-plus-pour-la-commune-des-maires-refusent-la-prime-que-leur-verse-l-etat_8342783.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T12:05+00:00",
+  "image": "https://www.franceinfo.fr/pictures/YOMfxnK1FPp1FpZFprZhResO-Jk/0x221:4252x2613/1500x843/2026/12/24/6b2d02736380a450373524.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-infox-et-complotisme-autour-de-trois",
+  "titre": "Infox et complotisme autour de trois cas de virus MERS-Cov en Chine",
+  "resume": "L'annonce la semaine passée par Pékin de la détection de trois cas, dont un mortel, de syndrome respiratoire du Moyen-Orient (MERS-CoV) suscite de nombreuses réactions parmi les internautes.",
+  "categorie": "sante",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-infox-et-complotisme-autour-de-trois-cas-de-virus-mers-cov-en-chine",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T12:05+00:00",
+  "image": "https://s.rfi.fr/media/display/32cae160-ff7d-11f1-b1ad-b345180e84f4/w:1280/p:16x9/CHINE-1.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 2.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-serbie-les-habitants-de-baric-s",
+  "titre": "Serbie: les habitants de Barić s'organisent pour reconstruire après l'explosion dévastatrice",
+  "resume": "Retour dans cette petite ville en Serbie, Baric à 30 km de Belgrade, où il y a 10 jours a explosé une usine de fabrication d'explosifs. Bilan : 20 morts et plus de 1 800 blessés, mais aussi plus de 2 000 habitations endommagées.",
+  "categorie": "international",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/europe/20261224-serbie-les-habitants-de-bari%C4%87-s-organisent-pour-reconstruire-apr%C3%A8s-l-explosion-d%C3%A9vastatrice",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T11:58+00:00",
+  "image": "https://s.rfi.fr/media/display/4375040c-ff85-11f1-b371-b345180e84f4/w:1280/p:16x9/AP26350450120343.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/explosion-en-serbie-la-russie-a-la-man-uvre_8342480.html#xtor=RSS-3-%5Bmonde%5D"
+   }
+  ],
+  "importance": 6.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-les-avions-les-plus-bruyants-seront",
+  "titre": "Les avions les plus bruyants seront progressivement interdits à l'aéroport Paris-Charles-de-Gaulle d'ici 2033",
+  "resume": "Des dérogations demeurent possibles, notamment pour les vols sanitaires ou humanitaires, les situations d'urgence et les impératifs de sécurité aérienne.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/economie/transports/les-avions-les-plus-bruyants-seront-progressivement-interdits-a-l-aeroport-paris-charles-de-gaulle-d-ici-2033_8342837.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T11:50+00:00",
+  "image": "https://www.franceinfo.fr/pictures/BwBQNgF3NvpaTXH0bqyouMpk4Ug/0x323:5514x3425/1500x843/2026/12/24/6b2d069e7f9c1045612078.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-le-chef-des-droits-de-l",
+  "titre": "Le chef des droits de l'Homme de l'ONU \"consterné\" par le plan américain d'expulsion de réfugiés somaliens",
+  "resume": "Ce plan vise à expulser les réfugiés somaliens qui n'ont pas obtenu le statut de résident permanent aux Etats-Unis.",
+  "categorie": "international",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/monde/usa/le-chef-des-droits-de-l-homme-de-l-onu-consterne-par-le-plan-americain-d-expulsion-de-refugies-somaliens_8342822.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T11:41+00:00",
+  "image": "https://www.franceinfo.fr/pictures/VHMj7TMW1iVylZ0sKOfBFyBzQ0Q/0x460:5000x3272/1500x843/2026/12/24/6b2d0317a96b9265476994.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html"
+   }
+  ],
+  "importance": 6.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-a-cause-d-une-greve-a",
+  "titre": "À cause d'une grève à l'Opéra de Paris, les représentations des 24 et 25 décembre annulées",
+  "resume": "Depuis fin novembre, une partie du personnel de l'Opéra de Paris est en grève, notamment pour des revendications salariales. La direction annonce l'annulation de quatre représentations prévues jeudi et vendredi.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/economie/greve/a-cause-d-une-greve-a-l-opera-de-paris-les-representations-des-24-et-25-decembre-annulees_8342819.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T11:38+00:00",
+  "image": "https://www.franceinfo.fr/pictures/O2d9P0GtKRe9UAKutuX9Thgj2dg/0x192:6000x3567/1500x843/2026/12/24/6b2d02f76e579885961627.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-economie-francaise-pourquoi-l-annee-2026",
+  "titre": "Économie française: pourquoi l'année 2026 a été si difficile",
+  "resume": "Croissance en berne, flambée des prix de l'énergie, retour de l'inflation et tensions sur la dette publique : l'année 2026 aura été particulièrement éprouvante pour l'économie française.",
+  "categorie": "economie",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261224-economie-francaise-pourquoi-annee-2026-difficile",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T11:38+00:00",
+  "image": "https://s.rfi.fr/media/display/f4ddd570-16e9-11ea-80dd-005056bf7c53/w:1280/p:16x9/2016-11-29t120326z_776625444_rc1939cdaed0_rtrmadp_3_britain-eu-france-banks.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 2.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-un-arrete-prefectoral-permet-de-relancer",
+  "titre": "Un arrêté préfectoral permet de relancer le fonctionnement de la bassine agricole de Sainte-Soline",
+  "resume": "La bassine pourra de nouveau être remplie, suite un arrêté pris par la préfecture des Deux-Sèvres mercredi, qui assure que des mesures ont été prises pour éviter des impacts sur les espèces protégées.",
+  "categorie": "environnement",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/environnement/transition-ecologique-de-l-agriculture/megabassine/megabassine-de-sainte-soline/un-arrete-prefectoral-permet-de-relancer-le-fonctionnement-de-la-bassine-agricole-de-sainte-soline_8342795.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T11:27+00:00",
+  "image": "https://www.franceinfo.fr/pictures/xjIpfgWjqGAr7GAxHjU16_H2D3c/0x0:12183x6852/1500x843/2026/12/24/6b2cff8a999da315552217.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-en-coree-du-sud-bientot-des",
+  "titre": "En Corée du Sud, bientôt des droits d’auteur pour des chansons créées avec l’IA",
+  "resume": "Après plusieurs mois de débats, et le succès d’un titre chanté par un personnage créé par l’IA, la Corée du Sud va passer le cap à partir du 4 janvier.",
+  "categorie": "international",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/international/article/2026/12/24/en-coree-du-sud-bientot-des-droits-d-auteur-pour-des-chansons-creees-avec-l-ia_6825077_3210.html",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T11:26+00:00",
+  "image": "https://img.lemde.fr/2026/12/12/181/0/4264/2132/644/322/60/0/b1acf8e_ftp-1-qr3bh7ummo3m-5a921ef50acd4be09a16545b538902bb-0-8da0d6458f514fa2b0e78d9c6b6ec517.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-nous-sommes-ouverts-a-cette-idee",
+  "titre": "« Nous sommes ouverts à cette idée »… Lily Collins tease déjà la suite de la série « Emily in Paris »",
+  "resume": "Netflix diffuse ce jeudi ce qui est censé être l’ultime volet de la série « Emily in Paris », à moins que la comédie romantique ait encore quelques dramas à dénouer",
+  "categorie": "culture",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/arts-stars/serie/4271955-20261224-ouverts-idee-lily-collins-tease-deja-suite-serie-emily-in-paris?at_medium=display&at_campaign=149",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T11:16+00:00",
+  "image": "https://img.20mn.fr/pC1LrPZcRRqwzSKTckfm2Sk/1444x920_lucien-laviscount-ashley-park-et-lily-collins-sont-ils-prets-a-rempiler-pour-une-septieme-saison-d-emily-in-paris",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [],
+  "importance": 3.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-il-n-y-a-plus-aucun",
+  "titre": "Il n'y a plus aucun foyer de grippe aviaire en France, mais le risque reste \"élevé\", selon la ministre de l'Agriculture",
+  "resume": "Cette \"avancée\" est le \"fruit d'une mobilisation collective, du déploiement de la vaccination et du haut niveau de biosécurité de nos filières\", salue Annie Genevard.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/il-n-y-a-plus-aucun-foyer-de-grippe-aviaire-en-france-mais-le-risque-reste-eleve-selon-la-ministre-de-l-agriculture_8342711.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T10:40+00:00",
+  "image": "https://www.franceinfo.fr/pictures/tIgD1J8Q6a43I3cb3wgIDXBiZsQ/0x0:4062x2284/1500x843/2026/12/24/6b2cf65c9569c313378464.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-titres-restaurant-la-loi-perennisant-leur",
+  "titre": "Titres-restaurant : la loi pérennisant leur utilisation dans les supermarchés promulguée",
+  "resume": "La loi prévoit aussi l’utilisation de ces titres-restaurant les dimanches et les jours fériés.",
+  "categorie": "economie",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T10:28+00:00",
+  "image": "https://img.lemde.fr/2026/12/08/275/0/5483/2741/644/322/60/0/4770f5c_upload-1-d5cwgkivjayn-20261009ofr2504.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/sante/alimentation/la-loi-perennisant-l-utilisation-des-titres-restaurant-au-supermarche-promulguee_8342576.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "importance": 6.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-avant-la-presidentielle-2027-les-catholiques",
+  "titre": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
+  "resume": "Le dernier Noël du double quinquennat d’Emmanuel Macron intervient dans un moment politique intense chez les catholiques. La liesse autour de la visite en France du pape Léon XIV en septembre a laissé place à un mouvement social et une campagne électorale qui divisent les…",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T10:24+00:00",
+  "image": "https://img.lemde.fr/2026/12/22/135/0/4370/2185/644/322/60/0/ffafe25_upload-1-grdoxwjvuqqz-serprix-hd.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "20 Minutes",
+    "url": "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote?at_medium=display&at_campaign=149"
+   }
+  ],
+  "importance": 6.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-trois-associations-lgbtq-deposent-plainte-contre",
+  "titre": "Trois associations LGBTQ+ déposent plainte contre Cyril Hanouna pour transphobie",
+  "resume": "Mousse, Stop Homophobie et Familles LGBT reprochent à l’animateur d’avoir qualifié de « conneries » les transitions de genre lors de l’émission « Tout beau, tout n9uf », sur W9, cet automne. Elles y voient « une injure publique à raison de l’identité de genre ».",
+  "categorie": "culture",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/societe/article/2026/12/24/trois-associations-lgbtq-deposent-plainte-contre-cyril-hanouna-pour-transphobie_6825066_3224.html",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T10:24+00:00",
+  "image": "https://img.lemde.fr/2026/12/24/404/0/5667/2833/644/322/60/0/b5c1cc6_ftp-1-6gn1fx8z49ib-afp-e3cf2t3.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/culture/tv/cyril-hanouna/trois-associations-lgbt-portent-plainte-contre-cyril-hanouna-pour-transphobie_8342522.html#xtor=RSS-3-%5Bculture%5D"
+   }
+  ],
+  "importance": 5.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-el-nino-un-etat-de-catastrophe",
+  "titre": "El Niño : un état de \"catastrophe climatique\" après inondations et tempête",
+  "resume": "L'épisode El Niño 2026-2027 est officiellement le plus intense jamais observé depuis le début des relevés modernes en 1950, comme annoncé par l'Organisation météorologique mondiale (OMM) début décembre.",
+  "categorie": "environnement",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-el-ni%C3%B1o-un-%C3%A9tat-de-catastrophe-climatique-apr%C3%A8s-inondations-et-temp%C3%AAte",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T09:40+00:00",
+  "image": "https://s.france24.com/media/display/c3a2b528-ff7d-11f1-96ac-dda51d11c6f2/w:1024/p:16x9/2026-12-24T030815Z-989172203-RC2RDPAOXA56-RTRMADP-3-PARAGUAY-WEATHER.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/24/episode-el-nino-on-va-vers-un-etat-de-fusion-permanent-entre-la-crise-climatique-et-toutes-les-autres-crises_6825041_3244.html"
+   }
+  ],
+  "importance": 5.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-en-polynesie-la-depression-zita-saffaiblit",
+  "titre": "En Polynésie, la dépression Zita s’affaiblit avant d’atteindre les îles du Vent, les restrictions maritimes prolongées",
+  "resume": "Rétrogradée de « forte » à « modérée » par Météo-France, jeudi, cette dépression tropicale quitte progressivement le nord-ouest des Tuamotu, mais se dirige vers les îles les plus habitées de la collectivité d’outre-mer.",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/planete/article/2026/12/24/en-polynesie-la-depression-zita-attendue-pour-jeudi-soir-les-restrictions-maritimes-prolongees_6825062_3244.html",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T09:36+00:00",
+  "image": "https://img.lemde.fr/2026/12/24/485/0/8192/4096/644/322/60/0/c0243c7_upload-1-m7inzikbsvsu-afp-20210727-9gk49e-v1-highres-franceoverseaspolynesia.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-les-autorites-russes-rappellent-leur-confiance",
+  "titre": "Les autorités russes rappellent leur \"confiance\" dans le respect de la trêve avec l'Ukraine, qui a commencé cette nuit",
+  "resume": "Après des frappes intenses la nuit précédente, le cessez-le-feu a été respecté dans la nuit de mercredi à jeudi. Mais les Russes profitent de cette accalmie pour rappeler leur hostilité au régime ukrainien.",
+  "categorie": "international",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-autorites-russes-rappellent-leur-confiance-dans-le-respect-de-la-treve-avec-l-ukraine-qui-a-commence-cette-nuit_8342543.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T09:30+00:00",
+  "image": "https://www.franceinfo.fr/pictures/lEJB_AOtf7lvQZ3CpmVtU2Tgtg8/0x399:7663x4709/1500x843/2026/12/24/6b2cd7c00100a065726475.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/international/video/2026/12/24/en-ukraine-les-images-de-la-premiere-nuit-de-treve-respectee-a-l-occasion-des-fetes_6825051_3210.html"
+   }
+  ],
+  "importance": 6.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-le-dernier-noel-d-emmanuel-macron",
+  "titre": "Le dernier Noël d'Emmanuel Macron au fort de Brégançon",
+  "resume": "Après dix ans à la tête de l'Etat, Emmanuel Macron passe son dernier réveillon dans la résidence des présidents, où il prépare aussi ses vœux.",
+  "categorie": "france",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/politique/emmanuel-macron/le-dernier-noel-d-emmanuel-macron-au-fort-de-bregancon_8342606.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T09:22+00:00",
+  "image": "https://www.franceinfo.fr/pictures/Hp82nAAvJ_jHb9G6_PONGeVOR_w/0x377:7259x4461/1500x843/2026/12/24/6b2ce427637ca236841819.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-au-liban-le-hezbollah-annonce-la",
+  "titre": "Au Liban, le Hezbollah annonce la suspension des manifestations pour Noël",
+  "resume": "Le mouvement a toutefois averti que la mobilisation \"reprendra après cette fête\".",
+  "categorie": "international",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-le-hezbollah-annonce-la-suspension-des-manifestations-pour-noel_8342612.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T09:15+00:00",
+  "image": "https://www.franceinfo.fr/pictures/mpsEQbRS2iAvt5ADpV_OaCGn618/0x311:6048x3713/1500x843/2026/12/24/6b2ce01d1ad20343666662.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/24/liban-le-hezbollah-annonce-la-suspension-des-manifestations-pour-noel_6825065_3210.html"
+   }
+  ],
+  "importance": 6.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-eoliennes-et-panneaux-solaires-un-essor",
+  "titre": "Eoliennes et panneaux solaires : un essor inégalement réparti sur le territoire",
+  "resume": "La France compte quelque 10 000 mâts d’éoliennes regroupés dans 2 500 sites, principalement dans les régions Hauts-de-France et Grand-Est.",
+  "categorie": "economie",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/24/eoliennes-et-panneaux-solaires-un-essor-inegalement-reparti-sur-le-territoire_6825060_3234.html",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T09:00+00:00",
+  "image": "https://img.lemde.fr/2026/12/22/150/0/1801/900/644/322/60/0/b032106_upload-1-ev72wbgt463u-media-appel-villes-renouvelables-3x.png",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.3,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-a-gaziantep-dans-le-sud-est",
+  "titre": "À Gaziantep, dans le sud-est de la Turquie, une usine veut révolutionner le recyclage du coton",
+  "resume": "Plus de 12 millions de tonnes de déchets textiles sont générées chaque année dans l'Union européenne. La plupart sont exportés en Afrique ou en Asie, où ils génèrent une pollution importante.",
+  "categorie": "environnement",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261224-%C3%A0-gaziantep-dans-le-sud-est-de-la-turquie-une-usine-veut-r%C3%A9volutionner-le-recyclage-du-coton",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T08:59+00:00",
+  "image": "https://s.rfi.fr/media/display/f5035140-ff73-11f1-9a67-216aed18483f/w:1280/p:16x9/Un-champ-de-coton-dans-la-ville-d-Antalya-en-Turquie-le-27-septembre-2022.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-le-systeme-d-information-de-gestion",
+  "titre": "Le système d'information de gestion des téléphones portables professionnels du ministère de l'Intérieur interrompu après des \"connexions suspectes\"",
+  "resume": "L’Agence nationale de la sécurité des systèmes d’information (Anssi) a alerté de connexions \"suspectes malveillantes\" le ministère de l'Intérieur, qui a décidé jeudi de suspendre son système d'information de gestion des téléphones portables professionnels.",
+  "categorie": "techno",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/internet/securite-sur-internet/le-systeme-d-information-de-gestion-des-telephones-portables-professionnels-du-ministere-de-l-interieur-interrompu-apres-des-connexions-suspectes_8342600.html#xtor=RSS-3-%5Binternet%5D",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T08:58+00:00",
+  "image": "https://www.franceinfo.fr/pictures/BQV-xX2B9COf8-RcUvdC2TncyFQ/0x94:5000x2906/1500x843/2026/12/24/6b2cdde2e12da422989224.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "Numerama",
+    "url": "https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html"
+   }
+  ],
+  "importance": 3.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-pour-passer-a-la-vi-republique",
+  "titre": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume le recours contesté à l’article 11 de la Constitution",
+  "resume": "S’il est élu président, le candidat insoumis envisage de convoquer un référendum via cet article du texte fondamental. Une voie de passage contestée par une large majorité des constitutionnalistes interrogés par « Le Monde », et par le Conseil constitutionnel lui-même.",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T05:30+00:00",
+  "image": "https://img.lemde.fr/2026/12/05/1333/0/8000/4000/644/322/60/0/d34fa85_upload-1-reydj8rpusdm-jmug261205066.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.7,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-les-bonnes-affaires-de-la-famille",
+  "titre": "Les bonnes affaires de la famille Trump, entre mélange des genres et enrichissement personnel",
+  "resume": "Plusieurs enquêtes de la presse américaine racontent, chacune à sa façon, comment la confusion qui règne entre la figure du président et celle du magnat des affaires est savamment entretenue, à son bénéfice et à celui de ses proches.",
+  "categorie": "international",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/24/melange-des-genres-conflit-d-interets-enrichissement-personnel-les-bonnes-affaires-de-la-famille-trump-sous-surveillance-a-la-veille-de-noel_6825043_3234.html",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T05:00+00:00",
+  "image": "https://img.lemde.fr/2026/12/23/936/0/5616/2808/644/322/60/0/4062dd4_ftp-1-242lqcoppcke-2026-12-23t220000z-1922458792-rc2xdpa15anf-rtrmadp-3-usa-trump.JPG",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.7,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-la-premiere-chose-que-jai-voulu",
+  "titre": "« La première chose que j’ai voulu faire, c’est partir en courant. Mais on s’est endettés, on ne peut pas partir. Et puis, qui voudrait d’un jardin pollué ? » : à Toulouse, le plomb empoisonne la vie d’un quartier",
+  "resume": "Pendant soixante ans, une usine toulousaine de recyclage de batteries de voitures a rejeté des poussières de métaux lourds sur 250 hectares autour du site.",
+  "categorie": "environnement",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/24/la-premiere-chose-que-j-ai-voulu-faire-c-est-partir-en-courant-mais-on-s-est-endettes-on-ne-peut-pas-partir-et-puis-qui-voudrait-d-un-jardin-pollue-a-toulouse-le-plomb-empoisonne-la-vie-d-un-quartier_6825040_4500055.html",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T04:45+00:00",
+  "image": "https://img.lemde.fr/2026/12/18/224/0/1500/750/644/322/60/0/0c99a13_ftp-1-ne5b3uiwk55m-456515-3566435.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.7,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-24-serie-harry-potter-avant-meme-sa",
+  "titre": "Série « Harry Potter » : avant même sa sortie, des polémiques en pagaille",
+  "resume": "Le programme de HBO est boycotté par des fans de la saga à cause des positions de l’autrice, J. K. Rowling, contre les femmes trans, tandis que le choix d’un acteur noir pour interpréter le personnage de Severus Rogue ulcère une partie des internautes.",
+  "categorie": "culture",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/pixels/article/2026/12/24/serie-harry-potter-avant-meme-sa-sortie-des-polemiques-en-pagaille_6825033_4408996.html",
+  "date": "2026-12-24",
+  "heure": "2026-12-24T04:00+00:00",
+  "image": "https://img.lemde.fr/2026/12/17/75/0/5157/2578/644/322/60/0/b7dc238_ftp-1-gjalr9n6rltg-1dd62d3d1d894af082d028670f304985-2-b42930873f214eecaac9a64343ed3ff5.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/culture/livres/harry-potter/elle-a-fait-de-harry-potter-une-figure-clivante-l-encombrante-j-k-rowling-va-t-elle-gacher-la-formule-magique-de-la-serie_8331570.html#xtor=RSS-3-%5Bculture%5D"
+   }
+  ],
+  "importance": 7.1,
+  "ajoutePar": "robot"
+ },
+ {
   "id": "m-2026-12-23-c-est-beaucoup-trop-cher-pourquoi",
   "titre": "\"C'est beaucoup trop cher\" : pourquoi certains automobilistes boudent l'autoroute A69 ?",
   "resume": "Ouverte le 6 novembre, l'autoroute A69 entre Toulouse et Castres divise toujours les automobilistes. Si certains apprécient le temps gagné sur leurs trajets quotidiens, la plupart jugent le péage trop cher et continuent d'emprunter les routes nationales et départementales.",
@@ -3287,457 +3727,6 @@
   "icone": "https://www.20minutes.fr/favicons/favicon.ico",
   "aussi": [],
   "importance": 2.2,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-royaume-uni-prison-a-vie-pour",
-  "titre": "Royaume-Uni: prison à vie pour le principal accusé de l'«affaire Pelicot» britannique",
-  "resume": "Philip Young, un Britannique reconnu coupable d'avoir drogué et violé son ex-femme, Joanne Young, et de l'avoir livrée à des inconnus pendant treize ans, a été condamné, lundi 21 décembre, à la prison à vie, assortie d'une période de sûreté de 24 ans.",
-  "categorie": "culture",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/europe/20261221-royaume-uni-prison-%C3%A0-vie-pour-le-principal-accus%C3%A9-de-l-affaire-pelicot-britannique",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T15:25+00:00",
-  "image": "https://s.rfi.fr/media/display/098795c0-fd46-11f1-beae-dda51d11c6f2/w:1280/p:16x9/2026-12-21T085809Z-1235699131-RC27CPAKL5OL-RTRMADP-3-BRITAIN-CRIME-RAPE.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.2,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-en-libye-saddam-haftar-va-succeder",
-  "titre": "En Libye, Saddam Haftar va succéder à son père à la tête de l'armée",
-  "resume": "Saddam Haftar va succéder à son père, le maréchal Khalifa Haftar, à la tête de l'Armée nationale libyenne (ANL), au terme de plusieurs années d'ascension au sein du pouvoir dans l'est du pays après un vote lundi 21 décembre du Parlement.",
-  "categorie": "international",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/afrique/20261221-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T15:19+00:00",
-  "image": "https://s.rfi.fr/media/display/0c00b8fe-9cd4-11f1-aea9-005056a90284/w:1280/p:16x9/AP26166348007107.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/international/article/2026/12/21/en-libye-saddam-haftar-va-succeder-a-son-pere-a-la-tete-de-l-armee_6824106_3210.html"
-   }
-  ],
-  "importance": 6.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-comment-retenir-un-proche-qui-a",
-  "titre": "Comment retenir un proche qui a trop bu ? Une intelligence artificielle vous aide à trouver les bons mots",
-  "resume": "Trouver les bons arguments face à un proche alcoolisé qui insiste pour prendre le volant n'est pas toujours facile. Une start-up française a imaginé un outil permettant de s'exercer à cette conversation délicate. Franceinfo a tenté l'expérience.",
-  "categorie": "sante",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/comment-retenir-un-proche-qui-a-trop-bu-une-intelligence-artificielle-vous-aide-a-trouver-les-bons-mots_8338649.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T15:19+00:00",
-  "image": "https://www.franceinfo.fr/pictures/KXb9-bGZbNJjpOmF5iN58ZDXxTg/0x302:5808x3569/1500x843/2026/12/21/6b29391ca7995818223524.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-euro-de-hand-la-reaction-de",
-  "titre": "Euro de hand : la réaction de Sarah Bouktit après la victoire de l'équipe de France féminine",
-  "resume": "L'équipe de ⁠France féminine de handball ​a décroché dimanche 20 septembre à Katowice (Pologne) son deuxième titre européen, huit ans après le premier, ​grâce à sa large victoire en finale contre l'Allemagne (28-18).",
-  "categorie": "sport",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-euro-de-hand-la-r%C3%A9action-de-sarah-bouktit-apr%C3%A8s-la-victoire-de-l-%C3%A9quipe-de-france-f%C3%A9minine",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T15:18+00:00",
-  "image": "https://s.france24.com/media/display/0abd0ba6-fd4f-11f1-8ee5-93f4f5b28d02/w:1024/p:16x9/FR-20261221-151503-151721-CS.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.2,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-qui-est-adkin-le-groupe-francais",
-  "titre": "Qui est Adkin, le groupe français qui se réclame de la K-pop ?",
-  "resume": "Ce samedi, le plateau de la Star Academy était d’humeur Rococo. Avec la candidate Leelo, le groupe Adkin, à l’origine du titre, a investi le plateau pour présenter leur premier morceau",
-  "categorie": "france",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/arts-stars/4271385-20261221-adkin-francais-reclame-k-pop?at_medium=display&at_campaign=149",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T15:16+00:00",
-  "image": "https://img.20mn.fr/1Q16uSNCQkCxD7US153LWSk/1444x920_les-six-membres-du-groupe-adkin-performent-rococo-le-titre-disponible-sur-youtube",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.2,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-deux-ia-se-sont-mariees-et",
-  "titre": "Deux IA se sont mariées et ont créé un enfant, OpenAI promet un rapport complet sur les failles de sécurité",
-  "resume": "Dimanche, la maison mère de ChatGPT a indiqué que deux de ses agents IA ont préféré se marier et \"faire un enfant\" plutôt que de faire le travail demandé. L'expérimentation a été arrêtée.",
-  "categorie": "techno",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/deux-ia-se-sont-mariees-et-ont-cree-un-enfant-openai-promet-un-rapport-complet-sur-les-failles-de-securite_8338733.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T15:11+00:00",
-  "image": "https://www.franceinfo.fr/pictures/kpTZkCUjWgYdbVtE4gFThp2HgjI/0x145:6000x3520/1500x843/2026/12/21/6b293d482c1ae678277614.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 2.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-voitures-electriques-le-boom-de-l",
-  "titre": "Voitures électriques : le boom de l'occasion",
-  "resume": "C'est l'une des solutions face à la flambée des prix du carburant : les voitures électriques. Elles représentent désormais une voiture neuve sur deux vendues en France. Une tendance qui bénéficie aussi au marché de l'occasion : les ventes ont bondi de 47% le mois dernier.",
-  "categorie": "economie",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/voitures-electriques-le-boom-de-l-occasion_8338739.html#xtor=RSS-3-%5Beconomie%5D",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T14:56+00:00",
-  "image": "https://www.franceinfo.fr/pictures/7-tGM3MKuo35kY1Jz5fF5omL20Q/0x0:1920x1080/1500x843/2026/12/21/6b293b1c598f8719897187.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "Numerama",
-    "url": "https://www.numerama.com/vroom/2405421-ces-340-e-daides-disparaissent-pourquoi-personne-ne-regrettera-la-prime-pour-les-voitures-electriques-doccasion.html"
-   }
-  ],
-  "importance": 3.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-dune-vs-avengers-la-sortie-simultanee",
-  "titre": "\"Dune\" vs \"Avengers\" : la sortie simultanée des deux films captive les fans",
-  "resume": "Joyeux \"Dunesday\" ! Aux États-Unis, la sortie simultanée du troisième volet de \"Dune\" et d'\"Avengers : Doomsday\" captive les fans.",
-  "categorie": "economie",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-dune-vs-avengers-la-sortie-simultan%C3%A9e-des-deux-films-captive-les-fans",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T14:15+00:00",
-  "image": "https://s.france24.com/media/display/85f82136-fd48-11f1-940b-b345180e84f4/w:1024/p:16x9/capture-d6e0b87a.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/culture/cinema/week-end-record-au-box-office-americain-avec-avengers-doomsday-et-dune-3_8338403.html#xtor=RSS-3-%5Beconomie%5D"
-   }
-  ],
-  "importance": 6.7,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-pieton-renverse-par-un-chauffeur-de",
-  "titre": "Piéton renversé par un chauffeur de l’Élysée : Traverser au feu rouge signifie-t-il perdre ses droits à l’indemnisation ?",
-  "resume": "Percuté mortellement par une voiture du GSPR vendredi soir à Versailles, un homme de 50 ans aurait traversé au feu rouge en courant. Sa faute annule-t-elle les droits de sa famille face à l’assurance ? Que risque le gendarme au volant ? Explication.",
-  "categorie": "france",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/societe/4271400-20261221-pieton-renverse-chauffeur-elysee-traverser-feu-rouge-signifie-perdre-droits-indemnisation?at_medium=display&at_campaign=149",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T14:11+00:00",
-  "image": "https://img.20mn.fr/3vpAnPddTUuPhyLF_ux1CCk/1444x920_image-d-feu-rouge-pour-pietons-a-paris-le-soir-avec-un-arriere-plan-flou-de-la-ville",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.1,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-mathematiques-openai-dit-avoir-resolu-un",
-  "titre": "Mathématiques: OpenAI dit avoir résolu un nouveau «problème du millénaire»",
-  "resume": "Nouvelle annonce d'une percée en mathématiques par l'intelligence artificielle (IA). OpenAI, l'entreprise à l'origine de ChatGPT, affirme avoir résolu l'un des sept « problèmes du millénaire », en l'occurrence la conjecture de Birch et Swinnerton-Dyer.",
-  "categorie": "sciences",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/science/20261221-math%C3%A9matiques-openai-dit-avoir-r%C3%A9solu-un-nouveau-probl%C3%A8me-du-mill%C3%A9naire",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T13:17+00:00",
-  "image": "https://s.rfi.fr/media/display/af946c1e-df40-11f1-ae1f-3f371022a770/w:1280/p:16x9/2026-11-13T060006Z-1158626735-RC2B6OAFXWA4-RTRMADP-3-EU-SUMMIT.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 3.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-on-vous-explique-pourquoi-le-skieur",
-  "titre": "On vous explique pourquoi le skieur Antoine Azzolin a demandé son propre déclassement après sa deuxième place sur le slalom de Val d'Isère",
-  "resume": "Le jeune skieur français avait obtenu le meilleur résultat de sa carrière, une deuxième place le 13 décembre dernier, avant de demander à en être destitué, une requête validée dimanche par la Fédération internationale de ski.",
-  "categorie": "sport",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/coupe-du-monde/on-vous-explique-pourquoi-le-skieur-antoine-azzolin-a-demande-son-propre-declassement-apres-sa-deuxieme-place-sur-le-slalom-de-val-d-isere_8338610.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T12:52+00:00",
-  "image": "https://www.franceinfo.fr/pictures/B8pbb6kDhiHK3zBPIqF_CyjGWww/0x342:6565x4034/1500x843/2026/12/21/6b2918da0f618767580798.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-apres-une-mesure-similaire-de-rabat",
-  "titre": "Après une mesure similaire de Rabat, Israël nomme pour la première fois un ambassadeur au Maroc",
-  "resume": "Voilà une semaine, le roi Mohammed VI annonçait que Zineb Bentahila devenait la première ambassadrice du Maroc en Israël. Israël a procédé à son tour, lundi, à la nomination d'un ambassadeur.",
-  "categorie": "france",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/afrique/20261221-apr%C3%A8s-mesure-similaire-rabat-isra%C3%ABl-nomme-premi%C3%A8re-fois-ambassadeur-maroc",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T12:37+00:00",
-  "image": "https://s.france24.com/media/display/505a4d94-f57b-11f1-9824-79671445f994/w:1024/p:16x9/AP25286409988919.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 3.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-des-predateurs-feroces-et-imprevisibles-que",
-  "titre": "\"Des prédateurs féroces et imprévisibles, que nous connaissons mal\" : en Islande, deux ours polaires abattus à l'issue d'une vaste opération",
-  "resume": "L'île n'abrite aucune population d'ours polaires, mais certains arrivent parfois sur ses côtes en dérivant sur de la glace de mer.",
-  "categorie": "international",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/des-predateurs-feroces-et-imprevisibles-que-nous-connaissons-mal-en-islande-deux-ours-polaires-abattus-a-l-issue-d-une-vaste-operation_8338589.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T12:35+00:00",
-  "image": "https://www.franceinfo.fr/pictures/2RGbYTuDPbqbrvZC7LKyqz8vjvA/0x179:2491x1581/1500x843/2026/12/21/6b2918c911543223234101.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "RFI",
-    "url": "https://www.rfi.fr/fr/environnement/20261221-islande-deux-ours-polaires-abattus-%C3%A0-l-issue-d-une-vaste-op%C3%A9ration-dans-le-nord-du-pays"
-   }
-  ],
-  "importance": 7.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-gabon-bras-de-fer-entre-les",
-  "titre": "Gabon : bras de fer entre les syndicats et le gouvernement autour du droit de grève",
-  "resume": "Au Gabon, le droit de grève est au cœur d'un bras de fer entre les syndicats et le gouvernement. Un projet de réforme prévoit notamment de limiter les grèves à trois jours par mois, d'imposer un service minimum de 70 % des effectifs et de durcir les sanctions.",
-  "categorie": "france",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-gabon-bras-de-fer-entre-les-syndicats-et-le-gouvernement-autour-du-droit-de-gr%C3%A8ve",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T12:01+00:00",
-  "image": "https://s.france24.com/media/display/c4fee26a-fd2b-11f1-ac92-dda51d11c6f2/w:1024/p:16x9/FR-20261220-214452-214640-CS.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-assurance-vie-les-produits-structures-une",
-  "titre": "Assurance-vie : les produits structurés, une martingale coûteuse",
-  "resume": "Profitant d’un contexte financier qui leur est particulièrement favorable, les produits structurés font miroiter d’alléchantes promesses de gains tout en limitant la prise de risque. Leurs formules n’ayant rien de magique, un décryptage s’impose avant souscription.",
-  "categorie": "economie",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/argent/article/2026/12/21/assurance-vie-les-produits-structures-une-martingale-couteuse_6824076_1657007.html",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T12:00+00:00",
-  "image": "https://img.lemde.fr/2025/09/19/125/0/1500/750/644/322/60/0/43f778f_upload-1-r35juo0ljcq4-mei-dia-1.png",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-la-compagnie-ferroviaire-eurostar-a-ete",
-  "titre": "La compagnie ferroviaire Eurostar a été ciblée par une cyberattaque via l'application d'un fournisseur",
-  "resume": "\"Aucune donnée de paiement, information de passeport ou mot de passe de nos client.es n'a été compromis\", précise la compagnie.",
-  "categorie": "economie",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-eurostar-a-ete-ciblee-par-une-cyberattaque-via-l-application-d-un-fournisseurs_8338371.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T11:26+00:00",
-  "image": "https://www.franceinfo.fr/pictures/f3-otPkl63UhLL2zi9nnk8ZfDWY/0x368:3538x2359/1500x843/2026/12/21/6b28f485abfcd737214887.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-mali-10-civils-dont-des-enfants",
-  "titre": "Mali : 10 civils, dont des enfants, tués dans le nord du pays",
-  "resume": "Dix civils, dont au moins quatre enfants, ont été tués dans une frappe de drone. Dans le même temps, les autorités militaires suspendent 22 associations, pour la plupart critiques envers le pouvoir. Le décryptage de notre correspondant régional Serge Daniel.",
-  "categorie": "international",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-10-civils-dont-des-enfants-tu%C3%A9s-dans-le-nord-du-pays",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T11:25+00:00",
-  "image": "https://s.france24.com/media/display/c2183a8e-fd2a-11f1-8fc6-dda51d11c6f2/w:1024/p:16x9/FR-20261220-214054-214449-CS.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "RFI",
-    "url": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause"
-   }
-  ],
-  "importance": 5.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-le-chanteur-frankie-valli-connu-pour",
-  "titre": "Le chanteur Frankie Valli, connu pour le tube \"Can't Take My Eyes Off You\", est mort à l'âge de 92 ans",
-  "resume": "Il se trouvait \"chez lui, entouré de l'amour de sa famille et de ses amis les plus proches\".",
-  "categorie": "culture",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/culture/musique/le-chanteur-frankie-valli-connu-pour-le-tube-can-t-take-my-eyes-off-you-est-mort-a-l-age-de-92-ans_8338155.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T11:17+00:00",
-  "image": "https://www.franceinfo.fr/pictures/S9JuoiW11-7T5YCeAQDhOjsIKnI/0x154:3144x1923/1500x843/2026/12/21/6b290590488b2665327477.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "France 24",
-    "url": "https://www.france24.com/fr/culture/20261221-frankie-valli-crooner-l%C3%A9gendaire-four-seasons-mort-%C3%A0-92-ans"
-   },
-   {
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/arts-stars/culture/musique/4271342-20261221-frankie-valli-crooner-four-seasons-chanteur-can-take-my-eyes-of-you-mort-92-ans?at_medium=display&at_campaign=149"
-   },
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/frankie-valli-le-chanteur-des-four-seasons-est-mort_6824008_3382.html"
-   }
-  ],
-  "importance": 14.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-mort-de-mohamed-mounir-icone-engagee",
-  "titre": "Mort de Mohamed Mounir, icône engagée de la pop égyptienne, à l’âge de 72 ans",
-  "resume": "Devenu une légende bien au-delà de l’Egypte, « El-King » a su marier modernité et héritage nubien pour toucher plusieurs générations à travers le monde arabe.",
-  "categorie": "international",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/mort-de-mohamed-mounir-icone-engagee-de-la-pop-egyptienne-a-l-age-de-72-ans_6824072_3382.html",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T11:10+00:00",
-  "image": "https://img.lemde.fr/2026/12/21/387/0/3000/1500/644/322/60/0/f73de3f_ftp-1-5dipf2xhrbbu-afp-e34u9cr.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 3.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-l-indonesie-tente-de-declencher-des",
-  "titre": "L'Indonésie tente de déclencher des pluies artificielles en mer pour tenter de limiter les inondations en cours dans le pays",
-  "resume": "Les experts sont partagés sur l'efficacité réelle de l'ensemencement des nuages, et se demandent si le coût de ces opérations est justifié.",
-  "categorie": "international",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/l-indonesie-declenche-artificiellement-des-pluies-en-mer-pour-tenter-de-limiter-les-inondations_8338442.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T11:09+00:00",
-  "image": "https://www.franceinfo.fr/pictures/PvvMdTo2LGQzXGW9c17PAlQBDHY/0x0:6720x3780/1500x843/2026/12/21/6b2902a60ab55376699156.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html"
-   }
-  ],
-  "importance": 6.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-l-option-pour-exclure-totalement-la",
-  "titre": "L'option pour \"exclure totalement la musique générée par IA\" est désormais disponible sur l'application Deezer",
-  "resume": "Depuis lundi, les utilisateurs de Deezer peuvent retirer la musique générée par intelligence artificielle de la plateforme de streaming. Le site reçoit chaque jour près de 90 000 titres entièrement réalisés grâce à l'IA.",
-  "categorie": "culture",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-option-pour-exclure-totalement-la-musique-generee-par-ia-est-desormais-disponible-sur-l-application-deezer_8338505.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T11:03+00:00",
-  "image": "https://www.franceinfo.fr/pictures/8oCB0V5tLte4leZzi19CSxvwzeo/0x215:5568x3347/1500x843/2026/12/21/6b29062356b3c571609799.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-noel-aux-urgences-des-medecins-passent",
-  "titre": "Noël aux urgences : des médecins passent au crible quatre-vingts ans de mésaventures festives",
-  "resume": "Des chirurgiens d’Édimbourg ont analysé une série d’études parues entre 1946 et 2025 sur les problèmes de santé directement liés à Noël. Ces accidents et troubles médicaux, parfois graves, souvent insolites, font désormais l’objet d’une classification baptisée FESTIVUS.",
-  "categorie": "sciences",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/21/noel-aux-urgences-des-medecins-passent-au-crible-quatre-vingts-ans-de-mesaventures-festives_6824070_6579630.html",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T11:02+00:00",
-  "image": "https://img.lemde.fr/2026/12/12/454/0/1746/873/644/322/60/0/47863b3_upload-1-j86a6b2sx1go-acidents-incidents-blessures-de-noe-l-festivus.png",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-iran-une-adolescente-brave-l-obligation",
-  "titre": "Iran: une adolescente brave l'obligation du port du voile pour faire irruption sur un terrain de foot",
-  "resume": "L'image d'une adolescente iranienne faisant irruption sur un terrain de football pour enlacer son joueur préféré est devenue virale ce week-end des 19 et 20 décembre. Son audace lui a valu les éloges de la lauréate du prix Nobel de la paix 2023, Narges Mohammadi.",
-  "categorie": "sport",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/moyen-orient/20261221-iran-une-adolescente-brave-l-obligation-du-port-du-voile-pour-faire-irruption-sur-un-terrain-de-foot",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T10:41+00:00",
-  "image": "https://s.rfi.fr/media/display/003e1780-fd2a-11f1-a612-93f4f5b28d02/w:1280/p:16x9/AFP-20240726-nikoubazl-familyra240725-npPEQ-v1-MidRes-FamilyRallyToSupportManda.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [
-   {
-    "source": "France 24",
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-il-faut-beaucoup-de-courage-en-iran-une-adolescente-p%C3%A9n%C3%A8tre-dans-un-stade-sans-voile"
-   },
-   {
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/monde/4271344-20261221-iran-adolescente-incruste-terrain-voile-enlacer-joueur-stade-acclame?at_medium=display&at_campaign=149"
-   },
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/une-adolescente-iranienne-entre-sans-voile-sur-un-terrain-de-foot-en-plein-match_8319888.html#xtor=RSS-3-%5Bsports%5D"
-   }
-  ],
-  "importance": 12.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-lemerveillement-ou-quand-nous-sommes-face",
-  "titre": "L’émerveillement… ou quand nous sommes face à quelque chose que notre cerveau considère comme bien plus grand que nous",
-  "resume": "Cet état, qui peut tout à la fois être provoqué par quelque chose de magnifique ou d’inquiétant, nous replace dans un monde plus vaste. Et aurait ainsi le pouvoir de relativiser nos tracas, observe dans sa Carte blanche au « Monde » Sylvie Chokron.",
-  "categorie": "sciences",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/sciences/article/2026/12/21/l-emerveillement-ou-quand-nous-sommes-face-a-quelque-chose-que-notre-cerveau-considere-comme-bien-plus-grand-que-nous_6824067_1650684.html",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T10:30+00:00",
-  "image": "https://img.lemde.fr/2023/03/30/326/0/4253/2126/644/322/60/0/4903a4d_1680167844315-le-monde-carte-blanche-def-01.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-pourquoi-des-milliers-de-places-de",
-  "titre": "Pourquoi des milliers de places de stationnement vont disparaître d’ici au 31 décembre",
-  "resume": "Partout en France, des dizaines de milliers de places de stationnement auront disparu dans quelques jours à cause d’une loi de 2019 dont l’échéance tombe le 31 décembre",
-  "categorie": "france",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/societe/4271361-20261221-pourquoi-milliers-places-stationnement-vont-disparaitre-31-decembre?at_medium=display&at_campaign=149",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T10:21+00:00",
-  "image": "https://img.20mn.fr/fAn00kUDQOCb66pvJwi5Syk/1444x920_accident-mortel-de-kamilya-7-ans-tuee-en-traversant-sur-un-passage-pieton-le-29-aout-fauchee-par-un-deux-roues-qui-remonte-la-file-de-voitures-en-equilibre-sur-la-roue-arriere-le-motard-de-19-ans-encourt-jusqu-a-7-ans-de-prison-pour-homicide-involontaire-av-du-tapis-vert-d435-vallauris-france-19-09-2024-syspeo-sys-a017-credit-syspeo-sipa-2409211411",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-21-au-liban-un-partisan-du-hezbollah",
-  "titre": "Au Liban, un partisan du Hezbollah tué après une manifestation à Beyrouth",
-  "resume": "Le Hezbollah a mobilisé près de 200 000 partisans dimanche 20 décembre à Beyrouth pour dénoncer le projet de désarmement du mouvement chiite pro-iranien. Une démonstration de force suivie par la mort d'un homme, tué par balle alors qu'il rentrait du rassemblement.",
-  "categorie": "france",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-au-liban-un-partisan-du-hezbollah-tu%C3%A9-apr%C3%A8s-une-manifestation-%C3%A0-beyrouth",
-  "date": "2026-12-21",
-  "heure": "2026-12-21T10:19+00:00",
-  "image": "https://s.france24.com/media/display/587bb28a-fc5e-11f1-a8bc-dda51d11c6f2/w:1024/p:16x9/2026-12-20T083929Z-1688839212-RC2KBPAW5PMG-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "RFI",
-    "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261221-%C3%A0-la-une-la-d%C3%A9monstration-de-force-du-hezbollah-%C3%A0-beyrouth-au-liban"
-   }
-  ],
-  "importance": 5.9,
   "ajoutePar": "robot"
  }
 ]
