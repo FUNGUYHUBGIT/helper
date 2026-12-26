@@ -1,5 +1,368 @@
 [
  {
+  "id": "m-2026-12-26-le-phenomene-climatique-el-nino-accable",
+  "titre": "Le phénomène climatique El Niño accable de nombreux pays d'Amérique latine",
+  "resume": "Ce phénomène naturel, qui survient de manière particulièrement forte aux alentours de Noël, accable une partie du continent depuis plusieurs semaines. Cette année, il est extrêmement intense et atteint des records selon les météorologues.",
+  "categorie": "environnement",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/environnement/20261226-le-ph%C3%A9nom%C3%A8ne-climatique-el-ni%C3%B1o-accable-de-nombreux-pays-d-am%C3%A9rique-latine",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T16:42+00:00",
+  "image": "https://s.rfi.fr/media/display/3b31394c-fb79-11f1-8330-dda51d11c6f2/w:1280/p:16x9/AP26353033010104.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 3.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-edf-annonce-la-fin-de-l",
+  "titre": "EDF annonce la fin de \"l'incident technique\" qui empêchait ses clients d'accéder à leur suivi de consommation",
+  "resume": "Depuis jeudi, l'ensemble des clients abonnés pour suivre leur consommation via l'application EDF&Moi étaient concernés par cet \"incident technique\".",
+  "categorie": "techno",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/internet/un-incident-technique-empeche-les-clients-edf-d-acceder-a-leur-suivi-de-consommation-la-piste-de-la-cyberattaque-n-est-pas-privilegiee_8345333.html#xtor=RSS-3-%5Binternet%5D",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T16:34+00:00",
+  "image": "https://www.franceinfo.fr/pictures/QDN_CiGjqDtfCf8900JukNIa1vY/0x126:5000x2939/1500x843/2026/12/26/6b2feb9b74895914198197.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 0.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-arabie-saoudite-riyad-cible-d-une",
+  "titre": "Arabie saoudite: Riyad cible d'une nouvelle attaque houthie, deux morts et 24 blessés",
+  "resume": "Deux femmes ont été tuées samedi 26 décembre à Riyad après la chute de débris provoquée par l'interception d'un missile tiré par les Houthis pro-iraniens, qui disent riposter aux bombardements menés par le royaume au Yémen.",
+  "categorie": "international",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/moyen-orient/20261226-arabie-saoudite-riyad-cible-d-une-nouvelle-attaque-houthie-deux-morts-et-24-bless%C3%A9s",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T16:33+00:00",
+  "image": "https://s.rfi.fr/media/display/a676dbee-c8ac-11f1-9b76-2d1c143cdef3/w:1280/p:16x9/AP26287636573938.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [
+   {
+    "source": "20 Minutes",
+    "url": "https://www.20minutes.fr/monde/4272137-20261226-tchad-attaque-boko-haram-fait-56-morts-145-blesses-rangs-armee?at_medium=display&at_campaign=149"
+   },
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/monde/afrique/tchad/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee_8345003.html#xtor=RSS-3-%5Bmonde%5D"
+   }
+  ],
+  "importance": 10.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-le-cours-de-lhistoire-lessentiel-sur",
+  "titre": "« Le Cours de l’histoire, l’essentiel », sur France Culture : de petits abrégés pour réviser",
+  "resume": "En vingt minutes, Xavier Mauduit propose un éclairage synthétique d’un épisode de l’histoire. Réussi et particulièrement bienvenu à l’heure des blocages lycéens et de l’intelligence artificielle.",
+  "categorie": "culture",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/culture/article/2026/12/26/le-cours-de-l-histoire-l-essentiel-sur-france-culture-de-petits-abreges-pour-reviser_6825512_3246.html",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T16:30+00:00",
+  "image": "https://img.lemde.fr/2026/12/21/0/1025/2000/1000/644/322/60/0/475a463_upload-1-lc9u6wts8w8w-horizon-culture-le-cours-de-lhistoire.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-cote-divoire-la-justice-suspend-provisoirement",
+  "titre": "Côte d’Ivoire : la justice suspend provisoirement les activités du principal parti d’opposition",
+  "resume": "Le 17 décembre, le tribunal de première instance d’Abidjan a annulé l’élection de Tidjane Thiam à la tête du Parti démocratique de Côte d’Ivoire (PDCI), et ordonné la désignation d’un chef par intérim.",
+  "categorie": "international",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/afrique/article/2026/12/26/cote-d-ivoire-la-justice-suspend-provisoirement-les-activites-du-principal-parti-d-opposition_6825511_3212.html",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T16:17+00:00",
+  "image": "https://img.lemde.fr/2023/12/11/0/0/4000/2000/644/322/60/0/dfffa67_1702308039440-000-347e2r8.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/afrique/20261225-c%C3%B4te-d-ivoire-les-activit%C3%A9s-du-pdci-rda-provisoirement-suspendues-par-la-justice"
+   }
+  ],
+  "importance": 6.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-apres-une-treve-a-noel-le",
+  "titre": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
+  "resume": "L'organisation libanaise proche du régime iranien réagit à la confiscation d'une demi-tonne d'explosifs lui appartenant.",
+  "categorie": "international",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T16:10+00:00",
+  "image": "https://www.franceinfo.fr/pictures/NDx-GhBdkuX3f1P-ANs6WVQgDcE/0x534:5413x3578/1500x843/2026/12/26/6b2fdeff39b8a119734819.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl"
+   },
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/26/au-liban-le-hezbollah-reprend-sa-mobilisation-et-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-la-treve-de-noel_6825501_3210.html"
+   }
+  ],
+  "importance": 10.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-chine-vers-une-collecte-d-impot",
+  "titre": "Chine: vers une collecte d'impôt sur le revenu record en ciblant les contribuables les plus fortunés",
+  "resume": "La Chine est en passe de collecter une somme record d'impôt sur le revenu en 2026 : + 22 %, selon les chiffres de l'année, rapportés par le Financial Times qui n'incluent pas encore le mois de décembre. La Chine a ciblé les plus fortunés de ses contribuables.",
+  "categorie": "economie",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261226-chine-vers-une-collecte-d-imp%C3%B4t-sur-le-revenu-record-en-ciblant-les-contribuables-les-plus-fortun%C3%A9s",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T15:55+00:00",
+  "image": "https://s.rfi.fr/media/display/d09b42a0-fa00-11f0-86da-005056a97e36/w:1280/p:16x9/2026-01-21T220229Z-917364282-RC2X5JA98HK9-RTRMADP-3-CHINA-AFRICA-INVESTMENT.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 2.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-tchad-56-militaires-tues-et-145",
+  "titre": "Tchad : 56 militaires tués et 145 blessés dans des combats avec Boko Haram",
+  "resume": "Mamadou Djimtebaye, notre correspondant au Tchad, décrypte la situation.",
+  "categorie": "international",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-et-145-bless%C3%A9s-dans-des-combats-avec-boko-haram",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T15:54+00:00",
+  "image": "https://s.france24.com/media/display/4b39098e-0144-11f2-84ab-216aed18483f/w:1024/p:16x9/capture-e3f37b1e.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-la-voix-du-diable-le-roman",
+  "titre": "\"La voix du diable\" : le roman graphique qui raconte la genèse et la fabrication de \"L'Exorciste\", un film qui a \"terrorisé le monde\"",
+  "resume": "Céline Graf, Yann Graf et Yuri Alessandro Di Curzio illustrent la manière dont la dynamique d'un duo d'artistes a réussi à produire \"un phénomène culturel\".",
+  "categorie": "culture",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/culture/bd/la-voix-du-diable-le-roman-graphique-qui-raconte-la-genese-et-la-fabrication-de-l-exorciste-un-film-qui-a-terrorise-le-monde_8342090.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T15:52+00:00",
+  "image": "https://www.franceinfo.fr/pictures/GA_GLLF7YXgCcg4Lf4toa8C_OMM/0x1273:2373x2608/1500x843/2026/12/24/6b2c70c9e21d8640293695.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-a-la-jeunesse-nous-demandons-tout",
+  "titre": "« A la jeunesse, nous demandons tout et nous voudrions qu’elle trouve normal de recevoir si peu »",
+  "resume": "Pour remédier aux difficultés financières des étudiants, les sénateurs socialistes Colombe Brossel et Patrick Kanner défendent, dans une tribune au « Monde », plusieurs mesures, dont l’instauration d’une allocation d’autonomie versée à chaque jeune de 18 à 25 ans.",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/idees/article/2026/12/26/a-la-jeunesse-nous-demandons-tout-et-nous-voudrions-qu-elle-trouve-normal-de-recevoir-si-peu_6825507_3232.html",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T15:30+00:00",
+  "image": "https://img.lemde.fr/2026/02/25/63/0/1500/750/644/322/60/0/d30193e_upload-1-ks0q788kaqim-frame-1017.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-c-est-la-plus-belle-recompense",
+  "titre": "\"C'est la plus belle récompense\" : avant d'animer la soirée du 31 décembre, Stéphane Bern dévoile son réveillon du Nouvel An idéal",
+  "resume": "Ne manquez pas \"La Grande Soirée du 31 de Paris\", jeudi 31 décembre sur France 2, la soirée exceptionnelle pour le nouvel an organisée par France Télévisions. À la baguette : Stéphane Bern. Mais à quoi ressemblerait son réveillon parfait ?",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/economie/medias/france-televisions/c-est-la-plus-belle-recompense-avant-d-animer-la-soiree-du-31-decembre-stephane-bern-devoile-son-reveillon-du-nouvel-an-ideal_8345258.html#xtor=RSS-3-%5Beconomie%5D",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T15:09+00:00",
+  "image": "https://www.franceinfo.fr/pictures/6k74vto_rXOFMVU5-LnJecixazQ/0x66:1052x657/1500x843/2026/12/26/6b2fd5cabb339142510400.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 0.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-ces-carpes-ont-plus-de-140",
+  "titre": "Ces carpes ont plus de 140 ans… et sont en pleine forme",
+  "resume": "Elles sont nées au XIXe siècle et nagent toujours dans les rivières américaines ! Des chercheurs ont découvert des poissons âgés de plus de 140 ans… qui semblent même être en meilleure forme en vieillissant.",
+  "categorie": "sciences",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/ces-carpes-ont-plus-de-140-ans-et-sont-en-pleine-forme_8344394.html#xtor=RSS-3-%5Bsciences%5D",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T15:00+00:00",
+  "image": "https://www.franceinfo.fr/pictures/cwgs1MWhdJdLUT4IhITmOXx6EkM/0x0:1080x1920/fit-in/1500x843/filters:upscale():fill(blur)/2026/12/25/6b2e7bd66b913308205683.png",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 0.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-en-2016-un-dome-de-brouillard",
+  "titre": "En 2016, un dôme de brouillard blanc presque parfait est apparu dans une vallée : son origine est aussi étonnante que sa forme",
+  "resume": "Lors d'une matinée grise et froide, certains témoins ont pu apercevoir un dôme semblant flotter au-dessus du sol. Saurez-vous deviner ce que c'est ?",
+  "categorie": "sciences",
+  "source": "Futura",
+  "url": "https://www.futura-sciences.com/planete/actualites/meteorologie-2016-dome-brouillard-blanc-presque-parfait-apparu-vallee-son-origine-aussi-etonnante-forme-140495/#xtor%3DRSS-8",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T15:00+00:00",
+  "image": "https://cdn8.futura-sciences.com/a1280/images/fog%20dome.jpg",
+  "icone": "https://www.futura-sciences.com/img/apple-touch-icon-66d99e00cb.png",
+  "aussi": [],
+  "importance": 0.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-a-gaza-quatre-personnes-ont-ete",
+  "titre": "A Gaza, quatre personnes ont été tuées dans des tirs israéliens, selon les secours",
+  "resume": "Selon la défense civile, deux personnes ont péri à l'ouest de Beit Lahia. Deux autres ont été tuées dans une frappe aérienne dans le camp de réfugiés d'Al-Chati, dans l'ouest de la ville de Gaza. Un responsable de l'hôpital Al-Chifa a confirmé la réception des quatre corps.",
+  "categorie": "international",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-quatre-personnes-ont-ete-tuees-dans-des-tirs-israeliens-selon-les-secours_8345183.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T14:56+00:00",
+  "image": "https://www.franceinfo.fr/pictures/gOxhz-gxdJEOhqKX-ByEO2EI69g/0x0:5143x2892/1500x843/2026/12/26/6b2fb633392d1703724462.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/26/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825499_3210.html"
+   }
+  ],
+  "importance": 6.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-l-etat-de-catastrophe-naturelle-en",
+  "titre": "L'état de catastrophe naturelle en raison de la sécheresse de 2026 reconnu pour plus de 2 000 nouvelles communes en France",
+  "resume": "Plusieurs départements sont particulièrement concernés par cette nouvelle vague de reconnaissance dont La Moselle, la Meurthe-et-Moselle et la Gironde.",
+  "categorie": "environnement",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/l-etat-de-catastrophe-naturelle-en-raison-de-la-secheresse-de-2026-reconnu-pour-plus-de-2-000-nouvelles-communes-en-france_8345240.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T14:37+00:00",
+  "image": "https://www.franceinfo.fr/pictures/MvSxHhnIdoRLEC6yhGcrXtlAnAI/0x312:6000x3687/1500x843/2026/12/26/6b2fcd4901945682089634.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-israel-la-justice-saisie-par-liberman",
+  "titre": "Israël : la justice saisie par Liberman contre Benyamin Netanyahu",
+  "resume": "Le nouveau ministre israélien de la Défense Avigdor Liberman accuse l’ancien Premier ministre d’avoir tenté de réengager Israël dans la guerre contre l’Iran, à quelques heures de son départ. Noga Tarnopolsky, notre correspondante à Jérusalem, décrypte la situation.",
+  "categorie": "france",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-liberman-accuse-netanyahu-d-avoir-envisag%C3%A9-de-frapper-%C3%A0-nouveau-l-iran",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T14:23+00:00",
+  "image": "https://s.france24.com/media/display/408f877a-0134-11f2-abc4-b345180e84f4/w:1024/p:16x9/FR-20261226-120820-121204-CS.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-la-justice-saisie-contre-benyamin-netanyahu-et-ses-ordres-de-relancer-la-guerre-contre-l-iran"
+   }
+  ],
+  "importance": 5.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-bertrand-mandico-marion-cotillard-c-est",
+  "titre": "Bertrand Mandico : \"Marion Cotillard, c'est Stradivarius, elle peut tout jouer\"",
+  "resume": "\"Roma Elastica\" est un film d'amour du cinéma et d'amour des actrices. Le réalisateur Bertrand Mandico offre ainsi à Marion Cotillard un de ses rôles les plus marquants, et au spectateur des images qui resteront gravées dans sa mémoire.",
+  "categorie": "culture",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/replay-radio/l-invite-culture/bertrand-mandico-marion-cotillard-c-est-stradivarius-elle-peut-tout-jouer_8314278.html#xtor=RSS-3-%5Bculture%5D",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T14:00+00:00",
+  "image": "https://www.franceinfo.fr/pictures/XNCNWgXsSzWV-aCcPV8ATaqCVy4/0x397:5230x3338/1500x843/2026/12/25/6b2e96b275cc5655492321.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/culture/article/2026/12/26/marion-cotillard-a-l-affiche-dans-roma-elastica-jouer-dans-un-film-de-bertrand-mandico-c-est-entrer-dans-une-uvre-d-art_6825463_3246.html"
+   }
+  ],
+  "importance": 3.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-le-liban-est-dans-le-scenario",
+  "titre": "Le Liban est «dans le scénario du pourrissement», selon le politicologue Joseph Bahout",
+  "resume": "Au Liban, après une pause de 48 heures pour Noël, le Hezbollah a repris samedi 26 décembre ses blocages et ses manifestations, en coupant notamment les routes de l'aéroport de Beyrouth.",
+  "categorie": "france",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261226-le-liban-est-dans-le-sc%C3%A9nario-du-pourrissement-selon-le-politicologue-joseph-bahout",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T13:57+00:00",
+  "image": "https://s.rfi.fr/media/display/e515c96c-012f-11f2-b351-216aed18483f/w:1280/p:16x9/Des-partisans-du-Hezbollah-bloquent-la-route-d-acc%C3%A8s-%C3%A0-l-a%C3%A9roport-international-de-Beyrouth-au-Liban-samedi-26-d%C3%A9cembre-2026.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-cuba-un-navire-militaire-americain-a",
+  "titre": "Cuba : un navire militaire américain a été aperçu au large de l’île",
+  "resume": "Le jeudi 24 décembre, un navire de guerre américain a été aperçu au large de Cuba. Cette présence militaire intervient alors que la tension monte entre Washington et La Havane depuis quelques jours.",
+  "categorie": "international",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T13:29+00:00",
+  "image": "https://img.lemde.fr/2026/12/26/33/0/1066/533/644/322/60/0/a1228a8_ftp-1-s16kpskus8bd-2026-12-26t055813z-1807321151-rc2bfpacf8z6-rtrmadp-3-usa-defence-cuba.JPG",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "France 24",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba"
+   }
+  ],
+  "importance": 6.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-la-justice-demande-le-blocage-du",
+  "titre": "La justice demande le blocage du site \"Où va ma France ?\" en raison de son contenu provoquant \"à la haine et à la discrimination raciale\"",
+  "resume": "La justice considère notamment que ce site utilise des indicateurs subjectifs, et présente les étrangers résidant en France \"d'une manière extrêmement négative\". L'administrateur dénonce un jugement de censure.",
+  "categorie": "techno",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T11:51+00:00",
+  "image": "https://www.franceinfo.fr/pictures/yFFlVLYe02BGS-qaBdx176n3ZXk/0x0:4000x2250/1500x843/2026/06/04/6a2164e372eee754008743.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-la-chronique-des-bridgerton-netflix-devoile",
+  "titre": "« La Chronique des Bridgerton » : Netflix dévoile la date de sortie de la saison 5 et réserve une bonne surprise",
+  "resume": "La plateforme de streaming a profité de Noël pour dévoiler les premières images de la cinquième saison de sa série à succès, consacrée à l’histoire d’amour entre Francesca et Michaela",
+  "categorie": "techno",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/arts-stars/serie/4272142-20261226-chronique-bridgerton-netflix-devoile-date-sortie-saison-5-reserve-bonne-surprise?at_medium=display&at_campaign=149",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T11:36+00:00",
+  "image": "https://img.20mn.fr/4WbT-RXeS0-Ilvftobz58ik/1444x920_bridgerton-hannah-dodd-dans-le-role-de-francesca-bridgerton-dans-l-episode-503-de-bridgerton-cr-liam-daniel-netflix-2026",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [
+   {
+    "source": "Numerama",
+    "url": "https://www.numerama.com/pop-culture/2408405-prevoyez-une-nuit-blanche-la-saison-5-de-la-chronique-des-bridgerton-arrivera-en-un-seul-bloc-sur-netflix-voici-les-premieres-images-et-la-date-de-sortie.html"
+   }
+  ],
+  "importance": 5.8,
+  "ajoutePar": "robot"
+ },
+ {
   "id": "m-2026-12-26-chaleur-secheresse-incendies-le-phenomene-el",
   "titre": "Chaleur, sécheresse, incendies… Le phénomène El Niño provoque des records de température en Colombie",
   "resume": "Depuis début décembre, la Colombie fait face à des records historiques de chaleur. Alors que le phénomène El Niño risque de se prolonger jusqu'au premier trimestre 2027, les baisses de précipitations inquiètent les autorités locales.",
@@ -208,6 +571,21 @@
   "ajoutePar": "robot"
  },
  {
+  "id": "m-2026-12-26-tas-bismillah-et-slopaganda-les-mots",
+  "titre": "TAS, bismillah et slopaganda : les mots qui ont marqué l'année 2026",
+  "resume": "De l'accent français à couper au couteau d'Emmanuel Macron à l'obsession du maxxing, en passant par les mégafeux de l’été et les slogans de la gen Z, retour sur dix mots et expressions qui se sont invités dans notre langage en 2026.",
+  "categorie": "france",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-tas-bismillah-slopaganda-mots-annee-2026-retro",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T08:38+00:00",
+  "image": "",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.2,
+  "ajoutePar": "robot"
+ },
+ {
   "id": "m-2026-12-26-pourquoi-lage-biologique-calcule-par-la",
   "titre": "Pourquoi « l’âge biologique » calculé par la nouvelle app « Santé » d’Apple peut faire peur ?",
   "resume": "Les puissants calculs de la nouvelle application de la marque à la pomme estiment si notre âge santé est conforme à notre âge réel",
@@ -235,6 +613,21 @@
   "icone": "",
   "aussi": [],
   "importance": 2.3,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-groupe-whatsapp-en-entreprise-une-utilisation",
+  "titre": "Groupe WhatsApp en entreprise : une utilisation à double tranchant",
+  "resume": "WhatsApp est la messagerie instantanée la plus utilisée en France et son usage s'est naturellement répandu dans les collectifs de travail. Côté pile, c'est simple, rapide et efficace pour communiquer au sein d'un service ou entre collègues.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/groupe-whatsapp-en-entreprise-une-utilisation-a-double-tranchant_8314299.html#xtor=RSS-3-%5Beconomie%5D",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T07:41+00:00",
+  "image": "https://www.franceinfo.fr/pictures/Vx9qGIxmHH70wojiolpbobYY8cI/0x460:6784x4276/1500x843/2026/12/24/6b2ce09348e41257658898.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 0.6,
   "ajoutePar": "robot"
  },
  {
@@ -348,6 +741,21 @@
   "ajoutePar": "robot"
  },
  {
+  "id": "m-2026-12-26-ces-restaurants-ou-lon-sert-de",
+  "titre": "Ces restaurants où l’on sert de bons (et beaux) restes",
+  "resume": "Si les rayons spécialisés des librairies et les réseaux sociaux débordent de recettes permettant de cuisiner les rebuts, épluchures et autres carcasses, ce sont désormais les belles maisons qui s’emparent de cette tradition.",
+  "categorie": "techno",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/m-styles/article/2026/12/26/ces-restaurants-ou-l-on-sert-de-bons-et-beaux-restes_6825471_4497319.html",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T05:00+00:00",
+  "image": "https://img.lemde.fr/2026/12/15/272/0/4724/2362/644/322/60/0/852f936_upload-1-x83n1mpoiipr-clos-des-sens-juillet-2023-plats-ecrevisse3.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.0,
+  "ajoutePar": "robot"
+ },
+ {
   "id": "m-2026-12-26-en-syrie-deux-ans-apres-la",
   "titre": "En Syrie, deux ans après la fin du régime Al-Assad, le brumeux marché des pièces de l’organisation Etat islamique, vendues à prix d’or",
   "resume": "Pendant son « califat » (2014-2019), l’organisation djihadiste frappait sa propre monnaie, seul moyen de transaction alors autorisé.",
@@ -390,6 +798,36 @@
   "icone": "",
   "aussi": [],
   "importance": 2.2,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-entre-emmanuel-macron-et-les-journalistes",
+  "titre": "Entre Emmanuel Macron et les journalistes, l’histoire d’une grande défiance",
+  "resume": "« Macron, histoire d’une révolution manquée » (5/7). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son action politique, soit en les choisissant pour répercuter ses opérations de…",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/politique/article/2026/12/26/entre-emmanuel-macron-et-les-journalistes-l-histoire-d-une-grande-defiance_6825461_823448.html",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T04:30+00:00",
+  "image": "https://img.lemde.fr/2026/12/23/1377/0/4000/2000/644/322/60/0/c7020b5_upload-1-m85ikeqlxryy-kzihnioglu-pol-macron-portrait-09022026-22.JPG",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-26-le-succes-de-lescapisme-ou-comment",
+  "titre": "Le succès de l’escapisme, ou comment la quête de distractions pour échapper au réel est devenue légitime",
+  "resume": "Faire des jeux de rôle, passer des heures à regarder une série, se plonger dans une saga ou encore s’adonner à un sport… Longtemps dévalorisés parce que relevant de la culture de masse, les loisirs qui favorisent l’immersion hors d’un quotidien pesant sont revalorisés par les…",
+  "categorie": "techno",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/idees/article/2026/12/26/le-succes-de-l-escapisme-ou-comment-la-quete-de-distractions-pour-echapper-au-reel-est-devenue-legitime_6825460_3232.html",
+  "date": "2026-12-26",
+  "heure": "2026-12-26T04:30+00:00",
+  "image": "https://img.lemde.fr/2026/12/22/1040/0/2844/1422/644/322/60/0/f4fb9ee_upload-1-xs9hstu7miv6-escapisme7def.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 0.5,
   "ajoutePar": "robot"
  },
  {
@@ -3275,429 +3713,6 @@
   "icone": "",
   "aussi": [],
   "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-les-temps-sont-durs-quand-les",
-  "titre": "\"Les temps sont durs\" : quand les appels à la solidarité familiale remplacent les listes de cadeaux pour Noël",
-  "resume": "La hausse du coût de la vie chamboule le quotidien, jusque dans la célébration de Noël. Les cadeaux deviennent alors, dans certains foyers, un moyen d'aider ses proches à faire face aux dépenses ordinaires. Mais oser en faire la demande est un pas difficile à franchir.",
-  "categorie": "economie",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/decouverte/noel/temoignages-les-temps-sont-durs-quand-les-appels-a-la-solidarite-familiale-remplacent-les-listes-de-cadeaux-pour-noel_8325303.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T18:05+00:00",
-  "image": "https://www.franceinfo.fr/pictures/GCkjfL35HwXcvypMz5brT0SWVxs/0x0:1920x1080/1500x843/2026/12/18/6b253bfcdb18f917310920.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-serbie-le-mouvement-etudiant-designe-l",
-  "titre": "Serbie: le mouvement étudiant désigne l'économiste Dejan Soskic comme Premier ministre",
-  "resume": "L'ancien gouverneur de la banque centrale serbe Dejan Soskic, 59 ans, a été désigné mercredi 23 décembre comme candidat au poste de Premier ministre par le mouvement étudiant, vainqueur des législatives d'octobre, au terme d'un processus démocratique inédit.",
-  "categorie": "france",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/europe/20261223-serbie-le-mouvement-%C3%A9tudiant-d%C3%A9signe-l-%C3%A9conomiste-dejan-soskic-comme-premier-ministre",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T17:44+00:00",
-  "image": "https://s.rfi.fr/media/display/536d76f4-fef5-11f1-8add-93f4f5b28d02/w:1280/p:16x9/AFP-20261223-E3AY7ZQ-v1-HighRes-SerbiaPoliticsParliamentElection.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-tout-va-bien-la-ville-de",
-  "titre": "\"Tout va bien ?\" : La ville de Paris appelle les seniors pour s'assurer qu'ils ne se sentent pas seuls pendant les fêtes",
-  "resume": "Les bénévoles de la mairie ont appelé plus de mille personnes pour s'assurer qu'ils allaient bien pendant cette période. Ce dispositif, à l'origine créé pour les périodes de crise comme la canicule, tend à se développer selon la mairie.",
-  "categorie": "sante",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/societe/solitude-et-isolement/reportage-tout-va-bien-la-ville-de-paris-appelle-les-seniors-pour-s-assurer-qu-ils-ne-se-sentent-pas-seuls-pendant-les-fetes_8341799.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T17:31+00:00",
-  "image": "https://www.franceinfo.fr/pictures/Xbhlz8w0b2trlW2o3tntSYqxkkQ/0x227:2420x1588/1500x843/2026/12/23/6b2c002e48ffa385143594.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-dans-le-nord-de-la-grece",
-  "titre": "Dans le nord de la Grèce, découverte d'une mosaïque majeure datant du IVe siècle avant J.-C.",
-  "resume": "Lundi 21 décembre 2026, le ministère grec de la Culture a annoncé que des archéologiques avaient mis au jour, en Macédoine centrale, dans le nord, une mosaïque extraordinaire, mesurant 150 m2, au sein d'un gymnase royal ayant vu passer Alexandre le Grand.",
-  "categorie": "sciences",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/europe/20261223-dans-le-nord-de-la-gr%C3%A8ce-d%C3%A9couverte-d-une-mosa%C3%AFque-majeure-datant-du-ive-si%C3%A8cle-avant-j-c",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T17:29+00:00",
-  "image": "https://s.rfi.fr/media/display/0f6d60da-fef1-11f1-a5cd-216aed18483f/w:1280/p:16x9/AFP-20261222-E37U6Z8-v1-HighRes-GreeceArchaeologyHeritageHistory.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.5,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-juge-qui-se-recuse-avocats-poursuivis",
-  "titre": "Juge qui se récuse, avocats poursuivis pour corruption : l’affaire Kemi Seba s’enlise en Afrique du Sud",
-  "resume": "L’activiste suprémaciste noir de 45 ans, arrêté en avril à Pretoria, reste en détention après une nouvelle série de rebondissements judiciaires. Le Béninois, déchu de sa nationalité française en 2024, fait l’objet d’une demande d’extradition de la part de Cotonou.",
-  "categorie": "international",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/afrique/article/2026/12/23/juge-qui-se-recuse-avocats-poursuivis-pour-corruption-l-affaire-kemi-seba-s-enlise-en-afrique-du-sud_6824906_3212.html",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T17:00+00:00",
-  "image": "https://img.lemde.fr/2026/12/23/0/0/3591/1795/644/322/60/0/e743fb8_upload-1-h0c7roe8fbza-afp-20260420-a8dg2xd-v1-highres-safricabenincrimelawcoupextradition.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "RFI",
-    "url": "https://www.rfi.fr/fr/afrique/20261222-afrique-du-sud-le-bras-droit-de-kemi-seba-reste-en-d%C3%A9tention-ses-deux-avocats-lib%C3%A9r%C3%A9s-sous-caution"
-   }
-  ],
-  "importance": 6.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-darren-star-realisateur-et-scenariste-avec",
-  "titre": "Darren Star, réalisateur et scénariste : « Avec “Emily in Paris”, je voulais imaginer une vie ici pour un personnage, mais aussi pour moi-même »",
-  "resume": "« La France dans les yeux de… Darren Star. » Saisi par la beauté de Paris à ses 19 ans, le réalisateur et scénariste américain a créé une série entière en son honneur quarante ans plus tard.",
-  "categorie": "france",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/23/darren-star-realisateur-et-scenariste-avec-emily-in-paris-je-voulais-imaginer-une-vie-ici-pour-un-personnage-mais-aussi-pour-moi-meme_6824905_4500055.html",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T17:00+00:00",
-  "image": "https://img.lemde.fr/2026/12/22/84/0/1620/810/644/322/60/0/ac2d21e_upload-1-xxy9dsfsebds-darren-mediadappel.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-espagne-la-conservatrice-alvarez-de-toledo",
-  "titre": "Espagne : la conservatrice Alvarez de Toledo élue présidente du Congrès",
-  "resume": "Cayetana Alvarez de Toledo, du Parti populaire (PP), a été élue présidente du Congrès espagnol des députés mercredi avec le soutien du parti d'extrême droite Vox.",
-  "categorie": "france",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/europe/20261223-espagne-la-conservatrice-alvarez-de-toledo-%C3%A9lue-pr%C3%A9sidente-du-congr%C3%A8s-des-d%C3%A9put%C3%A9s-avec-le-soutien-de-l-extr%C3%AAme-droite",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T16:59+00:00",
-  "image": "https://s.france24.com/media/display/46513f3a-fef2-11f1-99ab-c96e65c7c051/w:1024/p:16x9/070584c4ee1c1d880f1f1e659aa7db45ec8f3f04.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-israel-lue-annonce-une-feuille-de",
-  "titre": "Israël : L’UE annonce une « feuille de route » pour resserrer les liens avec l’État hébreu",
-  "resume": "L’Union européenne annonce un accord avec Israël sur une feuille de route commune, treize jours après l’investiture de Gadi Eisenkot. Aide à Gaza, recherche, violences en Cisjordanie : ce que prévoit le texte",
-  "categorie": "international",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/monde/israel/4271899-20261223-israel-ue-annonce-feuille-route-resserrer-liens-etat-hebreu?at_medium=display&at_campaign=149",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T16:57+00:00",
-  "image": "https://img.20mn.fr/Am3rh5pTSwSoYsvqddKGmyk/1444x920_deu-deutschland-allemagne-berlin-25-01-2022-fr-drapeaux-de-l-etat-d-israel-et-de-l-allemagne-et-drapeau-de-l-union-europeenne-ue-devant-le-reichtag-site-du-parlement-allemand-deutscher-bundestag-avec-drapeaux-allemands-et-inscription-dem-deutschen-volke-au-peuple-allemand-a-berlin-allemagne-parlement-allemand-le-bundestag-par-l-architecte-sir-norman-foster-le-bundestag-organisera-une-ceremonie-le-27-janvier-a-l-occasion-de-la-journee-internationale-de-commemoration-de-l-holocauste-ipon-boness-ipon0571-2201280815-credit-stefan-boness-ipon-sipa-2201280855",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/23/l-ue-et-israel-s-accordent-sur-une-feuille-de-route-pour-relancer-leur-cooperation_6824901_6325529.html"
-   }
-  ],
-  "importance": 5.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-le-palais-de-tokyo-va-fermer",
-  "titre": "Le Palais de Tokyo va fermer pour travaux pendant deux ans, à partir de l’été 2027",
-  "resume": "Confronté aux dernières canicules à Paris, le musée d’art contemporain va faire l’objet d’une rénovation, alors que sa toiture, ses menuiseries et ses fenêtres datent en « grande partie de 1937 », soit l’année de sa construction.",
-  "categorie": "culture",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/culture/article/2026/12/23/le-palais-de-tokyo-va-fermer-pour-travaux-pendant-deux-ans-a-partir-de-l-ete-2027_6824903_3246.html",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T16:54+00:00",
-  "image": "https://img.lemde.fr/2026/12/23/456/0/5472/2736/644/322/60/0/ae18789_upload-1-qsy437rtgur5-afp-20260211-4969978-v1-highres-franceparisartdecostylemuseummodernartcityparis.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-budget-peut-etre-aurait-on-pu",
-  "titre": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\", déclare Agnès Pannier-Runacher",
-  "resume": "Agnès Pannier-Runacher, députée du Pas-de-Calais, ancienne ministre de la Transition écologique, liste trois mesures du budget 2027, qu’elle qualifie de \"très mauvais\" : indemnités de licenciement taxées, contrats photovoltaïques stoppés, retraites indexées.",
-  "categorie": "france",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html#xtor=RSS-3-%5Bpolitique%5D",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T16:47+00:00",
-  "image": "https://www.franceinfo.fr/pictures/okl4waExmAm5LML1uWKzZ5OmFo8/0x0:900x1600/fit-in/1500x843/filters:upscale():fill(blur)/2026/12/23/6b2bfb128f1df680110885.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-les-virements-entre-les-banques-seront",
-  "titre": "Les virements entre les banques seront bloqués entre le 25 et le 28 décembre puis entre le 1er et le 4 janvier",
-  "resume": "Les flux d'argent entre les banques de la zone euro transitent via le système Target 2, ouvert tous les jours sauf les week-ends et lors de quelques moments dans l'année.",
-  "categorie": "economie",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/economie/les-virements-entre-les-banques-seront-bloques-entre-le-25-et-le-28-decembre-puis-entre-le-1er-et-le-4-janvier_8341646.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T16:45+00:00",
-  "image": "https://www.franceinfo.fr/pictures/wG10xr1mVWFOIAchOiUxo7m7cJA/0x0:5512x3100/1500x843/2026/12/23/6b2be4d462d7e613637125.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-spacex-se-rapproche-des-fusees-entierement",
-  "titre": "SpaceX se rapproche des fusées entièrement réutilisables",
-  "resume": "SpaceX a réussi mardi à rattraper le deuxième étage de sa mégafusée Starship, après avoir fait de même avec le propulseur la veille. Une double récupération inédite qui rapproche l'entreprise spatiale d'Elon Musk de son objectif de concevoir des fusées entièrement réutilisables.",
-  "categorie": "economie",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-spacex-se-rapproche-des-fus%C3%A9es-enti%C3%A8rement-r%C3%A9utilisables",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T16:40+00:00",
-  "image": "https://s.france24.com/media/display/21b23eae-fee8-11f1-949c-93f4f5b28d02/w:1024/p:16x9/vignette-space-x.png",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html"
-   },
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/internet/spacex/spacex-a-recupere-le-deuxieme-etage-de-sa-megafusee-starship-reussissant-un-double-historique_8340656.html#xtor=RSS-3-%5Bsciences%5D"
-   }
-  ],
-  "importance": 10.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-la-russie-consacre-7-milliards-deuros",
-  "titre": "La Russie consacre 7 milliards d’euros pour des opérations de propagande et de désinformation, selon un rapport",
-  "resume": "La Russie a dépensé environ 7 milliards d’euros en 2026 pour des opérations de propagande et de désinformation, selon un rapport du Centre européen d’excellence pour la lutte contre les menaces hybrides.",
-  "categorie": "international",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/monde/russie/la-russie-consacre-7-milliards-d-euros-pour-des-operations-de-propagande-et-de-desinformation_8341805.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T16:35+00:00",
-  "image": "https://www.franceinfo.fr/pictures/GIGBK4UfVJIyMUfcNaIMLajWL4o/0x0:3409x1917/1500x843/2026/12/23/6b2bf81d28ca7376828321.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-presidentielle-en-2027-les-dates-avancees",
-  "titre": "Présidentielle en 2027 : les dates avancées par l'Élysée",
-  "resume": "Le scrutin est avancé : l'élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, a annoncé l'Elysée. Un changement qui permet d'éviter un second tour au lendemain des défilés très politiques du 1er-Mai.",
-  "categorie": "france",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T16:24+00:00",
-  "image": "https://s.france24.com/media/display/f418a852-feec-11f1-88fa-216aed18483f/w:1024/p:16x9/FR-20261223-170410-171011-CS.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-la-guerre-fait-rage-a-proximite",
-  "titre": "\"La guerre fait rage à proximité de nos frontières et nous en ressentons les effets\" : un \"objet volant\" en provenance de Russie abattu en Finlande",
-  "resume": "\"Je ne peux pas confirmer s'il s'agissait d'un drone ou d'un missile mais c'était un objet sans pilote\", a précisé le chef de l'armée de l'air finlandais.",
-  "categorie": "international",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-guerre-fait-rage-a-proximite-de-nos-frontieres-et-nous-en-ressentons-les-effets-un-objet-volant-en-provenance-de-russie-abattu-en-finlande_8341748.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T16:22+00:00",
-  "image": "https://www.franceinfo.fr/pictures/QE3TOluj4yt6xQCE_Jlhfjv-EVQ/0x240:2599x1702/1500x843/2026/12/23/6b2bf35f5e8fe747827126.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "RFI",
-    "url": "https://www.rfi.fr/fr/europe/20261223-finlande-l-arm%C3%A9e-de-l-air-annonce-avoir-abattu-un-objet-volant-en-provenance-de-russie"
-   },
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/international/article/2026/12/23/la-finlande-a-abattu-un-engin-volant-dans-le-centre-du-pays_6824889_3210.html"
-   }
-  ],
-  "importance": 10.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-des-tensions-dapprovisionnement-sur-la-clomipramine",
-  "titre": "Des tensions d’approvisionnement sur la clomipramine, prescrite pour les dépressions",
-  "resume": "L’ANSM alerte sur des tensions d’approvisionnement touchant la clomipramine, un antidépresseur prescrit contre la dépression majeure. Deux dosages sont concernés, et les médecins sont invités à éviter de nouveaux traitements",
-  "categorie": "sante",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/sante/4271892-20261223-tensions-approvisionnement-clomipramine-prescrite-depressions?at_medium=display&at_campaign=149",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T16:16+00:00",
-  "image": "https://img.20mn.fr/BeZpFW7KQsCR9mc9_eWCCSk/1444x920_greve-nationale-des-pharmacie-pour-lutter-contre-la-penurie-de-medicaments-la-vente-sur-internet-et-la-deregulation-de-la-profession-nice-france-30-05-2024-syspeo-sys-a010-credit-syspeo-sipa-2405301129",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-la-boxe-le-rugby-et-le",
-  "titre": "La boxe, le rugby et le golf... Clint Eastwood et la passion du sport",
-  "resume": "Décédé à 96 ans, le réalisateur américain entretenait un lien étroit avec le sport, que ce soit derrière ou devant la caméra.",
-  "categorie": "culture",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/sports/la-boxe-le-rugby-et-le-golfeur-clint-eastwood-et-la-passion-du-sport_8341718.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T16:10+00:00",
-  "image": "https://www.franceinfo.fr/pictures/YwTRUUYqkFbuKEqqgOofEwb47e0/0x0:3792x2133/1500x843/2026/12/23/6b2bee3654323837902375.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-perou-au-moins-34-morts-dans",
-  "titre": "Pérou : au moins 34 morts dans une nouvelle coulée de boue dans les Andes",
-  "resume": "El ​Niño a encore frappé au Pérou. Au moins 34 personnes sont mortes et plus d'une centaine ont été blessées dans une nouvelle coulée de boue qui a enseveli plusieurs véhicules circulant sur une route des Andes, dans le sud-est du Pérou",
-  "categorie": "international",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-p%C3%A9rou-au-moins-34-morts-dans-une-nouvelle-coul%C3%A9e-de-boue-dans-les-andes",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T16:03+00:00",
-  "image": "https://s.france24.com/media/display/db456ee6-fee7-11f1-bd4f-93f4f5b28d02/w:1024/p:16x9/FR-20261223-160707-160834-CS.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-34-morts-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3210.html"
-   }
-  ],
-  "importance": 8.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-danone-kronenbourg-magnum-des-produits-de",
-  "titre": "Danone, Kronenbourg, Magnum… Des produits de ces marques vont disparaître des rayons des Intermarché et Netto",
-  "resume": "Faute d’accord sur les prix des produits de certaines marques, Intermarché et Netto décident de les boycotter",
-  "categorie": "economie",
-  "source": "20 Minutes",
-  "url": "https://www.20minutes.fr/consommation/4271891-20261223-danone-kronenbourg-magnum-produits-marques-vont-disparaitre-rayons-intermarche-netto?at_medium=display&at_campaign=149",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T16:00+00:00",
-  "image": "https://img.20mn.fr/v_ZeWhb5SNqY25vKmlsyUSk/1444x920_photo-d-illustration-grande-surface-intermarche-07allil-images-img-20240102-140223-credit-mourad-allili-sipa-2401051429",
-  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
-  "aussi": [],
-  "importance": 2.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-une-superlune-sera-visible-cette-nuit",
-  "titre": "Une superlune sera visible cette nuit en France : nos explications sur les différents « types » de lune qui existent",
-  "resume": "A l’occasion de la superlune qui devrait briller dans nos ciels dans la nuit du 23 au 24 décembre, « Le Monde » fait le point sur ce que dit l’astronomie des différentes teintes ou tailles que peuvent prendre les pleines lunes.",
-  "categorie": "sciences",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/sciences/article/2026/12/23/superlune-lune-bleue-lune-de-sang-quelles-sont-les-differences-entre-tous-ces-types-de-pleine-lune_6655920_1650685.html",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T16:00+00:00",
-  "image": "https://img.lemde.fr/2025/11/27/177/0/4217/2108/644/322/60/0/1be86c2_upload-1-1xbtikm8dacz-000-836x7we.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-presidentielle-en-france-chez-les-ecologistes",
-  "titre": "Présidentielle en France: chez les Écologistes, le ralliement à Jean-Luc Mélenchon laisse des traces",
-  "resume": "Malgré le feu vert de 67 % des militants écologistes, le choix de Marine Tondelier de soutenir Jean-Luc Mélenchon, le candidat pour l'élection présidentielle 2027 de La France insoumise (LFI) provoque une véritable fracture au sein du parti.",
-  "categorie": "environnement",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/france/20261223-pr%C3%A9sidentielle-en-france-chez-les-%C3%A9cologistes-le-ralliement-%C3%A0-jean-luc-m%C3%A9lenchon-laisse-des-traces",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T15:49+00:00",
-  "image": "https://s.rfi.fr/media/display/3a40dcfc-fedc-11f1-b274-dda51d11c6f2/w:1280/p:16x9/AFP-20261213-E2D3899-v2-MidRes-France2027PoliticsElection.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.2,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-une-famille-de-singapour-anthony-chen",
-  "titre": "\"Une Famille de Singapour\" : Anthony Chen clôt sa trilogie sociologique avec un tableau en clair-obscur dans un archipel pétri de contrastes",
-  "resume": "Le cinéaste singapourien dépeint un portrait de famille piégée par les conventions et les miroirs aux alouettes du régime capitaliste local.",
-  "categorie": "culture",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/une-famille-de-singapour-anthony-chen-clot-sa-trilogie-sociologique-avec-un-tableau-en-clair-obscur-dans-un-archipel-petri-de-contrastes_8340797.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T15:30+00:00",
-  "image": "https://www.franceinfo.fr/pictures/Ckh5EEwu74tUo3UyPUB_mf1rfZI/18x0:1863x1038/1500x843/2026/12/23/6b2be61c33c3c869003033.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 2.7,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-les-equipes-des-candidats-a-la",
-  "titre": "Les équipes des candidats à la présidentielle ont-elles misé sur le made in France pour leurs produits dérivés ?",
-  "resume": "La présidentielle pourrait vous donner des idées de cadeaux : mugs, tee-shirts, peluches… Tous les candidats ont leurs produits fétiches. Toutefois, le made in France n'est pas toujours d'actualité.",
-  "categorie": "france",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/elections/presidentielle-2027-les-equipes-des-candidats-ont-elles-mise-sur-le-made-in-france-pour-leurs-produits-derives_8341625.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T15:17+00:00",
-  "image": "https://www.franceinfo.fr/pictures/yYYbbTZ1T28kF8TeDmoQi-wWqiY/0x16:1201x691/1500x843/2026/12/23/6b2be5d1b61bc971918506.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-ouigo-train-classique-larme-ultra-low",
-  "titre": "Ouigo Train classique, l’arme ultra-low cost de la SNCF pour arracher des clients à la voiture et aux voyages en bus",
-  "resume": "Lancée en 2022, neuf ans après les TGV Ouigo, l’offre ferroviaire à très bas prix assurés par des vieux trains Corail permet de commercialiser des billets entre 10 et 59 euros l’aller simple et d’attirer de nouveaux voyageurs.",
-  "categorie": "economie",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/economie/article/2026/12/23/ouigo-train-classique-l-arme-ultra-low-cost-de-la-sncf-pour-arracher-des-clients-a-la-voiture-et-aux-voyages-en-bus_6824884_3234.html",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T15:00+00:00",
-  "image": "https://img.lemde.fr/2026/12/22/75/0/4790/2395/644/322/60/0/f8b7604_upload-1-kmhz7c6ru9iw-afp-20220411-328669r-v1-highres-franceeconomytransportrailway.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-ils-veulent-effacer-notre-memoire-la",
-  "titre": "\"Ils veulent effacer notre mémoire\" : la Russie détruit des navires du XVIIIe siècle en Ukraine",
-  "resume": "Le 13 décembre, une attaque de drone russe a entraîné la destruction de trois navires historiques entreposés dans un musée maritime de la réserve de Khortytsia, dans le sud-est de l’Ukraine.",
-  "categorie": "culture",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/europe/20261223-effacer-m%C3%A9moire-russie-d%C3%A9truit-navires-xviiie-siecle-ukraine-unesco-patrimoine",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T14:56+00:00",
-  "image": "https://s.france24.com/media/display/6a00b442-fe16-11f1-9050-216aed18483f/w:1024/p:16x9/935359707-29718319077808695-7410591327687740021-n.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.2,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-23-espagne-sur-quoi-le-pp-et",
-  "titre": "Espagne : sur quoi le PP et Vox se sont mis d'accord ?",
-  "resume": "Le nouveau Parlement espagnol, où la droite dispose d'une majorité relative, se réunit mercredi 23 décembre, première étape vers la formation d'un gouvernement d'alliance avec l'extrême droite en dépit de divergences persistantes sur la politique migratoire.",
-  "categorie": "france",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-espagne-sur-quoi-le-pp-et-vox-se-sont-mis-d-accord",
-  "date": "2026-12-23",
-  "heure": "2026-12-23T14:52+00:00",
-  "image": "https://s.france24.com/media/display/1e978692-fedf-11f1-8a4f-b345180e84f4/w:1024/p:16x9/FR-20261223-153105-153407-CS.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.2,
   "ajoutePar": "robot"
  }
 ]
