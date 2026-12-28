@@ -1,5 +1,437 @@
 [
  {
+  "id": "m-2026-12-28-la-station-de-la-clusaz-porte",
+  "titre": "La station de La Clusaz porte plainte après la diffusion d'une fausse vidéo annonçant un accident mortel sur une attraction du domaine skiable",
+  "resume": "La vidéo, contenant une fausse information, a été diffusée le jour de Noël sur les réseaux sociaux par un compte se présentant comme un média social, Swatter TV Info.",
+  "categorie": "sciences",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/faits-divers/la-station-de-la-clusaz-porte-plainte-apres-la-diffusion-d-une-fausse-video-annoncant-un-accident-mortel-sur-une-attraction-du-domaine-skiable_8347637.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T20:59+00:00",
+  "image": "https://www.franceinfo.fr/pictures/n7JQoN4__1bzEA9s1TAXd5BoePM/0x0:800x450/1500x843/2026/12/28/6b32cd858f9b2406697961.jpeg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.5,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-cameroun-apres-le-drame-du-concert",
+  "titre": "Cameroun: après le drame du concert de Tiakola, la société civile exige une enquête transparente",
+  "resume": "Capacité du stade dépassée, sécurité insuffisante, soupçons de corruption : des ONG et des professionnels de la culture dénoncent les failles qui ont, selon eux, conduit à la mort d'au moins 21 personnes à Yaoundé. Ils veulent que toutes les responsabilités soient établies.",
+  "categorie": "international",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/afrique/20261228-cameroun-apr%C3%A8s-le-drame-du-concert-de-tiakola-la-soci%C3%A9t%C3%A9-civile-exige-une-enqu%C3%AAte-transparente",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T20:39+00:00",
+  "image": "https://s.rfi.fr/media/display/17b67e2e-0217-11f2-9092-c96e65c7c051/w:1280/p:16x9/2026-12-27T130502Z-1456651548-RC2CGPAFAEJG-RTRMADP-3-CAMEROON-CRUSH.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/monde/afrique/cameroun/bousculade-mortelle-avant-le-concert-de-tiakola-ce-que-l-on-sait-du-drame_8347496.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-au-concert-de-tiakola-au-moins-21-personnes-decedent-dans-une-bousculade_6825893_6717263.html"
+   }
+  ],
+  "importance": 12.0,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-dans-les-yvelines-des-retraites-expulses",
+  "titre": "Dans les Yvelines, des retraités expulsés de leur résidence pour seniors",
+  "resume": "À Rambouillet, dans les Yvelines, une résidence pour seniors a fait faillite un an seulement après son ouverture. Trente retraités doivent quitter leur logement d’ici au 23 janvier.",
+  "categorie": "sante",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/sante/senior/dans-les-yvelines-des-retraites-expulses-de-leur-residence-pour-seniors_8347613.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T20:25+00:00",
+  "image": "https://www.franceinfo.fr/pictures/oj2J8HXSToVsA3o6Awqc38XTTt8/0x49:1321x792/1500x843/2026/12/28/6b32c222783fb762328131.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-la-circulation-reste-interrompue-pour-une",
+  "titre": "La circulation reste interrompue pour une durée indéterminée au sud de Paris",
+  "resume": "Le trafic du RER B restera interrompu cette semaine entre Antony et Le Guichet après l’incendie de la gare de Massy-Palaiseau. Ce lundi, la RATP ne pouvait toujours pas annoncer de date de reprise",
+  "categorie": "france",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/societe/4272486-20261228-rer-b-circulation-reste-interrompue-duree-indeterminee-sud-paris?at_medium=display&at_campaign=149",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T20:25+00:00",
+  "image": "https://img.20mn.fr/XAzucFR5Staezc2moUCeAyk/1444x920_rer-b-a-la-gare-de-chatelet-les-halles-paris-benayacheadil-adil0291-credit-adil-benayache-sipa-2502221159",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-bercy-annonce-avoir-ete-victime-dun",
+  "titre": "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
+  "resume": "L’accès au site « cadastre.gouv.fr » est interrompu par les services du ministère depuis le 24 décembre. L’ampleur des informations dérobées et le nombre de personnes concernées sont toujours en cours d’analyse.",
+  "categorie": "economie",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T20:04+00:00",
+  "image": "https://img.lemde.fr/2026/09/11/500/0/6000/3000/644/322/60/0/32161c4_ftp-1-huljk38qn5aa-2026-09-11t093419z-396444773-rc2xgnab5qo1-rtrmadp-3-france-budget.JPG",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "20 Minutes",
+    "url": "https://www.20minutes.fr/high-tech/4272483-20261228-cyberattaque-bercy-annonce-vol-donnees-service-consultation-plan-cadastral?at_medium=display&at_campaign=149"
+   }
+  ],
+  "importance": 6.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-renforcement-des-pouvoirs-des-prefets-la",
+  "titre": "Renforcement des pouvoirs des préfets : la réforme validée par le Conseil d’Etat",
+  "resume": "La plus haute juridiction administrative a rejeté, lundi 28 décembre, les recours déposés par l’UNSA-Fonction publique contre des décrets de juillet 2025 venus étendre les compétences des préfets.",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T20:03+00:00",
+  "image": "https://img.lemde.fr/2026/10/12/535/0/8192/4096/644/322/60/0/151ad7d_upload-1-14ymkmmczgtn-000-79vj8t4.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-le-corps-de-joy-valentin-a",
+  "titre": "Le corps de Joy Valentin a été \"très probablement\" retrouvé",
+  "resume": "Le corps de Joy Valentin a \"très probablement\" été repêché, lundi 28 décembre, dans un canal de Meurthe-et-Moselle. L’adolescente âgée de 15 ans, qui a disparu la veille de Noël, avait quitté le domicile familial en pleine nuit pour des raisons encore inconnues.",
+  "categorie": "international",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/repere-par-un-drone-dans-un-canal-le-corps-de-joy-valentin-a-ete-tres-probablement-retrouve_8347580.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T19:33+00:00",
+  "image": "https://www.franceinfo.fr/pictures/PfZeHkaj715Zk0mOL-gPbA_W1hY/0x77:1316x818/1500x843/2026/12/28/6b32b77c26ef6794529747.png",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/28/disparition-de-joy-valentin-le-corps-retrouve-dans-un-canal-est-tres-probablement-celui-de-l-adolescente-annonce-le-parquet-de-nancy-qui-privilegie-la-these-de-l-accident_6826048_3225.html"
+   },
+   {
+    "source": "20 Minutes",
+    "url": "https://www.20minutes.fr/societe/4272422-20261228-disparition-joy-meurthe-moselle-corps-retrouve-canal?at_medium=display&at_campaign=149"
+   }
+  ],
+  "importance": 9.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-avec-l-adoption-du-budget-173",
+  "titre": "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la rentrée 2027",
+  "resume": "Cette mesure concerne les foyers où les parents gagnent au moins 30 000 euros de revenu par part, et représenterait environ 60 millions d'euros d'économie selon le gouvernement.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T19:26+00:00",
+  "image": "https://www.franceinfo.fr/pictures/HUKmfNY0XykEfa1huXYR9EeplrE/0x219:4256x2613/1500x843/2026/12/28/6b32b798ee5a0341951325.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-yvelines-la-doyenne-des-francais-est",
+  "titre": "Yvelines : La doyenne des Français est morte à l’âge de 114 ans",
+  "resume": "Née en 1912, Madeleine Dellamonica est décédée à l’âge de 114 ans et était la doyenne de France depuis le mois de février",
+  "categorie": "france",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/societe/4272481-20261228-yvelines-doyenne-francais-morte-age-114-ans?at_medium=display&at_campaign=149",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T19:21+00:00",
+  "image": "https://img.20mn.fr/lZJwv3kOSA2Ypbw3aD0k-Sk/1444x920_madeleine-dellamonica-est-decedee-a-l-age-de-114-ans",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-l-investiture-de-saddam-haftar-au",
+  "titre": "L'investiture de Saddam Haftar au commandement de l'ANL annonce une nouvelle période en Libye",
+  "resume": "En Libye, Saddam Haftar, le fils du maréchal Khalifa Haftar, a prêté serment aujourd'hui devant le Parlement en tant que commandant en chef de l'armée de l'est de la Libye.",
+  "categorie": "international",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/afrique/20261228-l-investiture-de-saddam-haftar-au-commandement-de-l-anl-annonce-une-nouvelle-p%C3%A9riode-en-libye",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T19:01+00:00",
+  "image": "https://s.rfi.fr/media/display/da63b174-02f0-11f2-98e4-b345180e84f4/w:1280/p:16x9/AFP-20261222-E38D8G3-v1-HighRes-LibyaArmyPolitics.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-suppression-de-postes-a-france-travail",
+  "titre": "Suppression de postes à France Travail : les salariés en colère",
+  "resume": "Le budget 2027 prévoit de supprimer 900 postes d’agents à France Travail. Et ce, alors qu’il y a de plus en plus de demandeurs d’emploi. Pour les syndicalistes et les conseillers d’emploi, l’annonce passe mal.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/economie/emploi/pole-emploi/suppression-de-postes-a-france-travail-les-salaries-en-colere_8347163.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T19:00+00:00",
+  "image": "https://www.franceinfo.fr/pictures/MXcnPux6eB33_-lZYRaOjaIr_qc/0x656:1080x1263/1500x843/2026/12/28/6b3265a870a1e613493230.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-guinee-les-familles-reticentes-a-confier",
+  "titre": "Guinée : les familles réticentes à confier leurs manuscrits au musée",
+  "resume": "🇬🇳 En Guinée, des manuscrits vieux de plusieurs siècles sont au cœur d’un bras de fer. L’État veut les réunir dans un nouveau musée national. Mais les familles qui les gardent depuis des générations craignent de perdre leur histoire.",
+  "categorie": "culture",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-guin%C3%A9e-les-familles-r%C3%A9ticentes-%C3%A0-confier-leurs-manuscrits-au-mus%C3%A9e",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T18:21+00:00",
+  "image": "https://s.france24.com/media/display/48c18924-02e8-11f2-b915-93f4f5b28d02/w:1024/p:16x9/Couv-GUINEE-Manuscrits.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-le-chef-de-l-onu-demande",
+  "titre": "Le chef de l'ONU demande la \"cessation immédiate\" des \"attaques transfrontalières\" au Soudan",
+  "resume": "Le Soudan accuse son voisin éthiopien d'avoir permis à des paramilitaires de franchir la frontière entre les deux pays.",
+  "categorie": "international",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/monde/afrique/soudan/le-chef-de-l-onu-demande-la-cessation-immediate-des-attaques-transfrontalieres-au-soudan_8347526.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T18:19+00:00",
+  "image": "https://www.franceinfo.fr/pictures/4M9FzQsLTA-NKoTxg9mfCroFM4U/0x323:6208x3815/1500x843/2026/12/28/6b32a299ddd55018814886.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.9,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-palestine-le-bilan-des-morts-a",
+  "titre": "Palestine: le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé",
+  "resume": "Plus d'un an après l'entrée en vigueur du cessez-le-feu, le décompte continue de s'alourdir dans l'enclave palestinienne. Il reste incomplet : des milliers de personnes sont portées disparues, et les secours manquent de moyens pour fouiller les décombres.",
+  "categorie": "sante",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T18:13+00:00",
+  "image": "https://s.rfi.fr/media/display/1ad3d2ae-02ea-11f2-9bf5-216aed18483f/w:1280/p:16x9/AP26360551906710.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [],
+  "importance": 2.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-a-l-approche-du-reveillon-2027",
+  "titre": "A l'approche du réveillon 2027, Airbnb relance son dispositif anti-fêtes pour ses locations en France",
+  "resume": "Analyse des réservations suspectes, blocage automatique, recommandations aux propriétaires... La plateforme américaine de locations touristiques a annoncé lundi le renforcement de sa technologie \"anti-fêtes\", reconduite pour le Nouvel-An.",
+  "categorie": "economie",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/a-l-approche-du-reveillon-2027-airbnb-relance-son-dispositif-anti-fetes-pour-ses-locations-en-france_8347478.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T18:07+00:00",
+  "image": "https://www.franceinfo.fr/pictures/mAxJCbMU-uUgpfeKcoodm3Sg53M/0x0:6015x3380/1500x843/2023/04/04/642bc331774be_airbnb.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 3.4,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-philippe-druillet-auteur-de-bd-et",
+  "titre": "Philippe Druillet, auteur de BD et artiste protéiforme : « J’espère avoir une petite place dans une éternité réduite »",
+  "resume": "Malgré une créativité intacte, l’artiste qui a inspiré George Lucas se sent entravé par son âge et le deuil de son épouse.",
+  "categorie": "culture",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/culture/article/2026/12/28/philippe-druillet-auteur-de-bd-et-artiste-proteiforme-j-espere-avoir-une-petite-place-dans-une-eternite-reduite_6826084_3246.html",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T18:00+00:00",
+  "image": "https://img.lemde.fr/2026/12/15/688/0/4480/2240/644/322/60/0/680990c_upload-1-veegzyt1j6xr-261214jbalague-lemonde-druillet-002.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-valenciennes-gratuits-depuis-octobre-les-transports",
+  "titre": "Valenciennes : Gratuits depuis octobre, les transports en commun redeviendront payants au 1er janvier",
+  "resume": "Dans le Valenciennois, les bus et tramways du réseau Transvilles redeviendront payants dès le 1er janvier 2027. Instaurée face à la hausse des prix du carburant, indique Ici.fr",
+  "categorie": "economie",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/societe/4272476-20261228-valenciennes-gratuits-depuis-octobre-transports-commun-redeviendront-payants-1er-janvier?at_medium=display&at_campaign=149",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T17:58+00:00",
+  "image": "https://img.20mn.fr/RKaVApbpTMu36Q0u6ZS7yik/1444x920_tram-port-du-masque-reste-obligatoire-dans-les-transports-collectifs-mais-fin-du-passe-vaccinal-depuis-le-14-mars-reste-le-passe-sanitaire-seulement-pour-certains-etablissements-nice-france-14-03-2022-syspeo-sys-a016-2203141708",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [],
+  "importance": 2.3,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-apres-loffensive-lancee-au-soudan-par",
+  "titre": "Après l’offensive lancée au Soudan par des paramilitaires en Ethiopie, le risque de l’escalade régionale",
+  "resume": "Les combats se poursuivent depuis l’assaut du 25 décembre, lorsque des soldats des FSR venus d’Ethiopie ont ciblé une ville située à la frontière soudanaise. Le premier ministre éthiopien, Abiy Ahmed, nie pour l’heure l’implication de son pays.",
+  "categorie": "international",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T17:49+00:00",
+  "image": "https://img.lemde.fr/2026/12/27/633/0/3800/1900/644/322/60/0/2021d35_ftp-1-m9spstyu9ge1-afp-e3g46nq.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-ultradroite-deux-hommes-condamnes-a-un",
+  "titre": "Ultradroite : deux hommes condamnés à un an de prison avec sursis pour « violences volontaires » dans un bar du Gard proche du PCF",
+  "resume": "L’agression, en mai 2025, de bénévoles et de clients du bar associatif « Le Prolé » avait fait l’objet d’une « organisation préalable » des membres d’ultradroite, d’après le tribunal judiciaire d’Alès.",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/societe/article/2026/12/28/ultradroite-deux-hommes-condamnes-a-un-an-de-prison-avec-sursis-pour-violences-volontaires-dans-un-bar-du-gard-proche-du-pcf_6826078_3224.html",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T17:30+00:00",
+  "image": "https://img.lemde.fr/2026/05/26/250/0/3000/1500/644/322/60/0/3333cf8_upload-1-4dyxyjockhaz-frame-1142.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-parite-le-president-du-conseil-departemental",
+  "titre": "Parité : le président du conseil départemental de l’Eure, mis à l’amende pour avoir nommé trop de femmes, dénonce une décision contraire à « l’esprit de la loi »",
+  "resume": "Une loi de 2012, remaniée en 2019, pose des conditions de parité entre hommes et femmes dans les nominations aux postes d’encadrement et de direction. Alexandre Rassaërt espère obtenir l’exonération de la pénalité financière de 90 000 euros.",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/politique/article/2026/12/28/parite-le-president-du-conseil-departemental-de-l-eure-mis-a-l-amende-pour-avoir-nomme-trop-de-femmes-denonce-une-decision-contraire-a-l-esprit-de-la-loi_6826076_823448.html",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T17:27+00:00",
+  "image": "https://img.lemde.fr/2026/09/07/0/0/3000/1500/644/322/60/0/e6cee08_upload-1-drthls9z31pj-frame-1232.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-le-musicien-et-chanteur-americain-frank",
+  "titre": "Le musicien et chanteur américain Frank Ocean dévoile son premier titre sur la toile après six ans d'absence",
+  "resume": "On sait que l'artiste, qui cultive le mystère autour de son processus créatif, travaillait sur un album au Japon et préparait également un film.",
+  "categorie": "culture",
+  "source": "franceinfo",
+  "url": "https://www.franceinfo.fr/culture/musique/le-musicien-et-chanteur-americain-frank-ocean-devoile-son-premier-titre-sur-la-toile-apres-six-ans-d-absence_8347286.html#xtor=RSS-3-[lestitres]",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T17:23+00:00",
+  "image": "https://www.franceinfo.fr/pictures/TDm33sPgZX_FM9jP4ccfEx6pG5w/0x0:4767x2681/1500x843/2026/12/28/6b328c4bde27b443505184.jpg",
+  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-trafic-de-puces-nvidia-l-entreprise",
+  "titre": "Trafic de puces Nvidia : l'entreprise Megaspeed inculpée d'infractions financières à Singapour",
+  "resume": "L'entreprise Megaspeed International a été inculpée lundi à Singapour pour infractions financières, soupçonnée d'avoir aidé des entreprises chinoises à contourner les restrictions américaines à l'export des puces avancées Nvidia pour l'intelligence artificielle (IA).",
+  "categorie": "economie",
+  "source": "France 24",
+  "url": "https://www.france24.com/fr/asie-pacifique/20261228-trafic-de-puces-nvidia-l-entreprise-megaspeed-inculp%C3%A9e-d-infractions-financi%C3%A8res-%C3%A0-singapour",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T17:03+00:00",
+  "image": "https://s.france24.com/media/display/a899021c-02e0-11f2-9bbc-dda51d11c6f2/w:1024/p:16x9/d1ed786a238b539a0416aaa0b1a8fd99ff6f7147.jpg",
+  "icone": "",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/28/megaspeed-la-societe-soupconnee-d-avoir-detourne-des-puces-nvidia-vers-la-chine-inculpee-d-infractions-financieres-a-singapour_6826036_3210.html"
+   },
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/internet/nvidia/l-entreprise-megaspeed-inculpee-d-infractions-financieres-a-singapour_8346620.html#xtor=RSS-3-%5Binternet%5D"
+   }
+  ],
+  "importance": 9.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-lactualite-scientifique-2026-vue-par-le",
+  "titre": "L’actualité scientifique 2026 vue par « Le Monde » : retrouvez les 24 faits marquants et cinq personnalités de l’année",
+  "resume": "L’espoir d’un vaccin contre le cancer, le survol de la Lune par Artemis-2, des fossiles préhumains au Maroc… (Re)découvrez les temps forts de l’actualité scientifique et médicale, ainsi que les personnalités qui ont laissé leur empreinte sur l’année écoulée.",
+  "categorie": "sciences",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/sciences/article/2026/12/28/l-actualite-scientifique-2026-vue-par-le-monde-retrouvez-les-24-faits-marquants-et-cinq-personnalites-de-l-annee_6826075_1650684.html",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T17:00+00:00",
+  "image": "https://img.lemde.fr/2026/09/16/594/190/3637/1819/644/322/60/0/7a0cf40_upload-1-3kgnjthew8eg-image-1.png",
+  "icone": "",
+  "aussi": [],
+  "importance": 2.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-bangladesh-sheikh-hasina-n-est-pas",
+  "titre": "Bangladesh: «Sheikh Hasina n'est pas rentrée, mais tout le monde en parle»",
+  "resume": "Refoulée lundi 28 décembre à la frontière indienne, l'ex-Première ministre Sheikh Hasina a échoué à regagner le Bangladesh, où elle a été condamnée à mort pour la répression sanglante du soulèvement de l'été 2024, qui a fait 1 400 morts.",
+  "categorie": "international",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-bangladesh-sheikh-hasina-n-est-pas-rentr%C3%A9e-mais-tout-le-monde-en-parle",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T16:31+00:00",
+  "image": "https://s.rfi.fr/media/display/d55d8eb4-02d9-11f2-b850-c96e65c7c051/w:1280/p:16x9/2026-12-28T085318Z-1649671536-RC2WGPARC8OG-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg",
+  "icone": "https://www.rfi.fr/apple-touch-icon.png",
+  "aussi": [
+   {
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/28/au-bangladesh-la-tentative-de-retour-avortee-de-sheikh-hasina-ancienne-premiere-ministre_6826059_3210.html"
+   }
+  ],
+  "importance": 6.3,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-paracetamol-francais-pourra-t-on-le",
+  "titre": "Paracétamol français : Pourra-t-on le demander ? Sera-t-il plus cher ? De meilleure qualité ? On fait le point",
+  "resume": "D’ici 2028, 80 % du paracétamol vendu en France sera fabriqué en France. Qu’est-ce que cela va changer concrètement ? On vous explique",
+  "categorie": "sante",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/sante/4272402-20261228-paracetamol-francais-pourra-demander-plus-cher-meilleure-qualite-fait-point?at_medium=display&at_campaign=149",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T16:23+00:00",
+  "image": "https://img.20mn.fr/-FIDqGX3QA-8_Xto9WumvSk/1444x920_le-paracetamol-dont-le-principe-actif-sera-fabrique-en-france-arrivera-dans-les-pharmacies-en-juillet-2027",
+  "icone": "https://www.20minutes.fr/favicons/favicon.ico",
+  "aussi": [
+   {
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/sante/du-paracetamol-100-francais-bientot-disponible_8347598.html#xtor=RSS-3-%5Bsante%5D"
+   }
+  ],
+  "importance": 7.8,
+  "ajoutePar": "robot"
+ },
+ {
+  "id": "m-2026-12-28-la-france-a-lheure-du-declassement",
+  "titre": "La France à l’heure du déclassement : le « déclin français », une notion aussi vieille que la Révolution française",
+  "resume": "« La peur du déclassement français » (2/10). Le sentiment d’un déclassement du pays des droits de l’homme a pris de multiples formes selon les époques, et s’accentue depuis les années 1980.",
+  "categorie": "france",
+  "source": "Le Monde",
+  "url": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-le-declin-francais-une-notion-aussi-vieille-que-la-revolution-francaise_6826065_823448.html",
+  "date": "2026-12-28",
+  "heure": "2026-12-28T15:00+00:00",
+  "image": "https://img.lemde.fr/2026/12/06/1032/0/3146/1573/644/322/60/0/b1bae82_upload-1-ydvtkmpsivbz-mmagnin-meeting-raphael-glucksman-30.jpg",
+  "icone": "",
+  "aussi": [],
+  "importance": 3.7,
+  "ajoutePar": "robot"
+ },
+ {
   "id": "m-2026-12-28-cuba-l-ambassadrice-de-cuba-en",
   "titre": "Cuba : l'ambassadrice de Cuba en France dénonce une agression militaire",
   "resume": "L'ambassadrice de Cuba en France, Yurielkys Sarduy-Martinez, a qualifié les récentes frappes américaines d'\"agression militaire\" illégale contre un État souverain et a appelé la communauté internationale à les condamner.",
@@ -3260,474 +3692,6 @@
   "icone": "",
   "aussi": [],
   "importance": 2.8,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-un-apero-avec-lhumoriste-ana-godefroy",
-  "titre": "Un apéro avec l’humoriste Ana Godefroy : « Les artistes ont un problème avec la culture dite “populaire” »",
-  "resume": "Chaque semaine, « L’Epoque » paie son coup. Connue pour son humour spontané et sarcastique sur les réseaux sociaux, la chroniqueuse de « Quotidien » jouera son seule-en-scène dans toute la France, dès janvier 2027.",
-  "categorie": "culture",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/m-perso/article/2026/12/25/un-apero-avec-l-humoriste-ana-godefroy-les-artistes-ont-un-probleme-avec-la-culture-dite-populaire_6825290_4497916.html",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T17:00+00:00",
-  "image": "https://img.lemde.fr/2026/12/10/222/0/2354/1177/644/322/60/0/2f1a0b1_upload-1-jwbf4lk11kpq-ana-5988-def-rec.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 3.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-on-a-pu-degager-les-voies",
-  "titre": "\"On a pu dégager les voies respiratoires\", le judoka français Dayyan Boulemtafes et son frère sauvent deux skieurs emportés par une avalanche",
-  "resume": "Le médaillé européen et mondial en -73kg, accompagné de son petit frère, a réussi à localiser puis à sortir de sous la neige deux hommes, jeudi, près de la station de Saint François Longchamp, en Savoie.",
-  "categorie": "sport",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/sports/judo/on-a-pu-degager-les-voies-respiratoires-le-judoka-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs-emportes-par-une-avalanche_8344436.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T16:21+00:00",
-  "image": "https://www.franceinfo.fr/pictures/g3VOcjuflWRcbThlI0SOBvNtoWM/0x322:3091x2061/1500x843/2026/12/25/6b2e8e8878805239144845.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "France 24",
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-deux-fr%C3%A8res-sauvent-des-skieurs-emport%C3%A9s-par-une-avalanche-en-savoie"
-   }
-  ],
-  "importance": 6.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-un-francais-sur-cinq-est-il",
-  "titre": "Un Français sur cinq est-il mal ou non inscrit sur les listes électorales, comme l'affirme la députée LFI Aurélie Trouvé ?",
-  "resume": "Selon la députée LFI Aurélie Trouvé, un Français sur cinq est mal ou non inscrit sur les listes électorales. Cette affirmation est vraie.",
-  "categorie": "france",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/un-francais-sur-cinq-est-il-mal-ou-non-inscrit-sur-les-listes-electorales-comme-l-affirme-la-deputee-lfi-aurelie-trouve_8314464.html#xtor=RSS-3-%5Bpolitique%5D",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T16:20+00:00",
-  "image": "https://www.franceinfo.fr/pictures/I95EF2JBsax_IGanICtLVN4-t0Y/0x0:8192x4608/1500x843/2026/12/25/6b2e98f05147f848839221.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 0.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-c-est-tellement-eloigne-de-la",
-  "titre": "\"C'est tellement éloigné de la vérité\" : le loup d'Intermarché agace les éleveurs",
-  "resume": "Le loup d'Intermarché, qui devient végétarien pour se faire aimer, est de retour cette année avec un louveteau. Les éleveurs, qui subissent les attaques de loups sur leurs troupeaux, ne sont pas vraiment attendris par la publicité.",
-  "categorie": "economie",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/c-est-tellement-eloigne-de-la-verite-le-loup-d-intermarche-agace-les-eleveurs_8344388.html#xtor=RSS-3-%5Beconomie%5D",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T16:18+00:00",
-  "image": "https://www.franceinfo.fr/pictures/HJT7KkORK8NibsturY6o61nWI2o/0x73:1246x774/1500x843/2026/12/25/6b2e7c8d38947710686438.png",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 0.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-la-chine-predit-un-chaos-provoque",
-  "titre": "La Chine prédit un \"chaos\" provoqué par les restrictions américaines sur les puces et promet \"de fermes contre-mesures\"",
-  "resume": "Le Congrès américain a adopté à une écrasante majorité une loi qui limite encore davantage l'accès de la Chine aux puces américaines, mais aussi à certaines technologies stratégiques venues d'autres pays.",
-  "categorie": "international",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/monde/chine/la-chine-predit-un-chaos-provoque-par-les-restrictions-americaines-sur-les-puces-et-promet-de-fermes-contre-mesures_8344451.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T16:15+00:00",
-  "image": "https://www.franceinfo.fr/pictures/1urwUTQjLPcXqfQmF54HYn31eGg/0x595:5717x3811/1500x843/2026/12/25/6b2e92aa0d94b847436552.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html"
-   }
-  ],
-  "importance": 8.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-les-lunettes-connectees-meta-dans-le",
-  "titre": "Les lunettes connectées Meta dans le viseur des justices européennes",
-  "resume": "La justice néerlandaise a décidé ce vendredi d'interdire la vente des lunettes connectées Meta aux Pays-Bas. Le tribunal a estimé qu'elles permettent trop facilement de filmer ou de photographier des personnes à leur insu.",
-  "categorie": "international",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T15:52+00:00",
-  "image": "https://www.franceinfo.fr/pictures/KznCKEbmadxGGhuUH1LP93vEaGY/0x123:5305x3107/1500x843/2026/12/25/6b2e8a195fba7696734016.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 3.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-sur-hbo-max-harry-potter-soffre",
-  "titre": "Sur HBO Max, « Harry Potter » s’offre un retour aux sources",
-  "resume": "La chaîne qui a diffusé « Soprano » et « Game of Thrones » s’offre un détour dans un univers plus connu avec une adaptation au long cours et de qualité de la saga créée par l’autrice J. K. Rowling.",
-  "categorie": "culture",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/culture/article/2026/12/25/sur-hbo-max-harry-potter-s-offre-un-retour-aux-sources_6825283_3246.html",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T15:50+00:00",
-  "image": "https://img.lemde.fr/2026/12/17/94/0/3000/1500/644/322/60/0/2d2a0e7_upload-1-0wbfwglvvwme-harry-potter-hbo-max-1.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/culture/series/harry-potter-un-retour-a-l-ecole-des-sorciers-qui-tient-toutes-ses-promesses_8344229.html#xtor=RSS-3-[lestitres]"
-   }
-  ],
-  "importance": 6.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-inde-comment-le-mouvement-des-cafards",
-  "titre": "Inde: comment le mouvement des «cafards» a réussi à affaiblir Narendra Modi",
-  "resume": "Cette semaine en Asie, retour sur un phénomène politique qui a secoué l'Inde en 2026 : le mouvement des « cafards », un mouvement de jeunesse qui a provoqué des manifestations monstre, jusqu'à la démission d'un ministre. Tout a commencé par une insulte.",
-  "categorie": "france",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/podcasts/l-asie-en-mouvement/20261225-inde-comment-le-mouvement-des-cafards-a-r%C3%A9ussi-%C3%A0-affaiblir-narendra-modi",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T15:40+00:00",
-  "image": "https://s.rfi.fr/media/display/5d827ba8-752a-11f1-91e7-005056bf30b7/w:1280/p:16x9/AP26171410881972.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-trois-morts-dans-des-affrontements-a",
-  "titre": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
-  "resume": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ? La tension monte entre Khartoum et Addis Abeba, à tel point que des affrontements ont éclaté à la frontière. D’après une source médicale, trois personnes ont été tuées.",
-  "categorie": "international",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T15:36+00:00",
-  "image": "https://s.france24.com/media/display/d95e8e4a-0078-11f2-bf25-b345180e84f4/w:1024/p:16x9/2026-12-17T135759Z-574998598-RC2J9PA8RS50-RTRMADP-3-SOUTHSUDAN-POLITICS.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html"
-   }
-  ],
-  "importance": 5.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-l-iran-affirme-avoir-autorise-le",
-  "titre": "L'Iran affirme avoir autorisé le passage de navires chinois par le détroit d'Ormuz, malgré le blocus américain",
-  "resume": "Face à la pression mise par Washington, la République islamique assure qu'elle partage \"des intérêts, des amis et des ennemis communs\" avec Pékin.",
-  "categorie": "international",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/l-iran-affirme-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_8344418.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T15:25+00:00",
-  "image": "https://www.franceinfo.fr/pictures/EwiMVuXa6c7Sd6FaveFrl30N42M/0x460:5855x3754/1500x843/2026/12/25/6b2e8237068c3399127406.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/international/article/2026/12/25/l-iran-dit-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_6825262_3210.html"
-   }
-  ],
-  "importance": 6.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-un-mort-et-un-blesse-par",
-  "titre": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris",
-  "resume": "Selon une source proche du dossier, la piste du règlement de comptes sur fond de narcotrafic est privilégiée. Trois personnes étaient activement recherchées, vendredi après-midi.",
-  "categorie": "france",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T15:03+00:00",
-  "image": "https://www.franceinfo.fr/pictures/Vtz5rSEPN4fUkm_4h1CHT1FA-rY/0x352:6000x3727/1500x843/2026/12/25/6b2e7e4119897557534009.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/faits_divers/4272100-20261225-val-marne-mort-blesse-balle-pleine-rue-villejuif?at_medium=display&at_campaign=149"
-   }
-  ],
-  "importance": 5.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-le-succes-des-lotos-de-noel",
-  "titre": "Le succès des lotos de Noël dans le Nord, un « loisir à peu de frais » au cours duquel on espère gagner pour améliorer le quotidien",
-  "resume": "A Dunkerque et à Valenciennes, des centaines d’habitants se rassemblent pour ces moments populaires et festifs. Ces jeux de chance sont aussi l’occasion, dans un contexte de vie chère, de pouvoir gagner cartes cadeaux et lots divers.",
-  "categorie": "france",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/politique/article/2026/12/25/le-succes-des-lotos-de-noel-dans-le-nord-un-loisir-a-peu-de-frais-au-cours-duquel-on-espere-gagner-pour-ameliorer-le-quotidien_6825278_823448.html",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T15:00+00:00",
-  "image": "https://img.lemde.fr/2026/12/21/290/0/3189/1594/644/322/60/0/8cffa2b_upload-1-evot7q2efy4b-loto-dunkerque-44.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.7,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-qu-est-ce-qu-on-mange",
-  "titre": "Qu'est-ce qu'on mange quand il fait froid ?",
-  "resume": "Chaque hiver, la question se répète : que manger pour faire grimper sa température interne ? Chacun a son petit truc, entre le plat bien gras ou le piment, mais cela fonctionne-t-il vraiment ? Et bien, pas vraiment !",
-  "categorie": "sante",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/sante/qu-est-ce-qu-on-mange-quand-il-fait-froid_8343095.html#xtor=RSS-3-%5Bsante%5D",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T15:00+00:00",
-  "image": "https://www.franceinfo.fr/pictures/GRqjPGxLG9GsVop91C2PXjikmnM/0x0:1080x1920/fit-in/1500x843/filters:upscale():fill(blur)/2026/12/24/6b2d386f3f65c738412881.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 0.2,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-la-television-contrainte-de-se-transformer",
-  "titre": "La télévision contrainte de se transformer pour éviter de disparaître",
-  "resume": "L’annonce du rachat de M6 par TF1, début décembre, est venue rappeler à quel point la vidéo à la demande et les médias sociaux poussent la télévision linéaire à revoir son modèle. Une évolution qui met au défi la régulation du secteur.",
-  "categorie": "economie",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T15:00+00:00",
-  "image": "https://img.lemde.fr/2026/12/24/1157/0/4441/2220/644/322/60/0/c18c618_upload-1-d7xlig5rtcml-img-4224.jpeg",
-  "icone": "",
-  "aussi": [],
-  "importance": 3.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-comment-rester-dans-l-ambiance-rocky",
-  "titre": "Comment rester dans l'ambiance \"Rocky\" après la sortie du film \"I Play Rocky\"",
-  "resume": "La sortie du film vous a rendus un brin nostalgique. Voici trois idées pour prolonger le plaisir autour de l'univers \"Rocky\" et de Sylvester Stallone.",
-  "categorie": "culture",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/culture/cinema/comment-rester-dans-l-ambiance-rocky-apres-la-sortie-du-film-i-play-rocky_8343308.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T14:55+00:00",
-  "image": "https://www.franceinfo.fr/pictures/_-5KLIq49x2nww8sM0ApzMozqPA/0x290:5568x3422/1500x843/2026/12/25/6b2e5153e56de160920223.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 2.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-noel-au-cur-de-la-junte",
-  "titre": "Noël au cœur de la junte birmane : une trêve de 36 heures pour les chrétiens",
-  "resume": "Depuis le coup d’État militaire de 2021, la Birmanie est plongée dans une profonde guerre civile. Les combats se poursuivent et les populations civiles en paient le prix. Dans ce pays majoritairement bouddhiste, les chrétiens vivent aussi au rythme de ce conflit.",
-  "categorie": "international",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-no%C3%ABl-au-c%C5%93ur-de-la-junte-birmane-une-tr%C3%AAve-de-36-heures-pour-les-chr%C3%A9tiens",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T14:33+00:00",
-  "image": "https://s.france24.com/media/display/9c366672-006f-11f2-bb4f-b345180e84f4/w:1024/p:16x9/FR-20261225-150612-150824-CS.jpg",
-  "icone": "",
-  "aussi": [
-   {
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-quelles-sont-les-violations-de-la-treve-de-noel-denoncees-par-moscou-et-kiev_8344262.html#xtor=RSS-3-[lestitres]"
-   },
-   {
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/monde/ukraine/4272095-20261225-ukraine-russie-accusent-mutuellement-avoir-enfreint-treve-noel?at_medium=display&at_campaign=149"
-   },
-   {
-    "source": "RFI",
-    "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou"
-   },
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html"
-   }
-  ],
-  "importance": 17.9,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-la-finlande-convoque-l-ambassadeur-russe",
-  "titre": "La Finlande convoque l'ambassadeur russe après une \"grave violation\" de son espace aérien",
-  "resume": "L'ambassadeur de la Russie en Finlande a été convoqué, vendredi, par la ministre finlandaise des Affaires étrangères Elina Valtonen, deux jours après qu'un engin volant ait été abattu dans son espace aérien.",
-  "categorie": "sciences",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T14:30+00:00",
-  "image": "https://s.france24.com/media/display/b1a2b9b8-0068-11f2-beaa-216aed18483f/w:1024/p:16x9/AP26357548306738.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-presidentielle-2027-l-election-avancee-d",
-  "titre": "Présidentielle 2027 : l'élection avancée d'une semaine, projet d'attentat contre LFI, le récap hebdo",
-  "resume": "À l'approche des fêtes de Noël, la campagne présidentielle ne prend pas de vacances. Cette semaine, l'Élysée a avancé les dates du scrutin aux 11 et 25 avril 2027 et fait grincer des dents, tandis que LFI a déploré un manque de communication du gouvernement après la révélation…",
-  "categorie": "france",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T14:24+00:00",
-  "image": "https://s.france24.com/media/display/4b1a2da6-d42d-11eb-a55b-005056bfd1d9/w:1024/p:16x9/000_9CM8H9.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.4,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-je-viens-de-2026-et-la",
-  "titre": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
-  "resume": "Alors qu'il ne s'est pas encore prononcé sur une possible candidature à l'élection présidentielle, l'ancien chef de l'Etat a republié une vidéo de lui reprenant les codes de la saga \"Retour vers le futur\".",
-  "categorie": "france",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T14:15+00:00",
-  "image": "https://www.franceinfo.fr/pictures/yAePV_PJii41ozwGYO9Qkb_WxpM/0x200:6240x3710/1500x843/2026/12/25/6b2e74d825668796991632.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/politique/article/2026/12/25/retour-pour-un-meilleur-futur-l-etrange-clip-relaye-par-francois-hollande-ou-il-apparait-comme-le-sauveur-de-la-france_6825268_823448.html"
-   },
-   {
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne?at_medium=display&at_campaign=149"
-   }
-  ],
-  "importance": 10.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-cyberattaque-le-site-des-amendes-a",
-  "titre": "Cyberattaqué, le site des amendes à l'arrêt",
-  "resume": "Après une suspicion de cyberattaque du système de traitement des contraventions, le paiement en ligne des amendes est suspendu. Jusqu’à 2,7 millions de références d’amendes pourraient être concernées. #JT13h",
-  "categorie": "techno",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaque-le-site-des-amendes-a-l-arret_8344364.html#xtor=RSS-3-%5Binternet%5D",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T14:02+00:00",
-  "image": "https://www.franceinfo.fr/pictures/hz3ByO4pqvxFhJzQCXuhm0afJEU/0x0:1080x1920/fit-in/1500x843/filters:upscale():fill(blur)/2026/12/25/6b2e7771d88b8257779332.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "Numerama",
-    "url": "https://www.numerama.com/cyberguerre/2408395-pas-de-repit-pour-les-pv-malgre-le-piratage-du-site-des-amendes-et-limpossibilite-de-payer-en-ligne-la-majoration-court-toujours.html"
-   }
-  ],
-  "importance": 4.1,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-turquie-le-transfert-des-s-400",
-  "titre": "Turquie: le transfert des S-400 russes se précise pour obtenir que Washington livre ses avions F-35",
-  "resume": "L’achat des missiles de défense antiaérienne S-400 à la Russie était l’une des principales sources de tension entre Ankara et Washington depuis 2019.",
-  "categorie": "sciences",
-  "source": "RFI",
-  "url": "https://www.rfi.fr/fr/moyen-orient/20261225-turquie-le-transfert-des-s-400-russes-se-pr%C3%A9cise-pour-obtenir-que-washington-livre-ses-avions-f-35",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T13:45+00:00",
-  "image": "https://s.rfi.fr/media/display/7aa1b61a-e08d-11ee-b10a-005056bfb2b6/w:1280/p:16x9/danemarca.jpg",
-  "icone": "https://www.rfi.fr/apple-touch-icon.png",
-  "aussi": [],
-  "importance": 2.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-france-pres-de-3-millions-de",
-  "titre": "France : Près de 3 millions de contraventions piratées sur la plateforme de paiement",
-  "resume": "Les cyberattaques sont désormais quotidiennes en France. Un nouveau piratage a ciblé un service de l'État ce vendredi : celui du paiement des amendes. Les données de près de 3 millions de contraventions françaises auraient été dérobées.",
-  "categorie": "france",
-  "source": "France 24",
-  "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-france-pr%C3%A8s-de-3-millions-de-contraventions-pirat%C3%A9e-sur-la-plateforme-de-paiement",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T13:34+00:00",
-  "image": "https://s.france24.com/media/display/6bb9b480-0066-11f2-86d9-c96e65c7c051/w:1024/p:16x9/FR-20261225-131110-131230-CS.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 2.3,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-en-guadeloupe-un-homme-tue-par",
-  "titre": "En Guadeloupe, un homme tué par des gendarmes lors du braquage d’un petit supermarché à Sainte-Rose",
-  "resume": "L’homme, armé, est entré, jeudi en fin de journée, dans le petit supermarché pour braquer le commerçant. En sortant, il est tombé nez à nez avec une patrouille de gendarmes. Il aurait ouvert le feu sur ces derniers, qui ont alors fait usage de leur arme.",
-  "categorie": "france",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/societe/article/2026/12/25/en-guadeloupe-un-homme-tue-par-des-gendarmes-lors-du-braquage-d-un-petit-supermarche-a-sainte-rose_6825267_3224.html",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T13:28+00:00",
-  "image": "https://img.lemde.fr/2026/05/26/250/0/3000/1500/644/322/60/0/193f8f6_upload-1-arhx1yb7doou-frame-1160.jpg",
-  "icone": "",
-  "aussi": [],
-  "importance": 0.1,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-agnes-maatoug-la-juriste-du-parquet",
-  "titre": "Agnès Maatoug, la juriste du parquet de Tulle qui fait progresser le traitement des maltraitances animales",
-  "resume": "Cette attachée de justice en Corrèze a été récompensée, le 10 décembre, du prix de droit Louis-Schweitzer, remis par la Fondation Droit animal, éthique et sciences, pour avoir œuvré à améliorer la protection des animaux par la justice.",
-  "categorie": "environnement",
-  "source": "Le Monde",
-  "url": "https://www.lemonde.fr/planete/article/2026/12/25/agnes-maatoug-la-juriste-du-parquet-de-tulle-qui-fait-progresser-le-traitement-des-maltraitances-animales_6825265_3244.html",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T13:00+00:00",
-  "image": "https://img.lemde.fr/2026/12/23/814/0/2958/1479/644/322/60/0/0559fbf_upload-1-y7hzvdyee6j2-fairshot-lfda-2026-10-de-cembre-2026-12h17-7r504666.JPG",
-  "icone": "",
-  "aussi": [],
-  "importance": 0.1,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-lors-de-sa-benediction-de-noel",
-  "titre": "Lors de sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
-  "resume": "Sur la place Saint-Pierre au Vatican, le pape a adressé un message de paix et eu une pensée pour les victimes de plusieurs conflits dans le monde.",
-  "categorie": "international",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html#xtor=RSS-3-[lestitres]",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T12:14+00:00",
-  "image": "https://www.franceinfo.fr/pictures/oqO9BrpYBIG5JS6faxJzXFvGSKM/0x0:1801x1013/1500x843/2026/12/25/6b2e5506bd2f0589913668.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [
-   {
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/monde/4272096-20261225-comme-tenebres-resistent-pape-prie-gaza-ukraine-soudan-lors-benediction-noel?at_medium=display&at_campaign=149"
-   },
-   {
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html"
-   },
-   {
-    "source": "RFI",
-    "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou"
-   },
-   {
-    "source": "France 24",
-    "url": "https://www.france24.com/fr/europe/20261225-le-pape-prie-pour-la-paix-de-no%C3%ABl-avant-sa-b%C3%A9n%C3%A9diction"
-   }
-  ],
-  "importance": 20.0,
-  "ajoutePar": "robot"
- },
- {
-  "id": "m-2026-12-25-le-pere-noel-ne-connait-pas",
-  "titre": "\"Le père Noël ne connaît pas la crise\", assure Franck Mathais, porte-parole de JouéClub",
-  "resume": "Franck Mathais, le porte-parole de JouéClub est l'invité de la Matinale de franceinfo ce vendredi 25 décembre. Il dresse le bilan des achats des Français en ce jour de Noël et est venu présenter les jouets qui ont rencontré le plus de succès.",
-  "categorie": "economie",
-  "source": "franceinfo",
-  "url": "https://www.franceinfo.fr/decouverte/noel/le-pere-noel-ne-connait-pas-la-crise-assure-franck-mathais-porte-parole-de-joueclub_8344274.html#xtor=RSS-3-%5Beconomie%5D",
-  "date": "2026-12-25",
-  "heure": "2026-12-25T12:07+00:00",
-  "image": "https://www.franceinfo.fr/pictures/ZbzzP6_nXOMNfHW22EKAk5raun0/20x0:1319x731/1500x843/2026/12/25/6b2e5bc94b5fa065156277.jpg",
-  "icone": "https://www.franceinfo.fr/assets/common/images/pwa/ios/180-1797f52d.png",
-  "aussi": [],
-  "importance": 0.8,
   "ajoutePar": "robot"
  }
 ]
